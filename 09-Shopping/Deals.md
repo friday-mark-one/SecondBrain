@@ -1,5 +1,34 @@
 # Deals
 
+## 2026-11-29
+- Kohl's — 40% off + up to 50% off Cyber Deals, earn $15 Kohl's Cash — expires Nov 29 — kohls.com
+- Too Good To Go — Portland surprise bags; heart favourites for drop alerts — no date — toogoodtogo.com
+- Weee! — Tofu & plant-based picks — no date — sayweee.com 🔔 [[Buy List]]
+- point.me — 40% off Premium — expires Mon Nov 30 — point.me
+- Famous Footwear — Black Friday weekend markdowns for any budget — expires Nov 29 — famousfootwear.com
+- evo — up to 70% off clearance, snow/bike/apparel — no date — evo.com 🔔 [[Snowboard research & buy]]
+- Macy's — Black Friday up to 70% off: $19.99 sweaters, $7.99 sheets, $20-and-under gifts, 70% off men's suits; Parade plush capsule — expires Nov 28 — macys.com 🔔 [[Gift ideas]]
+- Daily Harvest — up to $100 off bundles, no subscription — ends soon (no date) — daily-harvest.com
+- H&M — up to 60% off gifts/weekend deals; party picks from $9.99 — expires Nov 28 — hm.com
+- Capital One Shopping — single-use offers at Amazon, Monica + Andy, Home Depot, B&H — expires Dec 1 — capitaloneshopping.com
+- Fabletics — Black Friday extended, members/VIP only — no date — fabletics.com
+- Lenovo — extra 10% off + 9% back in rewards — no date — lenovo.com
+- Michaels — Black Friday sale, price drops & BOGOs — no date — michaels.com
+- Pandora — up to 50% off gifts — no date — pandora.net
+- NerdWallet — high-yield savings up to 4.40% APY — no date — nerdwallet.com
+- Hallmark — $4 Cyber Sale event — no date — hallmark.com
+- Edmunds — $299/mo lease deals + best-MPG rankings — no date — edmunds.com
+- Meta — up to 25% off AI glasses — no date — meta.com
+- Xfinity — free premium 5G phone with iPhone pre-order — no date — xfinity.com
+- Etsy — small-business gift picks — no date — etsy.com
+- Educative — 60%+ off Educative Unlimited — expires Sun Nov 29 — educative.io
+- JetBlue — 60,000 bonus points with JetBlue Plus Card — no date — jetblue.com
+- Nordstrom Rack — extra 40% off clearance, in stores — no date — nordstromrack.com
+- Nordstrom — Cyber Sale, new deals added — no date — nordstrom.com
+- Fandango — Black Friday deals continue — no date — fandango.com
+- IndiGo BluChip — win 50,000 BluChips + perks — no date — goindigo.in
+- J.Crew Factory — 50–70% off sitewide + extra 20% off — expires Nov 28 — jcrew.com
+
 ## 2026-11-28
 - Macy's — Black Friday up to 70% off (ends today 11/28): 20 under $20, $19.99 boots, 30% Polo Ralph Lauren, 60% off diamond jewelry, $25 UGG blankets, 50% LEGO, 40% Swarovski — expires 11/28 — in-store & online
 - Macy's — $15 fragrance discovery sets / $25 perfume samplers — expires 11/28 — 🔔 [[Gift ideas]]
