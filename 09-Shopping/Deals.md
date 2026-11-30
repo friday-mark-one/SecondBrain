@@ -1,5 +1,29 @@
 # Deals
 
+## 2026-11-30
+- Weee! — best-seller grocery picks — expires no date — staples for the week
+- Lenovo — Cyber Monday up to 50% off, laptops under $600, up to $890 off PCs, 2X/9% rewards — expires Dec 7, 2026 3AM ET
+- Macy's — Cyber Monday up to 70% off; sweaters from $17.99, men's merino $34.99, 25-50% off fragrances, free beauty gifts w/ purchase, 10 under $10 — expires no date
+- Famous Footwear — extra 30% off select styles online — expires no date
+- Fabletics — Cyber Monday early access / last call on Black Friday prices — expires no date
+- point.me — 40% off Premium ($156/yr, reg $260) — expires Mon Nov 30, 11:59pm PT
+- evo — extra 10% off select ski & snowboard packages + up to 70% off clearance — expires no date
+- Costco — weekly finds: beignets $9.99, chicken tenderloin $7 off/pkg 12/5-12/6, tortelloni, pesto & more — expires 12/13/26
+- H&M — Cyber Monday up to 60% off entire site & outerwear — expires no date
+- J.Crew Factory — 50-70% off sitewide, extra 70% off clearance + free shipping — expires no date
+- Michaels — last day up to 70% off storewide (Black Friday sale) — expires no date
+- Pandora — up to 50% off charms & bracelets sitewide, ending soon — expires no date
+- PointsYeah — 40% off Premium, code BF40 — expires Mon Nov 30, 11:59pm
+- Nordstrom Rack — Cyber Monday brand deals — expires no date
+- Walgreens — $15 W Cash on $45+ P&G; free 8x10 print code HOTCHOCO — expires 12/5/26
+- Dell — 2X Dell Rewards during Cyber Week — expires no date
+- Lake Washington Dermatology — 20% off skincare, final hours — ended Nov 29
+- HomeGoods — holiday gift & home savings — expires no date
+- Going — 40% off Elite membership — expires Cyber Monday Nov 30
+- Etsy — Cyber Monday gifts for little ones — expires no date — 🔔 [[Gift ideas]]
+- UNiDAYS — Black Friday student deals ending soon — expires no date
+- Kohl's — Cyber deals 40% off + up to 50% off deals, $15 Kohl's Cash — expires no date
+
 ## 2026-11-29
 - Kohl's — 40% off + up to 50% off Cyber Deals, earn $15 Kohl's Cash — expires Nov 29 — kohls.com
 - Too Good To Go — Portland surprise bags; heart favourites for drop alerts — no date — toogoodtogo.com
