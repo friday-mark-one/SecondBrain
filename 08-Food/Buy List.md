@@ -10,6 +10,7 @@ checked items automatically; unchecked ones stay for next time.
 - [ ] [[Ghee]]
 - [ ] [[Onion]]
 - [ ] [[Garlic]]
+- [ ] [[Kabuli Channa]]
 
 
 ## Regulars
