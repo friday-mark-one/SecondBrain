@@ -1,5 +1,28 @@
 # Deals
 
+## 2026-12-02
+- Going Flight Deals — Icelandair sale, Europe $433–$544 (Jan–May) — expires no date — sale fares
+- Going Flight Deals — Hawaii $276–$387, Southwest $119, Alaska nonstop $87–$197 — expires no date — domestic fares (Jan–Mar)
+- Going Flight Deals — Spain $592, Cyprus $672, Boise $97, Cathay Pacific Asia $632–$788 — expires no date — intl fares (Jan–Apr)
+- point.me — up to 40% off Premium, Travel Tuesday extended — expires Sun Dec 6 — no code
+- PointsYeah — 40% off Premium — expires Sun Dec 6 11:59pm PT — code BF40
+- evo — last day: up to 70% off clearance, plus 20% off one full-price item — expires Dec 2 — snow/bike gear 🔔 [[Snowboard research & buy]]
+- Etsy — up to 60% off + extra 20% (up to $10) — last call — gifts, custom jewelry
+- Pandora — free bracelet with qualifying spend — expires no date — holiday promo
+- Kohl's — extra 40% off ends tonight + $15 Kohl's Cash per $50 — expires Dec 2 — no code
+- Summit at Snoqualmie — Cyber sale up to 50% off ticket packs; fall savings end today — expires Dec 2 — ski
+- AquaTru — 20% off replacement filters, purifiers up to 30% off — expires Dec 2 (tonight)
+- Fabletics — 65% off everything, new December drop — expires no date
+- Frontier Airlines — Travel Tuesday: 5x Elite points/miles on bundles — expires Dec 7 (book), fly by Dec 31
+- Alaska Atmos Rewards — Members Day, holiday edition — expires no date
+- ID.me Shop — Travel Tuesday student deals, up to 50% off (Expedia, Vrbo, Travelocity) — expires no date
+- Capital One Shopping — single-use Apple offer, up to $1,000 in rewards — expires Dec 4
+- Xfinity — free 5G iPhone preorder promo — expires no date
+- Lake Washington Dermatology — 15% off skincare, Cyber Week — expires no date
+- Taj Hotels — holiday hampers — expires no date
+- MOD Pizza — 20% off regular pizza or salad for Rewards members — expires no date
+- H&M — holiday cozy drop, sweaters from $12.99 — expires no date
+
 ## 2026-11-30
 - Weee! — best-seller grocery picks — expires no date — staples for the week
 - Lenovo — Cyber Monday up to 50% off, laptops under $600, up to $890 off PCs, 2X/9% rewards — expires Dec 7, 2026 3AM ET

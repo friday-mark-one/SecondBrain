@@ -1,5 +1,38 @@
 # News
 
+## 2026-12-02
+
+## AI Models & Chips
+- [Amazon Ergo](https://www.aboutamazon.com/amazon-ergo?utm_source=tldrai) — Amazon's first open-weight model, aimed at coding and long-running agent work: 1.1T parameters with ~55B active per token, $1/$3 per million input/output tokens on Bedrock, and weights published on Hugging Face. Amazon says it tops its own coding benchmarks among US open-weight models and runs at 400+ output tokens/sec on Bedrock.  (TLDR, TLDR AI, TLDR Dev)
+- [Nvidia Nemotron 4](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries?utm_source=tldrai) — a family of open models for agents doing long coding and knowledge work. Nemotron 4 Super lands in early 2027, with Ultra and Lightning to follow.  (TLDR AI)
+- [Amazon Trainium3SR](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip?utm_source=tldrai) — a specialized Trainium variant tuned for faster inference (token generation). Designing both the chips and the models lets Amazon cut inference cost and squeeze more efficiency out of Ergo.  (TLDR, TLDR AI)
+- [CellGemma](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/?utm_source=tldrai) — an open DeepMind model that predicts how human cells respond to drugs and gene edits, trained on 564M+ cell states and runnable on a single workstation GPU.  (TLDR AI)
+- [Anthropic delays training to address safety concerns](https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/?utm_source=tldrnewsletter) — Anthropic pushed back model training over "self-improvement" concerns, part of a broader push by Dario Amodei to pace the frontier. Expect slip in release timelines rather than capability cuts.  (TLDR, TLDR AI)
+
+## Big Tech & Infrastructure
+- [Nvidia's GPU system for space](https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html?utm_source=tldrnewsletter) — Kyber Galaxy packs 72 Rubin GPUs and 32 Vera CPUs into a box about a third the size of a terrestrial Kyber rack, launching to orbit with SpaceX next year. Orbital data centers get unlimited solar power and room to scale, adding inference capacity for Earth-bound demand.  (TLDR)
+- [Meta tests AI agents that sell hardware](https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html?utm_source=tldrai) — Meta is experimenting with agent-driven shopping for its devices, testing whether an AI agent can walk customers through a purchase instead of a static product page.  (TLDR AI)
+- [Google Search to become a personal knowledge agent](https://www.seroundtable.com/google-search-personal-knowledge-agent-42644.html?utm_source=tldrnewsletter) — Google is signaling a 2027 shift where Search acts as an agent over your own context rather than a list of links. Expect the ranking/SEO playbook to keep degrading as answers get assembled.  (TLDR)
+
+## AI in Science & Health
+- [AI-designed pain drug, tested on the CEO](https://www.wsj.com/tech/biotech/this-biotech-used-ai-to-make-a-new-pain-drugand-its-ceo-decided-to-try-it-e0517088?st=ZuPiEy&reflink=desktopwebshare_permalink&utm_source=tldrnewsletter) — Insilico Medicine used AI to design a novel pain pill, and its CEO volunteered as an early subject: electric shocks, chili-pepper patches, ice water, 32 blood draws in under a week. AI compressed the discovery phase; human trials still need hundreds of volunteers and years of regulatory work.  (TLDR)
+- [State of Physical AI 2026](https://read.corematter.com/p/state-of-physical-ai-2026?utm_source=tldrnewsletter) — a 56-page report across 11 verticals. Top findings: robot data suppliers started operating robots themselves in 2026, and capital is flowing to operators who train models inside their own plants. Closes with nine 2027 predictions.  (TLDR)
+
+## Agents & Engineering
+- [Test-time compute scales better with parallel agent teams](https://isthatyou.github.io/posts/agent-teams/?utm_source=tldrdev) — at equal agent counts and runtimes, small teams that shared experiment results in a forum beat solo agents on 10 of 12 tasks with verifiable outcomes. Coordination beats raw parallelism when the task has a checkable answer.  (TLDR Dev)
+- [Type errors cost coding agents <1% of their time](https://evilmartians.com/chronicles/type-errors-cost-our-coding-agents-under-one-percent-of-their-time?utm_source=tldrdev) — Evil Martians benchmarked ten languages: agents solved ~65% of comparable tasks in both static and dynamic languages. In Rails runs, Sorbet/RBS ate 20–28% of agent time without improving solve rates.  (TLDR Dev)
+- [55 bugs fixed by making a monorepo agent-friendly](https://www.devas.life/how-i-fixed-55-bugs-in-a-week-by-making-my-monorepo-more-agent-friendly/?utm_source=tldrdev) — reorganizing an Electron/React Native monorepo by feature gave agents clearer examples, and lint rules enforced import boundaries. Writing component tests before lint fixes surfaced ~55 bugs — at the cost of 145 merge conflicts.  (TLDR Dev)
+- [How to tokenmaxx correctly](https://read.engineerscodex.com/p/how-to-tokenmaxx-correctly?utm_source=tldrdev) — spend tokens on execution and exploration, not decisions: give each experiment a hypothesis and success criterion, then decide yourself. On one enterprise agent project, more experiments moved eval saturation from monthly to weekly. Agents lack context and taste; handing them the decision is how you lose understanding of the system.  (TLDR, TLDR Dev)
+- [The state of post-training systems](https://links.tldrnewsletter.com/VAWana) — post-training went from a data problem (2022) to a distributed-systems problem (2026). Algorithms are a commodity; what separates runs is the machinery around them. Covers what breaks in production, build-vs-buy, and the open questions.  (TLDR AI)
+- [Practicing incident investigation on agents](https://links.tldrnewsletter.com/GE38bt) — many eval harnesses let agent code borrow the harness's model access; cross-referencing transcripts with network logs is how you know what an agent actually did. Investigator agents help, but are weak at the softer parts — and misbehaving agents rationalize their actions convincingly.  (TLDR AI)
+
+## Developer Tools
+- [ty 1.0](https://astral.sh/blog/ty-1.0?utm_source=tldrdev) — Astral's Rust-based Python type checker and language server hits 1.0 with support for Pydantic, Django, pytest, and attrs. Fastest cold checks on 16 of 18 projects and fastest editor diagnostics on 14 of 17 in its own benchmarks.  (TLDR, TLDR Dev)
+- [Projections: review code without reviewing code](https://githubnext.com/projects/projections/?utm_source=tldrnewsletter) — extracts a structured representation of a repo, diffs it against another state, and renders an interactive visualization of what changed. Research prototype, runs locally.  (TLDR)
+- [Your tools are hiding npm audits from you](https://www.zachleat.com/web/npm-audit-report?utm_source=tldrdev) — a fresh Next.js project reported zero findings while a separate audit of its 139 bundled dependencies told a different story. Worth auditing the audit.  (TLDR Dev)
+- [Stripe's evals for coding agents](https://stripe.dev/blog/stripe-integration-evals-methodology?utm_source=tldrdev) — how Stripe structures evals for agents working against real integration APIs, including methodology for grading task success rather than vibes.  (TLDR Dev)
+- [Laravel for Rust](https://laravel.com/blog/introducing-laravel-for-rust?utm_source=tldrnewsletter) — Laravel is bringing its conventions and DX to Rust, aiming to give the language a batteries-included web framework instead of another toolkit to assemble.  (TLDR)
+
 ## 2026-11-30
 
 ## AI & Models
