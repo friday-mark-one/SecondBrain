@@ -33,3 +33,4 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 - 2026-11-26 — AUTO: opening gap -4.3%
 - 2026-11-27 — AUTO: opening gap +3.8%
 - 2026-12-02 — AUTO: crossed above its 50d average
+- 2026-12-03 — AUTO: crossed below its 50d average
