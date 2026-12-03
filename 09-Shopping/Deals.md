@@ -1,5 +1,13 @@
 # Deals
 
+## 2026-12-03
+- Kohl's — extra 30% off with Kohl's Card + Kohl's Cash; $10 off $50+ jewelry & watches — no date — starts today
+- Macy's — Cyber Week up to 70% off + Star Money Bonus Days; 25 Days of Gifting (gifts under $25) — no date 🔔 [[Gift ideas]]
+- Michaels — Big Holiday Sale up to 60% off + $2.99 stocking stuffers — no date — online
+- Nordstrom Rack — PAIGE up to 60% off; designer sunglasses feat. Tom Ford — no date
+- Fabletics — sitewide sale on everything + daily doorbusters — no date
+- Famous Footwear — $10 Reward earned + free shipping — no date — account credit
+
 ## 2026-12-02
 - Going Flight Deals — Icelandair sale, Europe $433–$544 (Jan–May) — expires no date — sale fares
 - Going Flight Deals — Hawaii $276–$387, Southwest $119, Alaska nonstop $87–$197 — expires no date — domestic fares (Jan–Mar)
