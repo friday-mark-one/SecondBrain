@@ -1,5 +1,40 @@
 # Deals
 
+## 2026-12-04
+- Weee! — noodle promo — no date — shop noodles for broth or stir-fry
+- Macy's — extra 30% off clearance (DKNY, BOSS & more) — no date
+- Going — Hawaii price drop $514 — no date — top deals from saved destinations
+- point.me — $1,050 in travel for a $95 card — 4 days left
+- Cinemark — this week's new releases & rewards — no date
+- Michaels — up to 60% off trees, ornaments & holiday décor — no date
+- HomeGoods — early-bird sale, doors 7am — Dec 4
+- Fabletics — new arrivals + daily doorbusters — no date
+- NerdWallet — higher rates on high-yield savings — no date
+- Lenovo — tech upgrade sale — no date
+- Vida Integrated Health — Best of 425 voting open — no date
+- Etsy — holiday gift inspo — no date
+- Going — beginner travel card offer ending soon — no date
+- Life Time — holiday membership reset offer — no date
+- Nordstrom Rack — designer beauty private sale — no date
+- IndiGo — lifetime-free Kotak credit card (₹0 fees) — no date
+- H&M — holiday party edit (ruffles, satin, fringe) — no date
+- Macy's — 25 Days of Gifting / Hanukkah ideas — no date
+- Famous Footwear — $10 Reward Cash + free shipping — no date
+- IDMe Shop — 20% off Red Wing, 15% off On & HOKA (student) — no date
+- Lake Washington Dermatology — December cosmetic specials — no date
+- Pandora — Harry Potter collection launch — no date
+- Nordstrom — extra 25% off select designer clearance — no date
+- NerdWallet — personal loan debt consolidation — no date
+- Going — Big Island, Hawaii $514 (Jan–Mar) — no date
+- Stanford Online — cybersecurity & resilience certificates — no date
+- Macy's — up to 70% off home & hosting finds — no date — 🔔 [[Gift ideas]]
+- The Leela — Kerala festive escape — no date
+- point.me — up to 40% off (Standard $90.30 / Premium $156) — ends Sunday
+- Robinhood Snacks — newsletter — no date
+- Michaels — Happy Holi-DIY ideas — no date
+- Kohl's — 30% cardholder event + Kohl's Cash — no date
+- Educative — 60%+ off Unlimited (Cyber Monday pricing) — no date
+
 ## 2026-12-03
 - Kohl's — extra 30% off with Kohl's Card + Kohl's Cash; $10 off $50+ jewelry & watches — no date — starts today
 - Macy's — Cyber Week up to 70% off + Star Money Bonus Days; 25 Days of Gifting (gifts under $25) — no date 🔔 [[Gift ideas]]
