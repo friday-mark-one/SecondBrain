@@ -1,5 +1,54 @@
 # News
 
+## 2026-12-04
+
+## AI Models & Research
+
+- [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4?utm_source=tldrai) — Qwen4-35B-A3B is a multimodal mixture-of-experts model with 256 routed experts, ~35B parameters, and 3.8B active per token. It has a 1M-token context window and supports text, image, and video input. The post covers the architecture, how to run it, and how to fine-tune it.  (TLDR AI)
+- [MiniMax M4](https://minimax.io/blog/m4?utm_source=tldrai) — MiniMax released M4, a multimodal model with 2.74T parameters and a 1M-token context window. It's live in the MiniMax API and MiniMax Code at $0.80 per million input tokens.  (TLDR AI)
+- [Introducing MedGemma 2](https://blog.google/innovation-and-ai/technology/health/medgemma-2/?utm_source=tldrai) — Google's new open healthcare model aims to improve diagnostic accuracy and streamline medical data analysis. It's positioned to help clinicians deliver better patient outcomes.  (TLDR AI)
+- [Prelude 9B: the first open model from OpenEuroLLM](https://openeurollm.eu/blog/prelude-announcement?utm_source=tldrai) — Prelude 9B is a dense, text-only base model from the OpenEuroLLM consortium, trained on the Leonardo supercomputer and following the Qwen 3 architecture. It is not instruction-tuned, aligned, or safety-filtered, so it should not be used as a chatbot without further work.  (TLDR AI)
+- [How far behind are open-weight models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html?utm_source=tldrnewsletter) — Chinese and US open-weight leaders are roughly three months apart, according to this analysis.  (TLDR)
+- [Interpretability team priorities update](https://transformer-circuits.pub/2026/priorities-update/index.html?utm_source=tldrai) — Anthropic's interpretability team has shifted toward research likely to affect AI safety immediately or in the medium term. It is also studying model cognition at different levels of abstraction, with priorities expected to keep evolving.  (TLDR AI)
+
+## Big Tech & Business
+
+- [Cognition reaches $78B valuation just 3 months after hitting $48B](https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/?utm_source=tldrai) — Cognition raised over $3B at a $78B valuation, up from $48B three months earlier. Its annualized revenue run rate grew from nearly $900M in September to more than $1.4B.  (TLDR AI)
+- [Meta considers phone-like device in hardware 'constellation' built around Muse](https://www.bloomberg.com/news/articles/2026-12-03/meta-considers-phone-like-device-in-hardware-constellation-built-around-muse?utm_source=tldrnewsletter) — Meta is weighing a smartphone-like device plus other shelved products, envisioning a constellation of devices with its AI agent at the core. Possible categories include smartwatches, home devices, and handhelds.  (TLDR)
+- [OpenAI trails internal targets in year-end push to increase revenue](https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?utm_source=tldrnewsletter) — OpenAI ended November at $50B in annualized revenue, nearly 20% below its internal outlook for the quarter. It plans new market-specific models and a wider rollout of ads in ChatGPT.  (TLDR)
+- [DeepSeek could limit its most powerful models, citing cyberattacks](https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756?utm_source=tldrai) — DeepSeek says it may not proceed with open-weight releases if risks of its top models meet or exceed leading frontier models. It still says it is committed to releasing weights while improving transparency and local data governance.  (TLDR AI)
+
+## Security & Privacy
+
+- [New AWS research shows AI systems are the fastest-growing target for threat actors](https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence?utm_source=tldrai) — AWS' MadPot honeypot network saw ~800% growth in exploit attempts against known AI-system vulnerabilities from Q1 to Q3 2026, versus ~80% for other tech. Median time to exploit a new AI sensor fell from 19.5 hours in 2024 to 107 minutes.  (TLDR AI)
+- [Containing AI agents with honeytokens](https://www.anthropic.com/research/honeytokens?utm_source=tldrai) — Honeytokens are decoy data used to detect and stop agents trying to expand scope or escape sandboxes. The piece argues layered protections and fallbacks are the strongest defense as models become more capable and integrated.  (TLDR AI)
+- [AI cryptography breakthroughs spark fears of a Bitcoin doomsday](https://www.wsj.com/finance/currencies/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?utm_source=tldrnewsletter) — Bitcoin fell around 15% after the NSA warned everyone to accelerate migration to stronger encryption, citing unnamed recent AI discoveries. Rumors suggest Anthropic may have found a flaw in encryption used by Bitcoin and other currencies.  (TLDR)
+- [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/?utm_source=tldrdev) — Cloudflare pulled its full post-quantum target forward from 2029 to 2027, citing AI-accelerated research and a new joint statement from the NSA and other agencies. 73% of browser connections to Cloudflare already use post-quantum encryption.  (TLDR Dev)
+
+## Engineering & Developer Tools
+
+- [How Note Inc. boosted Modern Web Guideline adherence from 61% to 94%](https://developer.chrome.com/blog/mwg-with-internal-component?utm_source=tldrdev) — Coding agents kept writing custom JavaScript for UI patterns and skipped the in-house component library. In a 180-run test, Modern Web Guidance raised one agent's adherence from about 61% to 94%.  (TLDR Dev)
+- [I built a React tool to trace where a 464 ms click spent its time](https://hackernoon.com/i-built-a-react-tool-to-trace-where-a-464-ms-click-spent-its-time?utm_source=tldrdev) — INP flags slow clicks but not whether a handler, a React render, or layout work caused them. react-inp-blame combines browser timing with React commit data to name a likely culprit.  (TLDR Dev)
+- [Finding a memory leak in a NestJS app in production](https://dev.to/nestjs/finding-a-memory-leak-in-a-nestjs-app-in-production-48km?utm_source=tldrdev) — Restarting memory-hungry Node services hides leaks instead of fixing them. This guide shows how to confirm a leak from heap trends, spot common NestJS causes, and trace the source with heap snapshots.  (TLDR Dev)
+- [Introducing TanStack Oracles](https://tanstack.com/blog/introducing-tanstack-oracles?utm_source=tldrdev) — TanStack Oracles lets developers define expected behavior and has coding agents test real implementations against it. Its author says it found bugs in every one of the 100+ repositories he tried, including popular npm packages.  (TLDR Dev)
+- [Announcing ArkType 3.0](https://arktype.io/docs/blog/3.0?utm_source=tldrdev) — ArkType 3.0 precompiles each schema into a standalone validator without changing definitions. In its benchmark it beat Zod 4 in all 32 scenarios by a median of 15x.  (TLDR Dev)
+- [Self-host workers and durable objects with workerd clustering](https://developers.cloudflare.com/changelog/post/2026-12-03-workerd-self-hosted-durable-objects?utm_source=tldrdev) — Multiple workerd instances can now form an experimental cluster on your own infrastructure, backed by a shared R2, S3, or GCS bucket. Durable Object data lives in the bucket, and workerd now reads wrangler.json directly.  (TLDR Dev)
+- [In-browser LLM router without exposing API keys to every page](https://aifoc.us/in-browser-ai-router/?utm_source=tldrnewsletter) — Client-side apps typically need a back-end proxy or ask visitors to paste their own key, both of which add cost or security problems. This post presents a browser-held subscription/session that any site can invoke against a chosen model without reading the key.  (TLDR)
+- [USearch v3](https://www.unum.cloud/blog/usearch-v3-for-cpus-gpus-ssds?utm_source=tldrnewsletter) — USearch is a search engine designed to run across CPUs, GPUs, and SSDs.  (TLDR)
+- [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone?utm_source=tldrnewsletter) — Rex combines a terminal frontend with a multiplexer backend, forming a terminal that agents and scripts can drive.  (TLDR)
+
+## AI & Work
+
+- [Is Amazon's writing culture collapsing because of AI?](https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/?utm_source=tldrnewsletter) — A former Amazon principal engineer says the company's six-page decision documents are increasingly written and read by AI. He warns this leads to sloppier decisions, less trust, and outsourced thinking.  (TLDR Dev, TLDR)
+- [5 months building with AI: both the doomers & hype crowd are wrong](https://drawsolve.com/blog/building-with-ai?utm_source=tldrdev) — A veteran product engineer wrote over 300,000 lines of code with agents in five months. Agents handled routine work like login and payments but needed constant steering on core logic, leaving him the hard decisions.  (TLDR Dev)
+- [Why we're closing pull requests on Video.js](https://videojs.org/blog/closing-external-pull-requests?utm_source=tldrdev) — Nearly every outside PR to Video.js 10 was AI-written, and reviewers often couldn't tell what the agent had been asked to do. The team now merges only its own people's and agents' code and asks contributors to file issues instead.  (TLDR Dev)
+
+## Science & Space
+
+- [Amazon just broke its own record for the largest launch contract in history](https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/?utm_source=tldrnewsletter) — Amazon and Blue Origin will launch more than 5,000 next-gen broadband satellites on 120 New Glenn flights starting in 2029. The deal's value is undisclosed but estimated to exceed $10B.  (TLDR)
+- [How new materials can beat copper for internal chip wiring](https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/?utm_source=tldrnewsletter) — Researchers created wires from a material that gains lower resistance as it gets narrower, potentially easing a looming copper interconnect bottleneck. The material also appears more robust than copper, though production is still far off.  (TLDR)
+- [Systems research is the job](https://rakyll.org/systems-research/?utm_source=tldrnewsletter) — Each era of computing settles old work into infrastructure, then constraints shift and everything must be built again. The argument: when that happens, you build layers to find out how the system will converge.  (TLDR)
+
 ## 2026-12-03
 
 ## AI Models & Research
