@@ -1,5 +1,32 @@
 # Deals
 
+## 2026-12-05
+- Bellevue Badminton Club — Holiday sale on rackets, shoes & gear — expires Dec 23 — no code
+- Fabletics — 65% off #1 seller — expires no date — no code
+- Macy's — Up to 70% off men's wool overcoats (Michael Kors & more) — expires no date — Friends & Family
+- UNiDAYS — Holiday gifting offers for students — expires no date — student verification
+- HomeGoods — Major in-store price drops — expires no date — in store only
+- Etsy — Holiday hosting essentials — expires no date — no code
+- Macy's — Magical Weekends in-store surprise (Alderwood Mall) — expires no date — in store
+- Michaels — $5 rewards when you spend $30+ — expires no date — loyalty members
+- Michaels Custom Framing — 70% off personalized custom frames — expires no date — no code
+- Macy's Friends & Family — 30% off + 15% off + $20 Star Money — expires no date — select departments
+- Sephora at Kohl's — 30% off Sephora + 20% off beauty for Beauty Insiders — expires no date — free gift on $100+ 🔔 [[Gift ideas]]
+- Lyft — 30% off 3 rides — expires no date — max $6/ride
+- H&M — Up to 40% off holiday must-haves from $5.99 — expires no date — no code
+- Nordstrom Rack — Extra 20% off cold-weather accessories — expires no date — free shipping w/ Nordstrom card
+- Macy's — 10 white-elephant gifts under $50 — expires no date — 25 Days of Gifting
+- Going Flight Deals — Seattle to Bali $654 roundtrip (May, limited dates) — expires no date — Singapore Airlines
+- Fandango — $5 off 2+ movie tickets — expires 12/31/2026 — code 6946-68X2F2-33CC
+- Dell Rewards — 2X Rewards on all purchases — expires Dec 6 — Dell Rewards members
+- Too Good To Go — Discounted Surprise Bags in Portland — expires no date — app only
+- Pandora — Free bracelet with $145+ spend — expires no date — qualifying spend
+- Macy's — Friends & Family kids' toys (Barbie, Hot Wheels, LEGO) — expires no date — select toys
+- point.me — Up to 40% off — expires Sunday Dec 6 — no code
+- Michaels — Up to 60% off trees, decorations & craft kits — expires no date — $5 rewards on $30+
+- Kohl's — Exclusive 30% off savings — expires no date — no code
+- Kohl's — Extra 30% off for Kohl's Card holders — expires no date — cardholders
+
 ## 2026-12-04
 - Weee! — noodle promo — no date — shop noodles for broth or stir-fry
 - Macy's — extra 30% off clearance (DKNY, BOSS & more) — no date
