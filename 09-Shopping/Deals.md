@@ -1,5 +1,39 @@
 # Deals
 
+## 2026-12-06
+- Kohl's — up to 50% off Super Weekend Deals + Kohl's Cash (extra 40% featured) — ends Sun 12/6 — kohls.com
+- Too Good To Go — top-rated Surprise Bags in Portland — sells out daily — toogoodtogo app
+- Fabletics — 65% off everything + new doorbusters — no date — fabletics.com
+- MOD Pizza — Kids Eat Free on Sundays — Sundays — modpizza.com
+- UNiDAYS — win $50 Amazon voucher — no date — myunidays.com
+- point.me — card-perks article; also 75K miles + $300 credit offer — ends Mon 12/7 — point.me
+- Best Buy — feedback survey request (no offer) — no date — bestbuy.com
+- Michaels — trees up to 60% off + FREE 18" red velvet bow with any in-store purchase — no date — michaels.com
+- Macy's — up to 50% off women's PJs & comfy gifts — no date — macys.com
+- Wells Fargo — early SXSW Music ticket pre-sale for Visa cardholders — starts 12/8 — wellsfargo.com
+- Nordstrom — UGG featured — no date — nordstrom.com
+- DoorDash — DashPass gas savings — no date — doordash.com
+- Edmunds — Top Rated 2027 + December SUV deals (Explorer ~$2,540 below sticker) — December — edmunds.com
+- Michaels — Big Holiday Sale up to 60% off + FREE 18" bow with in-store purchase — no date — michaels.com
+- Fabletics — private invitation: Reserve Card offer — no date — fabletics.com
+- Nordstrom Rack — UGG up to 50% off — no date — nordstromrack.com
+- UNiDAYS — extra 10% off SharkNinja Beauty (Festive Drops Day 1) — limited time — myunidays.com
+- Macy's — softest gifts roundup — no date — macys.com
+- H&M — up to 20% off gifts — no date — hm.com
+- Etsy — kids gift guide — no date — etsy.com
+- Fandango — weekly movie deals — no date — fandango.com
+- HomeGoods — save on festive decor — no date — homegoods.com
+- Target — 10% off Target GiftCards, 2 days only — ends ~12/7 — target.com
+- Sephora — Year-in-Review (no offer) — no date — sephora.com
+- evo — Best of Season gift guide — no date — evo.com
+- Pandora — meaningful gifts at every price — no date — pandora.net
+- Macy's — Friends & Family up to 70% off holiday decor — no date — macys.com
+- point.me — up to 40% off annual; Premium $156 / Standard $90.30, code TT40 — ends Sun 12/6 11:59pm PT — point.me/signup/premium?coupon=TT40
+- Michaels — online Cyber Sale up to 70% off + free shipping on $39+ — ends soon — michaels.com
+- Kohl's — up to 50% off Super Weekend + extra 30% Exclusive Cardholder Event — starts today — kohls.com
+- Kohl's — up to 50% off Super Weekend + extra 30% cardholder event (dup of prior) — kohls.com
+- Weee! — 'Something good to sip' drink picks — no date — sayweee.com
+
 ## 2026-12-05
 - Bellevue Badminton Club — Holiday sale on rackets, shoes & gear — expires Dec 23 — no code
 - Fabletics — 65% off #1 seller — expires no date — no code
