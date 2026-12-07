@@ -16,6 +16,7 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 ## What it trades on (narrative — maintain by hand)
 - 2026-09-04 — Trades on robotaxi/Cybercab event reception and regulatory headlines: a disappointing Cybercab event plus an NHTSA probe (no-steering-wheel review) gapped it -3.8% back below its 50d, reversing pre-event strength
 - 2026-09-08 — Regulatory news cuts both ways now: Slovenia clearing Full Self-Driving lifted it +4% and back above its 50d (Uber fell 4% on the same headline) — international FSD approvals are a live positive swing factor alongside the NHTSA-probe overhang
+- 2026-12-07 — Merger-arbitrage is now a first-order driver: Tesla and SpaceX dissolved their special committees and ended combination talks over valuation (TSLA ~$1.62T vs SpaceX ~$1.79T), and TSLA gapped −9.8% and closed −10.4% through both its 50d and 200d — so deal-possibility headlines (revival or definitive break) now swing it alongside robotaxi/FSD news, and the premium the merger talk had put into the stock is gone, leaving the standalone auto/AI-optionality story to carry it.
 
 ## Observations log (append-only)
 - 2026-07-27 — note created.
@@ -40,3 +41,4 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 - 2026-11-26 — AUTO: opening gap -3.7%; crossed below its 200d average
 - 2026-11-27 — AUTO: crossed above its 200d average
 - 2026-11-30 — AUTO: opening gap +3.8%
+- 2026-12-07 — AUTO: -10.4% day (≥2× its typical range); opening gap -9.8%; crossed below its 50d average; crossed below its 200d average
