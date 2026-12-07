@@ -1,5 +1,10 @@
 # Deals
 
+## 2026-12-07
+- Pandora — FREE silver bangle w/ $145+ spend, or 14k gold-plated bangle w/ $250+ — expires 12/24 — pandora.net
+- Frontier — 2027 GoWild Annual Pass $399 (unlimited flights, no blackout) + 10,000 bonus Elite Status Pts; +5 miles/status per $1 on bundles — buy by 12/7 — flyfrontier.com
+- UNiDAYS — seasonal roundup: up to 70% + extra 20% + free gift; 20%+30% Sephora Collection; up to 50% movie tickets; 15% jewelry — limited time — myunidays.com
+
 ## 2026-12-06
 - Kohl's — up to 50% off Super Weekend Deals + Kohl's Cash (extra 40% featured) — ends Sun 12/6 — kohls.com
 - Too Good To Go — top-rated Surprise Bags in Portland — sells out daily — toogoodtogo app
