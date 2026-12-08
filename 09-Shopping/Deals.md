@@ -1,5 +1,49 @@
 # Deals
 
+## 2026-12-08
+- Kohl's — 30% off + Kohl's Cash for cardholders; extra 25% off Nike, $10 off $50+ jewelry & watches — no date — kohls.com
+- Weee! — breakfast picks roundup (no offer) — no date — sayweee.com
+- Lumosity — 40% off subscription (code NEWSLETTER-40-26) — no date — lumosity.com
+- Frameo — 2026 Wrapped recap (no offer) — no date — frameo.com
+- Fabletics — unused holiday offer sitting in your account — no date — fabletics.com
+- Macy's — up to 50% off embellished cardigans & sweaters — no date — macys.com
+- My Best Buy Visa (Citi) — deals on Apple gifts — no date — citi.com
+- point.me — up to 40% off annual (code TT40) + 75K miles/$300 credit card offer — ended 12/7 11:59pm PT — point.me
+- Chase Sapphire — refer a friend: 15K pts each, up to 100K bonus points — no date — chase.com
+- Michaels — up to 50% off holiday decor, crafts & baking — no date — michaels.com
+- Michaels — Big Holiday Sale: up to 60% off trees, decorations & more — no date — michaels.com
+- Michaels Rewards — exclusive member deals + FREE bow — no date — michaels.com
+- Michaels — holiday decorating final-touches roundup (no hard offer) — no date — michaels.com
+- Going — Singapore Airlines sale to Southeast Asia, $624–$787 (Apr–May travel) — no date — going.com
+- Going — 2027 State of Travel & Flight Deals report (no offer) — no date — going.com
+- H&M — holiday styling editorials (no offer) — no date — hm.com
+- MOD Pizza — buy one pizza/salad, get 50% off a second (Rewards members, 1/day) — 12/7–12/13 — modpizza.com
+- Lyft — 30% off 3 rides — ends soon — lyft.com
+- IndiGo BluChip — November account summary (no offer) — no date — goindigo.in
+- Groupon — voucher ready in account (no new offer) — no date — groupon.com
+- NerdWallet — cheapest car insurance comparison (no offer) — no date — nerdwallet.com
+- Nordstrom Rack — Free People up to 60% off + designer watches (Ferragamo) — no date — nordstromrack.com
+- Nordstrom Rack — rag & bone, Vince, Joe's up to 70% off — no date — nordstromrack.com
+- Nordstrom — last chance extra 25% off select Designer Clearance — no date — nordstrom.com
+- Macy's — 15 luxury gift picks (CHANEL, DIOR, COACH) roundup — no date — macys.com
+- Macy's — up to 70% off: 17 wrapped-&-ready gifts — no date — macys.com
+- Macy's — 20 under $20 holiday presents + extra 10–30% off select depts — no date — macys.com
+- Macy's — 30% off trending brands that rarely go on sale — no date — macys.com
+- Macy's — 30% off Donna Karan New York & more — no date — macys.com
+- Macy's — Levi's holiday sale — no date — macys.com
+- Macy's — top fragrance gifts 15% off during Friends & Family 🔔 [[Gift ideas]] — no date — macys.com
+- J.Crew Factory — extra 70% off clearance, code FROSTY70 (24 hours) — ended 12/7 — jcrew.com
+- Life Time Bellevue — membership rejoin pitch (no offer) — no date — lifetime.life
+- CardPointers — offer streak / auto-add card offers promo (no offer) — no date — cardpointers.com
+- Etsy — last-minute gift guide (no offer) — no date — etsy.com
+- Chipotle Rewards — free chips — no date — chipotle.com
+- JetBlue — 60,000 bonus TrueBlue pts (~$600 travel) with JetBlue Plus Card — no date — jetblue.com
+- ID.me Shop — 20% off Stanley, up to 30% off Samsung, Oura Ring deals — no date — shop.id.me
+- Pandora — holiday gifting guide (no offer) — no date — pandora.net
+- evo — up to 40% off last-season gear + new K2/Völkl/Line/Marker arrivals — no date — evo.com
+- The Leela — December newsletter, A Table for Good (no offer) — no date — theleela.com
+- Walgreens — scratch-to-reveal gifting surprise — no date — walgreens.com
+
 ## 2026-12-07
 - Pandora — FREE silver bangle w/ $145+ spend, or 14k gold-plated bangle w/ $250+ — expires 12/24 — pandora.net
 - Frontier — 2027 GoWild Annual Pass $399 (unlimited flights, no blackout) + 10,000 bonus Elite Status Pts; +5 miles/status per $1 on bundles — buy by 12/7 — flyfrontier.com
