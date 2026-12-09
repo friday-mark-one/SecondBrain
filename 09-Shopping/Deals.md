@@ -1,5 +1,16 @@
 # Deals
 
+## 2026-12-09
+- Macy's — 15% off beauty gift sets during Friends & Family — no date — macys.com 🔔 [[Gift ideas]]
+- Going — flight deal: Bellingham→Kahului (OGG) Hawaii $603 roundtrip (was $1,015), Dec–Apr 2027, 1-stop — price lasts 2–3 days — going.com
+- Pandora — free silver bangle with $145+ purchase (free 14k gold-plated bangle at $250+), online & in-store — no date — pandora.net
+- Michaels — Big Holiday Sale: up to 60% off + up to 50% off holiday faves & ornaments — valid 12/8–12/12 — michaels.com
+- Club Pilates Bothell — buy $100 e-gift card, get $20 bonus card (bonus valid to 12/31/27) — offer ends 12/31/26 — clubpilates.securetree.com
+- Going — Seoul, South Korea economy 60k–80k pts + $43–$90 roundtrip (Bilt), Dec 2026–Oct 2027 — no date — going.com
+- Nordstrom Rack — up to 70% off new shoe markdowns (Cole Haan, Vince, Dolce Vita) — no date — nordstromrack.com
+- Macy's — up to 40% off LEGO for everyone on your list — no date — macys.com
+- Kohl's — 30% off + Kohl's Cash; extra 25% off Nike & more — limited time — kohls.com
+
 ## 2026-12-08
 - Kohl's — 30% off + Kohl's Cash for cardholders; extra 25% off Nike, $10 off $50+ jewelry & watches — no date — kohls.com
 - Weee! — breakfast picks roundup (no offer) — no date — sayweee.com
