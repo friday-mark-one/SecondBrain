@@ -11,6 +11,8 @@ checked items automatically; unchecked ones stay for next time.
 - [ ] [[Onion]]
 - [ ] [[Garlic]]
 - [ ] [[Kabuli Channa]]
+- [ ] [[Toor Dal]]
+- [ ] [[Air Fryer Liner]]
 
 
 ## Regulars
