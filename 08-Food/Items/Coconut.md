@@ -5,5 +5,5 @@ category:
 preferred: Frozen coconut
 shelf_life_days: 180
 heads_up_days: 25
-expires: 2027-05-26
+expires: 2027-06-07
 ---

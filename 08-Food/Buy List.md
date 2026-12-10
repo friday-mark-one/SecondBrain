@@ -4,29 +4,23 @@ Add non-recipe items here as the pantry runs low. Format: `- [ ] [[Item]] | amou
 Check an item once it's bought/done — the heartbeat sweep (`vault_sweeper.py`) removes
 checked items automatically; unchecked ones stay for next time.
 
-- [ ] [[Power Crunch]]
-- [ ] [[Nurri]]
-- [ ] [[Coconut Water]]
-- [ ] [[Ghee]]
-- [ ] [[Onion]]
-- [ ] [[Garlic]]
-- [ ] [[Kabuli Channa]]
-- [ ] [[Toor Dal]]
 - [ ] [[Air Fryer Liner]]
+- [ ] [[Nurri]]
+- [ ] [[Harvest snaps]]
 
 
 ## Regulars
 
 Persistent menu — checked Regulars are unticked by the sweep, never removed.
 
-- [ ] [[Milk]]
-- [x] [[Curd]]
-- [x] [[Roti]]
-- [ ] [[Cereal]]
+- [x] [[Milk]]
+- [ ] [[Curd]]
+- [ ] [[Roti]]
+- [x] [[Cereal]]
 - [ ] [[Tofu]]
 - [x] [[Seitan]]
-- [x] [[Tempeh]]
+- [ ] [[Tempeh]]
 - [x] [[Greek Yogurt]]
 - [x] [[Roasted edamame]]
 - [ ] [[Soya chunks]]
-- [ ] [[Paneer]]
+- [x] [[Paneer]]

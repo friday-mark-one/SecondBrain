@@ -1,43 +1,64 @@
-# Grocery List — 2026-11-27
+# Grocery List — 2026-12-09
 
 ## Costco
-- [x] [[Toor Dal]] — *toor dal (split pigeon peas)* — Sambar (¾ cup, cooked)
-- [x] [[Capsicum]] — *Bell pepper* — Sambar (2)
-- [x] [[Power Crunch]] — *Power Crunch protein wafer bars* — One-off
-- [x] [[Nurri]] — *Vanilla Nurri* — One-off
-- [x] [[Coconut Water]] — *Kirkland organic coconut water* — One-off
-- [x] [[Ghee]] — *ghee* — One-off
-- [x] [[Roasted edamame]] — *roasted edamame* — Regulars
+- [x] [[Tomato]] — *roma tomatoes* — Rasam (1, boiled & smashed), Palak Paneer (1)
+- [ ] [[Toor Dal]] — *toor dal (split pigeon peas)* — Rasam (~100 ml dal water), Palak Kootu (½ cup, cooked)
+- [x] [[Ghee]] — *ghee* — Rasam (for tadka), Palak Paneer (for cooking)
+- [x] [[Coconut oil]] — *coconut oil* — Palak Kootu (for tadka)
+- [ ] [[Spinach]] — *baby spinach* — Palak Kootu (cut, 1 bunch), Palak Paneer (½ box baby spinach)
+- [ ] [[Nurri]] — *Vanilla Nurri* — One-off
+- [ ] [[Milk]] — *A2 milk organic* — Regulars
+- [ ] [[Roasted edamame]] — *roasted edamame* — Regulars
 
 ## Fred Meyer
-- [x] [[Okra]] — *okra* — Sambar (or veg of choice)
-- [x] [[Carrot]] — *carrots* — Sambar (optional)
-- [x] [[Cilantro]] — *cilantro* — Sambar (to garnish)
-- [x] [[Beans]] — *Frozen green beans* — Beans poriyal (cut, of choice)
-- [x] [[Onion]] — *Red onions* — One-off
-- [x] [[Tempeh]] — *tempeh* — Regulars
+- [ ] [[Tomato]] — *roma tomatoes* — Rasam (1, boiled & smashed), Palak Paneer (1)
+- [x] [[Cilantro]] — *cilantro* — Rasam (to garnish)
+- [x] [[Spinach]] — *baby spinach* — Palak Kootu (cut, 1 bunch), Palak Paneer (½ box baby spinach)
+- [x] [[Onion]] — *Red onions* — Palak Paneer (1 medium)
+- [x] [[Ginger]] — *fresh ginger* — Palak Paneer (1 inch)
+- [x] [[Fresh Cream]] — *heavy cream* — Palak Paneer (to finish)
+- [x] [[Sesame oil]] — *toasted sesame oil* — Puliyodharai (150 ml)
+- [x] [[Lemon]] — *Green lime* — Channa sundal (½, juiced)
+- [ ] [[Cereal]] — *Ghost protein cereal peanut butter* — Regulars
 - [ ] [[Greek Yogurt]] — *Flavored chobani Greek yogurt* — Regulars
+### 🏠 Household
+- [ ] [[Air Fryer Liner]] — *air fryer parchment paper liners* — One-off
 
 ## Indian Store
-- [x] [[Groundnut oil]] — *peanut oil* — Sambar (2 tbsp), Beans poriyal (2 tsp), Peanut Chutney (for roasting & tadka)
-- [x] [[Mustard]] — *mustard seeds* — Sambar (½ tsp), Beans poriyal (½ tsp), Peanut Chutney (for tadka)
-- [x] [[Asafotida]] — *asafoetida (hing)* — Sambar (a pinch), Beans poriyal (a pinch)
-- [x] [[Fenugreek seeds]] — *fenugreek seeds (methi)* — Sambar (pinch (fenugreek))
-- [x] [[Curry leaves]] — *fresh curry leaves* — Sambar (few), Peanut Chutney (few)
-- [x] [[Okra]] — *okra* — Sambar (or veg of choice)
-- [x] [[Brinjal]] — *eggplant* — Sambar (optional)
-- [x] [[Pearl onions]] — *pearl onions* — Sambar (optional)
-- [x] [[Drumstick]] — *moringa drumsticks* — Sambar (optional)
-- [x] [[Tamarind paste]] — *tamarind paste* — Sambar (~150 ml tamarind water), Peanut Chutney (2 spoons)
-- [x] [[Channa dal]] — *chana dal* — Beans poriyal (1 tsp)
-- [x] [[Green chilli]] — *Thai green chillies* — Beans poriyal (or dry red chili, as per requirement), Peanut Chutney (8)
-- [x] [[Curry powder]] — *curry powder* — Beans poriyal (as required)
-- [x] [[Blanched peanuts]] — *blanched peanuts* — Peanut Chutney (1.3 cups, roasted)
-- [x] [[Roasted gram]] — *roasted chana dal* — Peanut Chutney (~⅓ of peanuts)
-- [x] [[Garlic]] — *Frozen peeled garlic* — Peanut Chutney (6 cloves), One-off
-- [x] [[Coconut]] — *Frozen coconut* — Peanut Chutney (3 spoons)
-- [x] [[Curd]] — *plain low fat yogurt* — Regulars
-- [x] [[Roti]] — *Uncooked phulka roti* — Regulars
+- [x] [[Tamarind paste]] — *tamarind paste* — Rasam (~75 ml tamarind water), Puliyodharai (100 g, soaked 30 min)
+- [x] [[Sambar powder]] — *sambar powder* — Rasam (2 tsp)
+- [x] [[Asafotida]] — *asafoetida (hing)* — Rasam (a pinch), Palak Kootu (a pinch), Puliyodharai (gooseberry size, solid), Channa sundal (a pinch)
+- [x] [[Pepper jeera powder]] — *pepper cumin powder* — Rasam (to taste)
+- [x] [[Mustard]] — *mustard seeds* — Rasam (for tadka), Palak Kootu (for tadka), Puliyodharai (1 tbsp), Channa sundal (½ tsp)
+- [x] [[Cumin seeds]] — *cumin seeds* — Rasam (for tadka), Palak Kootu (1 tsp), Palak Paneer (1 tsp)
+- [x] [[Coconut]] — *Frozen coconut* — Palak Kootu (1 small lid)
+- [x] [[Green chilli]] — *Thai green chillies* — Palak Kootu (2-3), Palak Paneer (5 small), Channa sundal (1–2, slit)
+- [x] [[Peppercorns]] — *black peppercorns* — Palak Kootu (2-3 corns)
+- [x] [[Roasted gram]] — *roasted chana dal* — Palak Kootu (2-3 tsp)
+- [x] [[Dry red chilli]] — *dried red chillies* — Palak Kootu (1-2), Puliyodharai (150 g)
+- [ ] [[Paneer]] — *Low fat paneer* — Palak Paneer (cut, soaked), Regulars
+- [x] [[Garlic]] — *Frozen peeled garlic* — Palak Paneer (4 cloves)
+- [x] [[Cinnamon]] — *cinnamon sticks* — Palak Paneer (1 piece)
+- [x] [[Elaichi full]] — *green cardamom pods* — Palak Paneer (3-4 pods)
+- [x] [[Bay leaf]] — *bay leaves* — Palak Paneer (1)
+- [x] [[Kasuri methi]] — *kasuri methi (dried fenugreek leaves)* — Palak Paneer (1 tsp + extra)
+- [x] [[Garam masala]] — *garam masala* — Palak Paneer (½ tsp)
+- [x] [[Coriander seeds]] — *coriander seeds* — Puliyodharai (4 tbsp)
+- [x] [[Channa dal]] — *chana dal* — Puliyodharai (3 tbsp), Channa sundal (1 tsp)
+- [x] [[Blanched peanuts]] — *blanched peanuts* — Puliyodharai (100 g, peeled)
+- [x] [[Curry leaves]] — *fresh curry leaves* — Puliyodharai (4 strips), Channa sundal (1 sprig)
+- [x] [[Turmeric]] — *turmeric powder* — Puliyodharai (1 tsp), Channa sundal (¼ tsp)
+- [x] [[Fenugreek seeds]] — *fenugreek seeds (methi)* — Puliyodharai (1½ tsp)
+- [x] [[Kallu uppu]] — *rock salt (kallu uppu)* — Puliyodharai (2 tbsp (rock salt))
+- [x] [[Jaggery]] — *jaggery* — Puliyodharai (½ tsp)
+- [x] [[Crystal sona masoori rice]] — *Crystal sona masoori rice* — Puliyodharai (cooked, to serve)
+- [x] [[Channa]] — *chickpeas (kala chana)* — Channa sundal (1 cup, soaked overnight)
+- [x] [[Groundnut oil]] — *peanut oil* — Channa sundal (2 tsp)
+- [x] [[Shredded coconut]] — *shredded coconut* — Channa sundal (2 tbsp (optional))
+- [x] [[Himalayan pink salt]] — *Himalayan pink salt* — Channa sundal (to taste)
 
 ## Whole foods
-- [x] [[Seitan]] — *Uptons natural seitan chorizo* — Regulars
+- [ ] [[Seitan]] — *Uptons natural seitan chorizo* — Regulars
+
+## ⚠️ Needs a store assigned
+- [ ] [[Harvest snaps]] — *Flavored - tomato basil, black pepper, white cheddar* — One-off

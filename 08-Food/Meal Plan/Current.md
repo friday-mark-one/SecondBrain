@@ -1,22 +1,29 @@
-# Meal Plan — week of 2026-11-28
+# Meal Plan — week of 2026-12-10
 
-## Sat 11-28
+## Fri 12-11
 ### Lunch
-- [[Sambar]]
-- [[Beans poriyal]]
+- [[Rasam]]
+- [[Palak Kootu]]
 ### Dinner
-- [[Peanut Chutney]]
+- [[Palak Paneer]]
 
-## Sun 11-29
+## Sat 12-12
 ### Lunch
-- [[Sambar]]
-- [[Beans poriyal]]
+- [[Rasam]]
+- [[Palak Kootu]]
 ### Dinner
-- [[Peanut Chutney]]
+- [[Palak Paneer]]
 
-## Mon 11-30
+## Sun 12-13
 ### Lunch
-- [[Sambar]]
-- [[Beans poriyal]]
+- [[Puliyodharai]]
+- [[Channa sundal]]
 ### Dinner
-- [[Peanut Chutney]]
+* Chipotle
+
+## Mon 12-14
+### Lunch
+- [[Puliyodharai]]
+- [[Channa sundal]]
+### Dinner
+* Chipotle

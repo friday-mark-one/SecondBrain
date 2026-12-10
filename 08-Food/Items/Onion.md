@@ -5,5 +5,5 @@ category:
 preferred: Red onions
 shelf_life_days: 30
 heads_up_days: 3
-expires: 2026-12-27
+expires: 2027-01-08
 ---
