@@ -22,7 +22,7 @@
 - [x] [[Cereal]] — *Ghost protein cereal peanut butter* — Regulars
 - [x] [[Greek Yogurt]] — *Flavored chobani Greek yogurt* — Regulars
 ### 🏠 Household
-- [ ] [[Air Fryer Liner]] — *air fryer parchment paper liners* — One-off
+- [x] [[Air Fryer Liner]] — *air fryer parchment paper liners* — One-off
 
 ## Indian Store
 - [x] [[Tamarind paste]] — *tamarind paste* — Rasam (~75 ml tamarind water), Puliyodharai (100 g, soaked 30 min)
@@ -58,7 +58,7 @@
 - [x] [[Himalayan pink salt]] — *Himalayan pink salt* — Channa sundal (to taste)
 
 ## Whole foods
-- [ ] [[Seitan]] — *Uptons natural seitan chorizo* — Regulars
+- [x] [[Seitan]] — *Uptons natural seitan chorizo* — Regulars
 
 ## ⚠️ Needs a store assigned
 - [x] [[Harvest snaps]] — *Flavored - tomato basil, black pepper, white cheddar* — One-off
