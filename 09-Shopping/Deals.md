@@ -1,5 +1,44 @@
 # Deals
 
+## 2026-12-10
+- Weee! — broth/stock roundup (no offer) — no date — sayweee.com
+- Fabletics — Cyberfest sale ends tonight 11:59pm PT — expires 12/9 — fabletics.com
+- Lyft — $10 off your next Black ride — no date — lyft.com
+- Macy's — up to 50% off women's pajamas — no date — macys.com
+- Going — new flight deals from saved destinations (Hawaii new dates + 1 deal) — no date — going.com
+- Vivmark Residential — apartment open house — event 12/12, 10am–4pm — equityapartments.com
+- NerdWallet — Fed raised rates 25bps; savings impact explainer (no offer) — nerdwallet.com
+- point.me — Seoul economy from 10K pts, London business from 21K + 2 transfer bonuses — no date — point.me
+- DoorDash — "Make today taste a little different" (no offer) — doordash.com
+- Michaels — New Year's Eve party essentials roundup (no hard offer) — michaels.com
+- Macy's — up to 70% off fine jewelry gifts — no date — macys.com
+- Lenovo — new innovations showcase (no offer) — lenovo.com
+- H&M — flash sale: 25% off — no date — hm.com
+- Doctor On Demand — virtual care for digestion, nutrition & mood (no offer) — doctorondemand.com
+- Frontier — buy miles, earn up to 150% bonus — ends 12/30/26 — flyfrontier.com
+- Life Time — weekly wellness guide (no offer) — lifetime.life
+- Macy's — DIOR fragrance gift guide (10 ideas) — no date — macys.com 🔔 [[Gift ideas]]
+- Chipotle Rewards — points reminder (no offer) — chipotle.com
+- Edmunds — Lucid Gravity GT-S review + RAV4 PHEV news (no offer) — edmunds.com
+- Nordstrom Rack — TUMI up to 40% off, SPANX up to 60% off — no date — nordstromrack.com
+- Walmart Reviews — product review request (no offer) — walmart.com
+- Autopilot — Coinbase now supported; 3 months Coinbase One Preferred free — no date — joinautopilot.com
+- PointsYeah — Amex Platinum welcome offer up to 175K pts ($12K spend/6mo) — no date — pointsyeah.com
+- Famous Footwear — extra 20% off select styles (Rewards) + Franco Sarto Hilda boot $59.99 — no date — famousfootwear.com
+- Etsy — holiday party planning playbook (no offer) — etsy.com
+- ID.me Shop — 2026 gift guide up to 60% off (Under Armour, Samsung, Comfrt) — no date — shop.id.me
+- Pandora — Harry Potter collection launch (no offer) — pandora.com
+- evo — new Patagonia & The North Face arrivals (no offer) — evo.com
+- Going — Scandinavia flights $467–$562 (Jan–May travel) — no date — going.com
+- Walmart Customer Experience — survey, entry to win $1,000 gift card — no date — walmart.com
+- Macy's — I.N.C. up to 50% off during Friends & Family — no date — macys.com
+- The Leela — Leela DISCOVERY loyalty program intro (no offer) — theleela.com
+- point.me — holiday spending could earn a free flight; Amex 175K pts card offer — no date — point.me
+- Fabletics — Cyberfest final hours, ends tonight — expires 12/9 — fabletics.com
+- Michaels — Big Holiday Sale up to 60% off trees, decorations & more — no date — michaels.com
+- Kohl's — 30% off + $10 off $50+ jewelry & watches — no date — kohls.com
+- KrisFlyer — monthly account statement (no offer) — singaporeair.com
+
 ## 2026-12-09
 - Macy's — 15% off beauty gift sets during Friends & Family — no date — macys.com 🔔 [[Gift ideas]]
 - Going — flight deal: Bellingham→Kahului (OGG) Hawaii $603 roundtrip (was $1,015), Dec–Apr 2027, 1-stop — price lasts 2–3 days — going.com
