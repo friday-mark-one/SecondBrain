@@ -5,13 +5,13 @@
 - [ ] [[Toor Dal]] — *toor dal (split pigeon peas)* — Rasam (~100 ml dal water), Palak Kootu (½ cup, cooked)
 - [x] [[Ghee]] — *ghee* — Rasam (for tadka), Palak Paneer (for cooking)
 - [x] [[Coconut oil]] — *coconut oil* — Palak Kootu (for tadka)
-- [ ] [[Spinach]] — *baby spinach* — Palak Kootu (cut, 1 bunch), Palak Paneer (½ box baby spinach)
-- [ ] [[Nurri]] — *Vanilla Nurri* — One-off
-- [ ] [[Milk]] — *A2 milk organic* — Regulars
-- [ ] [[Roasted edamame]] — *roasted edamame* — Regulars
+- [x] [[Spinach]] — *baby spinach* — Palak Kootu (cut, 1 bunch), Palak Paneer (½ box baby spinach)
+- [x] [[Nurri]] — *Vanilla Nurri* — One-off
+- [x] [[Milk]] — *A2 milk organic* — Regulars
+- [x] [[Roasted edamame]] — *roasted edamame* — Regulars
 
 ## Fred Meyer
-- [ ] [[Tomato]] — *roma tomatoes* — Rasam (1, boiled & smashed), Palak Paneer (1)
+- [x] [[Tomato]] — *roma tomatoes* — Rasam (1, boiled & smashed), Palak Paneer (1)
 - [x] [[Cilantro]] — *cilantro* — Rasam (to garnish)
 - [x] [[Spinach]] — *baby spinach* — Palak Kootu (cut, 1 bunch), Palak Paneer (½ box baby spinach)
 - [x] [[Onion]] — *Red onions* — Palak Paneer (1 medium)
@@ -19,8 +19,8 @@
 - [x] [[Fresh Cream]] — *heavy cream* — Palak Paneer (to finish)
 - [x] [[Sesame oil]] — *toasted sesame oil* — Puliyodharai (150 ml)
 - [x] [[Lemon]] — *Green lime* — Channa sundal (½, juiced)
-- [ ] [[Cereal]] — *Ghost protein cereal peanut butter* — Regulars
-- [ ] [[Greek Yogurt]] — *Flavored chobani Greek yogurt* — Regulars
+- [x] [[Cereal]] — *Ghost protein cereal peanut butter* — Regulars
+- [x] [[Greek Yogurt]] — *Flavored chobani Greek yogurt* — Regulars
 ### 🏠 Household
 - [ ] [[Air Fryer Liner]] — *air fryer parchment paper liners* — One-off
 
@@ -61,4 +61,4 @@
 - [ ] [[Seitan]] — *Uptons natural seitan chorizo* — Regulars
 
 ## ⚠️ Needs a store assigned
-- [ ] [[Harvest snaps]] — *Flavored - tomato basil, black pepper, white cheddar* — One-off
+- [x] [[Harvest snaps]] — *Flavored - tomato basil, black pepper, white cheddar* — One-off
