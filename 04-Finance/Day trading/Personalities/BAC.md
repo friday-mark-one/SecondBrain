@@ -30,3 +30,4 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 - 2026-09-30 — AUTO: crossed below its 200d average. Headlines: JPM vs. BAC: The Bank Built to Sustain Dividend Growth When Markets Turn | Cramer Says Buy Apple Before New Phone Comes Out. Because Apple’s Duo Model Is, “Kind Of Astounding” | JPMorgan Trades Below 50-Day SMA: Buy, Sell or Hold the Stock?
 - 2026-10-14 — AUTO: -4.8% day (≥2× its typical range); opening gap -7.7%; volume 3.3× normal
 - 2026-11-04 — AUTO: opening gap +3.2%
+- 2026-12-10 — AUTO: new 52-week low
