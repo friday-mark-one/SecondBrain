@@ -5,15 +5,12 @@ hint: general todo list
 pinned: true
 ---
 
-- [ ] Masters final presentation 
 - [ ] Apartment hunt
 - [ ] Diversify assets
-- [ ] Figure out tax for next year
 - [ ] Do projects
 - [ ] PERM restart
 - [ ] Buy cap 
 - [ ] Change internet provider
-- [ ] Mac mini update
 - [ ] Car seat belt not tight
 - [ ] Mira global entry 
 - [ ] 401k rollover
