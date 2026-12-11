@@ -64,7 +64,8 @@ pinned: true
 - [ ] AI that talks like me
     - [ ] Train on my WhatsApp chats
 - [ ] Automate movie ticket booking with AI clicking buttons on the browser by visually looking at it
-- [x] Notification logger - never miss a notification again
+- [ ] Notification logger - never miss a notification again
+- [ ] Credit card churning app
 - [ ] Food journal app
 - [ ] Restart Digital Quarantine
     - [x] Screen overlay or something different
