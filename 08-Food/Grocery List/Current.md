@@ -2,7 +2,7 @@
 
 ## Costco
 - [x] [[Tomato]] — *roma tomatoes* — Rasam (1, boiled & smashed), Palak Paneer (1)
-- [ ] [[Toor Dal]] — *toor dal (split pigeon peas)* — Rasam (~100 ml dal water), Palak Kootu (½ cup, cooked)
+- [x] [[Toor Dal]] — *toor dal (split pigeon peas)* — Rasam (~100 ml dal water), Palak Kootu (½ cup, cooked)
 - [x] [[Ghee]] — *ghee* — Rasam (for tadka), Palak Paneer (for cooking)
 - [x] [[Coconut oil]] — *coconut oil* — Palak Kootu (for tadka)
 - [x] [[Spinach]] — *baby spinach* — Palak Kootu (cut, 1 bunch), Palak Paneer (½ box baby spinach)
@@ -36,7 +36,7 @@
 - [x] [[Peppercorns]] — *black peppercorns* — Palak Kootu (2-3 corns)
 - [x] [[Roasted gram]] — *roasted chana dal* — Palak Kootu (2-3 tsp)
 - [x] [[Dry red chilli]] — *dried red chillies* — Palak Kootu (1-2), Puliyodharai (150 g)
-- [ ] [[Paneer]] — *Low fat paneer* — Palak Paneer (cut, soaked), Regulars
+- [x] [[Paneer]] — *Low fat paneer* — Palak Paneer (cut, soaked), Regulars
 - [x] [[Garlic]] — *Frozen peeled garlic* — Palak Paneer (4 cloves)
 - [x] [[Cinnamon]] — *cinnamon sticks* — Palak Paneer (1 piece)
 - [x] [[Elaichi full]] — *green cardamom pods* — Palak Paneer (3-4 pods)
