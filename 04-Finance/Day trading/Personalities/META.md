@@ -42,3 +42,4 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 - 2026-12-07 — AUTO: crossed above its 200d average
 - 2026-12-08 — AUTO: crossed above its 50d average
 - 2026-12-09 — AUTO: crossed below its 50d average
+- 2026-12-11 — AUTO: crossed above its 50d average

@@ -14,7 +14,8 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 <!-- personality:generated:end -->
 
 ## What it trades on (narrative — maintain by hand)
-- (add what this name trades on)
+
+- 2026-12-11 — Trades primarily on the crude tape: an oil rout to four-month lows (Iran war risk premium unwinding after Israel replaced Netanyahu, plus IEA's 2.7 mb/d 2026 demand-decline forecast) knocked XOM -5.3% through its 200d. Oil-price direction and OPEC/IEA supply-demand headlines are the swing factor; single-name news is secondary.
 
 ## Observations log (append-only)
 - 2026-07-27 — note created.
@@ -31,3 +32,4 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 - 2026-11-05 — AUTO: crossed below its 50d average
 - 2026-11-12 — AUTO: crossed above its 50d average
 - 2026-11-16 — AUTO: crossed below its 50d average
+- 2026-12-11 — AUTO: -5.3% day (≥2× its typical range); opening gap -4.0%; crossed below its 200d average

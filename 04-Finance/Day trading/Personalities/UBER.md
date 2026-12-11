@@ -17,6 +17,7 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 - 2026-08-04 — Trades on the autonomous-ride race with Waymo (Waymo's latest announcement is a live swing factor) plus mobility/AV-ecosystem news; crossed back above its 50d
 - 2026-08-05 — Q2 bookings guidance disappointed and the stock fell ~5% even as bookings growth stayed strong — earnings now trade on forward guidance more than the print; CEO is doubling down on the robotaxi push, so robotaxi/AV-ecosystem headlines (Waymo, Tesla robotaxi, AV regulation) remain the swing narrative.
 - 2026-09-08 — Tesla's Cybercab rollout is now the live negative swing factor: Slovenia's FSD clearance had Wall Street sizing up the Cybercab threat and knocked UBER -4% back below its 50d; insider buying ($5.3M after job cuts) is a minor counterpoint
+- 2026-12-11 — Analyst tape has turned into a live negative swing factor: MoffettNathanson cut to neutral ($82 PT) and Guggenheim/Wells Fargo/Arete cut targets on robotaxi competition and slowing mobility bookings, driving UBER to a fresh 52-week low (~$60).
 
 ## Observations log (append-only)
 - 2026-07-27 — note created.
@@ -40,3 +41,4 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 - 2026-12-08 — AUTO: new 52-week low
 - 2026-12-09 — AUTO: new 52-week low
 - 2026-12-10 — AUTO: new 52-week low
+- 2026-12-11 — AUTO: new 52-week low
