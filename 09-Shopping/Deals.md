@@ -1,5 +1,28 @@
 # Deals
 
+## 2026-12-11
+- Fabletics — Holiday offer: still-shopping sale event — no date — fabletics.com
+- My Best Buy Visa (Citi) — promotional APR offer, activate by 1/4/2027 — expires 1/4/2027 — citi.com
+- Going — new Hawaii dates added to saved-destination flight alerts — no date — going.com
+- H&M — party-season outfit edit without the splurge (no hard offer) — no date — hm.com
+- Points Insider (PointsYeah) — Southwest elite status on sale; Hyatt + Etihad partnership expansion — no date — pointsyeah.com
+- Interactive Brokers — referral: USD 200 per referral, up to USD 6,000 lifetime — no date — interactivebrokers.com
+- Meta — up to 25% off AI glasses — no date — metamail.com
+- NerdWallet — high-yield savings rates moving up; account comparison — no date — nerdwallet.com
+- Fandango — 30 Days of Anime free on the house — no date — fandango.com
+- Canva — Canva Print relaunch (no offer) — no date — canva.com
+- Bilt — new travel benefits: rental car booking + improved search — no date — bilt.com
+- Pandora — members only: 20% off puffy hearts — no date — pandora.com
+- Sephora at Kohl's — 30% off Sephora Collection + 20% off beauty for Beauty Insiders; free gift at $100 — no date — kohls.com 🔔 [[Gift ideas]]
+- My Best Buy Visa (Citi) — bonus offer ends 12/31/26 — expires 12/31/26 — citi.com
+- H&M — Holiday Deals of the Day, gifts from $9.99 — no date — hm.com
+- Etsy — very merry holiday gift discoveries edit (no offer) — no date — etsy.com
+- Huel — order by 12/17 for Christmas delivery — expires 12/17/26 — huel.com
+- Lenovo US — 4-Day Sale, last day — expires 12/10/26 — lenovo.com
+- Too Good To Go — surplus food bags at half price or less nearby — no date — toogoodtogo.com
+- Kohl's — save 30% + Kohl's Cash for holiday looks — no date — kohls.com
+- Educative — Year End pricing early: Educative Unlimited up to 60% off — no date — educative.io
+
 ## 2026-12-10
 - Weee! — broth/stock roundup (no offer) — no date — sayweee.com
 - Fabletics — Cyberfest sale ends tonight 11:59pm PT — expires 12/9 — fabletics.com
