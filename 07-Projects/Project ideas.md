@@ -49,10 +49,11 @@ pinned: true
 
 ### QoL ideas
 - [ ] Automation for US visa appointment scheduling
+- [ ] Fix my Wi-Fi
 - [ ] Reverse engineer TV without ads
 - [ ] Leetcode premium Chrome extension
 - [ ] Jetlag helper
-- [ ] Famil
+- [ ] Family tree app
 - [ ] AI that knows everything about me - Jarvis with home integration and rag llm
 - [ ] AI personal assistant
     - [ ] Custom trigger word to wake up / a chain on my neck with a button I can push to talk
