@@ -49,7 +49,7 @@ pinned: true
 
 ### QoL ideas
 - [ ] Automation for US visa appointment scheduling
-- [ ] Fix my Wi-Fi
+- [ ] Fix my Wi-Fi network
 - [ ] Reverse engineer TV without ads
 - [ ] Leetcode premium Chrome extension
 - [ ] Jetlag helper
