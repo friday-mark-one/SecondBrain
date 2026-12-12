@@ -1,5 +1,50 @@
 # Deals
 
+## 2026-12-12
+- Pinterest — Pichwai/Lippan wall-art search ideas (no offer) — no date — pinterest.com
+- Fabletics — VIP flash sale bonus offer (690 reward pts available) — no date — fabletics.com
+- Macy's — One Day Sale: 50-75% off fine jewelry; $199 diamond studs (reg $1,100) + up to $100 gift card — no date — macys.com
+- J.Crew Factory — 60-70% off holiday steals — no date — jcrew.com
+- Amica — free auto insurance policy review — no date — amica.com
+- Michaels — free kids' in-store holiday event — no date — michaels.com
+- My Best Buy Visa (Citi) — up to 50% off giftable tech — no date — citi.com
+- Macy's — One Day Sale: cashmere from $49.99, 40-50% off sweaters — no date — macys.com
+- Lumosity — holiday game unlocks, new games weekly (no offer) — no date — lumosity.com
+- Aroma — Butter Chicken with naan $16, naan $3.99-5.99, mango lassi $4 — no date — order online
+- VeSync — 36% off selected items (Levoit/Etekcity) — no date — vesync.com
+- Autopilot — portfolio out of sync with flagship fund rebalance (no offer) — no date — joinautopilot.com
+- Meta — up to 25% off AI glasses frames & Rx lenses — no date — meta.com
+- Hallmark — $5 off $10 purchase — no date — hallmark.com
+- NerdWallet — Fed raised rates; window to consolidate card debt into a loan — no date — nerdwallet.com
+- Etsy — heirloom-era gift edit from small shops (no offer) — no date — etsy.com
+- Going — Korean Air & Cathay Pacific Asia fares $840-930 (Jan-May/Aug-Oct) — no date — going.com
+- Yuan Spa — holiday gift card bonus: $100→$10, $250→$25 or hydrotherapy pass, $500→$60 Yuan Cash — no date — theyuanspa.com
+- Life Time — holiday rejoin offer + class schedule (no hard offer) — no date — lifetime.life
+- Macy's — 25 Days of Gifting kids' edit: dolls, hoodies, bag charms $32.50-110 — no date — macys.com
+- Michaels Custom Framing — 70% off custom framing — no date — michaelscustomframing.com
+- Nordstrom Rack — holiday outfits up to 60% off — no date — nordstromrack.com
+- H&M — sweaters from $12.99, today only — expires today — hm.com
+- NerdWallet — cheap car insurance comparison — no date — nerdwallet.com
+- Fandango — weekend movie guide (no offer) — no date — fandango.com
+- Lenovo Rewards — new rewards points credited — no date — lenovo.com
+- Macy's — One Day Sale gift edition: 20% off fragrance (Prada & more) — no date — macys.com
+- The Leela — holiday season stay invitation/offer — no date — theleela.com
+- Google Play — digital gift cards for holidays — no date — play.google.com
+- Kohl's — save 30% + $10 off $50 jewelry & watches — no date — kohls.com
+- Michaels — 60% off holiday must-haves + free scented candle in store — no date — michaels.com
+- Kohl's — save 30% + $10 off $50 jewelry & watches (repeat send) — no date — kohls.com
+- Macy's Friends & Family — 30% off best gifts, 15% off beauty, $20 Star Money; ends tonight — expires today — code FRIEND
+- Lyft — flat-price airport rides — no date — lyft.com
+- Michaels — holiday decor tips (no offer) — no date — michaels.com
+- Macy's Friends & Family — 15% off Lancome, Estee Lauder, Clinique beauty & fragrance sets; ends tonight — expires today — code FF15 🔔 [[Gift ideas]]
+- Nordstrom Rack — festive contemporary shoes edit — no date — nordstromrack.com
+- Sephora at Kohl's — 30% off Sephora Collection + 20% off beauty Insiders, free gift at $100 (same as 12/11 send) — no date — kohls.com
+- Hallmark — free card coupon — no date — hallmark.com
+- Macy's — 25 Days of Gifting tech: smart glasses, Garmin Forerunner 970 20-30% off — no date — macys.com
+- Macy's Friends & Family — 30% off brands + 15% off beauty, $20 Star Money; last hours — expires today — code FRIEND
+- Michaels — holiday checklist ideas (no offer) — no date — michaels.com
+- Kohl's — save 30% + Kohl's Cash on holiday looks — no date — kohls.com
+
 ## 2026-12-11
 - Fabletics — Holiday offer: still-shopping sale event — no date — fabletics.com
 - My Best Buy Visa (Citi) — promotional APR offer, activate by 1/4/2027 — expires 1/4/2027 — citi.com
