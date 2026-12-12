@@ -48,7 +48,8 @@ pinned: true
 - [x] AI fashion store
 
 ### QoL ideas
-- [ ] Automation for us visa appointment scheduling
+- [ ] Automation for US visa appointment scheduling
+- [ ] Reverse engineer TV without ads
 - [ ] Leetcode premium Chrome extension
 - [ ] Jetlag helper
 - [ ] AI that knows everything about me - Jarvis with home integration and rag llm
