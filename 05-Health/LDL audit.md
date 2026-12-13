@@ -69,15 +69,19 @@ Weekly saturated-fat ledger. Assumes 1 tsp ghee per cooked dish, 2 dishes/day.
 
 | Source | Freq/wk | Sat fat/wk | Share |
 |---|---|---|---|
-| [[Ghee]] in lunch/dinner | ~14 tsp | ~42g | 42% |
-| Huel Black Edition RTD (400 cal) | 3.5 | ~21g | 21% |
-| GHOST cereal (1 cup) | 3.5 | ~12g | 12% |
-| [[Milk]] with cereal (2%) | 3.5 cups | ~10.5g | 10% |
-| Nurri ultra-filtered shake | 3.5 | ~5g | 5% |
-| Seitan / tempeh / tofu lunch | 7 | ~5g | 5% |
-| Curd + Greek yogurt | 1 | ~3g | 3% |
-| Edamame / Harvest Snaps | 3 | ~1.5g | 1.5% |
-| **Total** | | **~100g** | **~14g/day** |
+| [[Ghee]] in lunch/dinner | ~14 tsp | ~42g | 38% |
+| Huel Black Edition RTD (400 cal) | 3.5 | ~21g | 19% |
+| GHOST cereal (1 cup) | 3.5 | ~12g | 11% |
+| [[Milk]] with cereal (2%) | 3.5 cups | ~10.5g | 9.5% |
+| Power Crunch bar | 2 (unconfirmed) | ~10g | 9% |
+| Nurri ultra-filtered shake | 3.5 | ~5g | 4.8% |
+| Seitan / tempeh / tofu lunch | 7 | ~5g | 4.5% |
+| [[Curd]] | 1 | ~2g | 2% |
+| Greek yogurt (Oikos cup) | 1 | ~1.5g | 1.4% |
+| Edamame / Harvest Snaps | 3 | ~1.5g | 1.4% |
+| **Total** | | **~111g** | **~16g/day** |
+
+Without Power Crunch: ~100g/wk ≈ 14g/day. Power Crunch frequency was never stated — it is the cheapest single deletion available (no substitute needed, no cooking involved).
 
 Breakfast alone (Huel + cereal + milk) = ~44%. Ghee = ~42%. **Two items = ~85% of all saturated fat.**
 
