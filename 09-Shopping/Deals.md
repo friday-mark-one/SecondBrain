@@ -1,5 +1,30 @@
 # Deals
 
+## 2026-12-13
+- Macy's — Hotel Collection luxury bedding 60% off, throws $60 & under — no date — One Day Sale
+- Macy's — 40% off women's dresses, up to 70% off men's suits — no date — One Day Sale, holiday party edit
+- Macy's — 25 Days of Gifting: fragrance/gift edit (Parfums de Marly $460, Pandora) — no date — expert gift picks 🔔 [[Gift ideas]]
+- Macy's — PJs from $11.99, up to 60% off gifts — expires 12/13 — One Day Sale
+- Fabletics — 60% off + bonus 10% off — no date — member teaser
+- Summit at Snoqualmie — season passes from $479 — no date — 9" new snow, West opening soon
+- Lenovo US — latest innovations lineup — no date — no code in email body
+- My Lenovo Rewards — rewards to redeem — no date — points expiring, log in to check
+- Nordstrom Rack — $10 off for Nordy Club members — no date — members only
+- Nordstrom — up to 60% off Designer Clearance — no date — online + in store
+- Michaels — up to 60% off trees & ribbon — no date — Christmas decor
+- Michaels — Big Holiday Sale final day, TWO 40% off coupons, free scented jar candle w/ in-store purchase — expires today (12/12) — in-store candle
+- Edmunds — December lease deals + best-MPG SUV list — no date — editorial, not a store promo
+- Chipotle Rewards — free chips to claim — no date — rewards account, Bharath
+- H&M — up to 50% off PJs & loungewear — expires today (12/12) — one day only
+- Fandango — holiday movie deals — no date — ticket promos
+- Etsy — holiday gifting / deals hub — no date — no specific offer
+- Pandora — free bracelet with qualifying spend — no date — spend threshold, holiday gift
+- Kohl's — extra 40% off, up to 50% off deals + $15 Kohl's Cash per $50 — no date — Super Weekend
+- Kohl's — extra 40% off today, $15 Kohl's Cash per $50 — expires today (12/12) — duplicate send of Super Weekend
+- Weee! — grocery/flavor promo — no date — no code in email body
+- PointsYeah / moomoo — up to $1,000 NVDA stock + 8.1% APY for new accounts — expires 12/31 — $500 min deposit, $100 trading coupons
+- Pinterest — recommended searches (Lippan/Aipan art, Indian wall decor) — no date — not a store promo
+
 ## 2026-12-12
 - Pinterest — Pichwai/Lippan wall-art search ideas (no offer) — no date — pinterest.com
 - Fabletics — VIP flash sale bonus offer (690 reward pts available) — no date — fabletics.com
