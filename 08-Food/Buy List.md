@@ -7,6 +7,7 @@ checked items automatically; unchecked ones stay for next time.
 - [ ] [[Air Fryer Liner]]
 - [ ] [[Nurri]]
 - [ ] [[Harvest snaps]]
+- [ ] [[Peas]]
 
 
 ## Regulars
