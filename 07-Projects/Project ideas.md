@@ -9,21 +9,19 @@ pinned: true
 
 ### Business ideas
 - [ ] Developing good taste in the age of AI
-- [ ] 3D video with side by side stereo optical illusion - Instagram Page 
+- [ ] 3D video with side by side stereo optical illusion — TikTok / Instagram / YouTube Shorts
 - [ ] Food recall tracker
 - [ ] 3D printer marketplace for people to print stuff (shef but for 3D printers)
 - [ ] Fun game or exercise to prevent brain rot from ai takeover ( especially for aging people and maybe young people too )
 - [ ] Openworld like Minecraft, but people use AI and software to build the world - very vague idea
 - [ ] Vegetarian friendly menu for any menu url with photo of how it looks
 - [ ] OOO reason generator with personalization and flexibility of configuration
-- [ ] Passwords with words that allow faster typing - characters distributed across 2 fingers
 - [ ] AI video or not - AI pic or not website - Score users - Share with friends
 - [ ] Wardrobe emulator with ability to mix and match on your body or face
 - [ ] Credit card churning helper app using GenAI
-- [ ] Automations - What to buy in Costco - Cheapest across all brands and locations - Price drop of an already purchased item
 - [ ] AI Sherlock Holmes with an interactive chat interface to ask questions and solve mysteries - like a boardgame
-- [ ] AI workout app - talk to it about how you felt after each set or workout
 - [ ] What if? - generate AI video for those situations - YouTube channel
+- [ ] YouTube channel - animated geopolitical maps, historical border evolutions, wealth comparisons, 3D size-comparison renders (ships, planets, buildings, animals)
 - [ ] Browser-compute projects (build an MCP server)
     - [ ] Random string generator
     - [ ] Webpage screenshot
@@ -36,18 +34,16 @@ pinned: true
 - [ ] Aurora live and prediction app
 - [ ] Wedding organizer - notion template- Wedding checklist based on events like vratham, engagement, etc. - Based on caste of marriage
 - [ ] Smartphone-based HUD for car
-- [ ] Location based assist
+- [ ] [[#Location-based Peer Assist|Location based assist]]
 - [ ] Matrimony important questions to discuss app
 - [ ] Tiktok like experience for hacker news
-- [ ] AI-assisted interview process to screen candidates
-    - [ ] Instead of just designing a system - implement the system as well using AI agents
 - [ ] News app with no-BS headlines instead of clickbait title
 - [ ] Cloud storage with AI
 - [ ] Pick a stock that doesn't get too much noise from the news. And predict future price just based on quantitative analysis and maybe some straightforward news
 - [ ] Rent out idle computer and storage
-- [x] AI fashion store
 
 ### QoL ideas
+- [ ] AI workout app - talk to it about how you felt after each set or workout
 - [ ] Automation for US visa appointment scheduling
 - [ ] Fix my Wi-Fi network
 - [ ] Reverse engineer TV without ads
@@ -55,7 +51,6 @@ pinned: true
 - [ ] Jetlag helper
 - [ ] Family tree app
 - [ ] AI that knows everything about me - Jarvis with home integration and rag llm
-- [ ] AI personal assistant
     - [ ] Custom trigger word to wake up / a chain on my neck with a button I can push to talk
 - [ ] Science backed knowledge of ancient practices
 - [ ] Personalized DoctorGPT with answers based on medical history
@@ -68,17 +63,14 @@ pinned: true
 - [ ] AI that talks like me
     - [ ] Train on my WhatsApp chats
 - [ ] Automate movie ticket booking with AI clicking buttons on the browser by visually looking at it
-- [ ] Notification logger - never miss a notification again
-- [ ] Credit card churning app
 - [ ] Food journal app
-- [ ] Restart Digital Quarantine
+- [ ] Digital wellbeing - 30 min nudges (drink water, stand up/stretch, look away 20 sec) + screen time limiter via black overlay on entire screen
     - [x] Screen overlay or something different
     - [ ] with MCP server
 - [ ] Continuously fetch maps duration data to know the best time to go to work and back home
 
 ### AI wrapper
 - [ ] Convert bad quality to good quality images using ml. input - poor photo. Output - good photo
-- [ ] Convert diagram from paper to digital
 - [ ] Create my own font by uploading a screenshot of my sample handwriting
 
 ### IoT
@@ -97,7 +89,6 @@ pinned: true
 - [ ] Fun visualized statistics like neal.fun baby map
 - [x] Prove you are a robot website (opposite of captcha)
 - [ ] Site where you become friends for using the same password
-- [ ] Barolo as a photo frame
 - [ ] 360 degree generated videos
 
 ### Experiment
