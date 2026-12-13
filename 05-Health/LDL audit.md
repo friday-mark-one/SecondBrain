@@ -9,6 +9,8 @@ pinned: false
 
 Source: 10 weeks of meal plans (9 in `08-Food/Archive`, current in [[Current]]) expanded against all 62 notes in `08-Food/Recipes`. Plus label audit of 12 products, Dec 2026.
 
+**Caveat:** the vault captures home-cooked meals only — it is not a full diet record. The frequency-weighted culprits below are a *floor* on exposure, not the whole picture. The stated-intake ledger further down is the accurate view of the real week.
+
 ## Where the LDL actually comes from
 
 Ranked by frequency-weighted exposure across the 10 weeks.
