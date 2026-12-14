@@ -1,5 +1,24 @@
 # Deals
 
+## 2026-12-14
+- Weee! — tofu & plant-based picks for dinner — no date — shop the picks, no price/code
+- Pinterest — recommended searches (Madhubani/Iranian/Lippan wall art, Pichwai, photobooth poses) — no date — not a store promo
+- Costco — weekly new warehouse finds — no date — featured items, no specific offer
+- Fabletics — unused offer + bonus inside — no date — member teaser, no details in body
+- Going — Hawaii (Lihue LIH) roundtrip $605 from Bellingham, Jan–Oct 2027 — no date — saved-destination alert (price lasts ~2-3 days)
+- Doctor On Demand — virtual behavioral-health/mental-health visit — no date — health promo, not shopping
+- Going — Hawaii (Lihue LIH) roundtrip $571 from Everett PAE, Jan–Feb 2027 — no date — book within ~2-3 days
+- NerdWallet — car-insurance cost calculator — no date — editorial tool, not a store promo
+- H&M — up to 40% off outerwear — expired 12/13 — today only
+- Yuan Spa — holiday gift-card bonus: $100→$10, $250→$25/1 hydro pass, $500→$60/2 passes — no date — in-store gift cards only
+- UNiDAYS — December student offers (American Eagle, Applebee's & more) — no date — student discounts
+- Going — Ireland (Dublin DUB) roundtrip $720 nonstop from Seattle, Apr–May/Sep — no date — book within ~1-2 days
+- Kohl's — extra 40% off + up to 50% off deals, earn Kohl's Cash — expired 12/13 — Super Weekend last day
+- Pandora — free bracelet with qualifying spend — no date — holiday gift, spend threshold
+- Capital One Shopping — Apple offer, up to $1,000 in rewards — expires 12/16 — single-use offers
+- Fandango — restart FanClub for $10 bonus movie-ticket code — no date — membership ends in 7 days (code exp 12/31/27)
+- Weee! — easy frozen meals for quick dinners — no date — shop easy meals, no code
+
 ## 2026-12-13
 - Macy's — Hotel Collection luxury bedding 60% off, throws $60 & under — no date — One Day Sale
 - Macy's — 40% off women's dresses, up to 70% off men's suits — no date — One Day Sale, holiday party edit
