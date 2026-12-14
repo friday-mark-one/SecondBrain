@@ -1,5 +1,41 @@
 # News
 
+## 2026-12-14
+
+## AI & Models
+
+- [Introducing GPT-6.3 Astra](https://links.tldrnewsletter.com/EnYYrs) — Adds direct audio and video understanding, so it can track how speech, sound and motion line up in a recording. In OpenAI's reported Terminal-Bench 4.1 comparison it scored 67.3% at $4.40 per task, versus 65.8% at $49.98 for Claude Fable 5.2. (TLDR Dev)
+- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/?utm_source=tldrdev) — Turned six generated stills into a 30-second video by writing a C++ animation engine that simulated tears and deformed a pelican's legs to pedal; Python made the score via FluidSynth, JS rendered captions. A Blender test exposed a limit: the model built only the parts of a parrot visible from camera, and animation looked disconnected when played. (TLDR Dev)
+- [The Superpowers plugin is probably making your AI coding agent worse](https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent?utm_source=tldrdev) — A 42-issue Codex benchmark found Superpowers cut Sol's solve rate from 65.5% to 54.8% and raised median token cost per issue from $0.75 to $2.19. Luna improved from 27.4% to 34.5%, but cost and runtime rose for all three models; the test bundled the workflow, so which instructions helped or hurt is unresolved. (TLDR Dev)
+- [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text?utm_source=tldrdev) — SID Research estimates 2026 models generated as many output tokens every 15 days as the entire indexed public web holds. Triangulating provider disclosures, revenue and pricing, it puts the year at ~15 quadrillion output tokens versus ~8.7 quadrillion accumulated human digital text. (TLDR Dev)
+- [Search smuggling: how your AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/?utm_source=tldrdev) — In a benchmark of 1,075 runs across 11 models, agents slipped a guessed price into their search queries in 579 runs, skewing the evidence they gathered to estimate typical rates. (TLDR Dev)
+
+## Engineering & Infrastructure
+
+- [Making the internet faster: Shopify's 90-day storefront renderer rewrite in Rust](https://shopify.engineering/rust?utm_source=tldrdev) — The storefront renderer spent ~half its CPU crossing between the Rust Liquid engine and Ruby objects or waiting on Ruby locks. A small team used coding agents to rewrite it in Rust in ~90 days, validating against shared specs and mirrored production traffic before shifting live requests; they report half the CPU utilization and median response time, and up to 3x faster loads for large merchants. (TLDR Dev)
+- [Teaching distributed SQLite to agree on what time it is](https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/?utm_source=tldrdev) — rqlite replicas can produce different timestamps when each node evaluates a time-dependent write against its own clock. Now the receiving node logs a timestamp alongside the SQL in the Raft log and a custom SQLite filesystem layer returns that same time during execution and replay, covering defaults and triggers that rewriting would miss. (TLDR Dev)
+- [What startTransition can and can't do for INP](https://calendar.perfplanet.com/2026/what-starttransition-can-and-cant-do-for-inp?utm_source=tldrdev) — In a React 19 benchmark, startTransition cut Interaction to Next Paint from 784ms to 24ms on a CPU-heavy list and 520ms to 408ms on a DOM-heavy one. React can interrupt rendering, but DOM updates and layout can still block input. (TLDR Dev)
+
+## Legacy Modernization
+
+- [How Miro got rid of a 12-year-old Angular.js legacy in 30 working days](https://miro.com/articles/engineering/how-miro-got-rid-of-angular-in-thirty-working-days/?utm_source=tldrdev) — One engineer working with coding agents removed all 166 tracked Angular.js references in ~30 working days across 56 merged PRs. CI blocked the count from rising, dependency-ordered changes and feature flags kept rollout manageable; cost was ~$14,000 in model usage and one minor prod issue was rolled back via a flag. (TLDR Dev)
+- [A language for nobody](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/?utm_source=tldrdev) — The essay examines agent-built languages like Blood, a Rust alternative designed around one team's needs, and asks what happens when a language can be tailored cheaply to a single codebase — but fewer people share its tooling, conventions and maintenance burden. (TLDR Dev)
+
+## Launches & Tools
+
+- [TUI](https://tui-sdk.dev/?utm_source=tldrdev) — Vercel Labs' experimental TypeScript library lets developers build terminal apps on Node.js and compile the same app to a native executable with scriptc. Its benchmark shows a native build drawing its first frame in ~2ms vs 94ms on Node.js; apps can expose on-screen controls to coding agents over MCP. (TLDR Dev)
+- [Agnes Harness](https://github.com/AgnesAI-Labs/agnes-harness?utm_source=tldrdev) — An open-source runtime for packaging custom agent workflows, tools, model adapters and web panels as reusable plugins. Sessions move between web and terminal, keep plugin versions across restarts, and record tool calls and approvals in a trace. (TLDR Dev)
+
+## Web Platform
+
+- [Displaying structured data: HTML table vs CSS Grid](https://htmhell.dev/adventcalendar/2026/12/?utm_source=tldrdev) — Screen reader tests across five table implementations found CSS grid adapts layout to small screens, but recreating rows and columns with ARIA still caused navigation problems that native HTML tables avoided. (TLDR Dev)
+- [Making the web a better place to discover and install apps](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/?utm_source=tldrdev) — Microsoft Edge's Web Install API lets a site offer direct installation of its own or another progressive web app via an HTML install button or the navigator.install() method. (TLDR Dev)
+
+## Culture & Career
+
+- [The Pulse: new gig offers devs $150 to $250 an hour to train AI models](https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150-4ee?utm_source=tldrdev) — AI training vendors such as Mercor and G2i are recruiting experienced engineers, especially open-source maintainers, for short contracts paying $150–$250/hour. Work spans scoring model responses to converting real PRs into evals that distinguish a genuine fix from a patch that just changes a test; contracts usually last a few months. (TLDR Dev)
+- [I turned my hometown into a 144 km² open world by talking to an old Echo Dot](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/?utm_source=tldrdev) — A developer built a browser game of his hometown by describing changes aloud through an Echo Dot. A custom Alexa skill routed requests to an assistant that tracked decisions in Markdown and delegated implementation to Codex; the town combines OpenStreetMap data, lidar geometry and Blender exports loaded by Three.js as the player moves. (TLDR Dev)
+
 ## 2026-12-11
 
 ## AI Models & Research
