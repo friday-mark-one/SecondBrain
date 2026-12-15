@@ -8,6 +8,7 @@ checked items automatically; unchecked ones stay for next time.
 - [ ] [[Nurri]]
 - [ ] [[Harvest snaps]]
 - [ ] [[Peas]]
+- [ ] [[Cumin seeds]]
 
 
 ## Regulars
