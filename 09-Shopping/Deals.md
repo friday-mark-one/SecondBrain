@@ -1,5 +1,30 @@
 # Deals
 
+## 2026-12-15
+- Educative — Forward Deployed Engineering newsletter (OpenAI/Anthropic/Google hiring news) — no date — editorial, not a store promo
+- Pinterest — recommended searches (Desi art, Lippan wall art, Kalamkari painting) — no date — not a store promo
+- Linux Foundation Education — 40% off sitewide (MCPA cert $180) — expires 12/18 — code GLIDE26
+- Fabletics — 60% off everything (VIP, auto-applied) — expires 12/15 11:59pm PT — no code
+- Aroma Restaurant — 20% off catering + $50 off $250 / $75 off $500 / $200 off $1000 — expires 12/31 — Bothell WA
+- NerdWallet — debt consolidation loan article — no date — editorial, not a store promo
+- Chase Freedom Unlimited — $200 bonus after $500 spend in 3 months + 0% intro APR 15 mo — expires 12/19 — pre-approved offer
+- Wells Fargo — early access OneRepublic x Zedd tickets $100 (Feb 11, LA) — expires 12/18 — Autograph cardholders
+- MOD Pizza — free No Name Cake with any purchase (Rewards members) — expires 12/20 — in-restaurant/app, 1/day
+- PointsYeah.com — business class to Europe from 29k pts (London, Zurich, Madrid, Paris) — no date — award flight deals
+- Sephora at Kohl's — 20% off ALL fragrance when you become a Beauty Insider — no date — beauty gifts from $25 🔔 [[Gift ideas]]
+- Frontier Airlines — ’Tis the Season to GoWild sweepstakes: win 2027 GoWild Annual Pass — expires 12/18 — enter daily
+- Life Time — membership pricing / rejoin + tour invite — no date — no specific offer
+- Amazon.com — scam awareness tips — no date — editorial, not a store promo
+- Going Flight Deals — New Zealand roundtrip $806 (Jan-Feb / Oct) — no date — flight deal
+- H&M — top characters under $10 — expired 12/14 — today only
+- DERU Catering — Christmas Feast pre-order (pickup 12/23) — expires 12/16 9pm — no discount stated
+- ID.me Shop — student discounts: T-Mobile $30/mo, HOKA 15%, Birkenstock 10%, Oura 10%, Samsung up to 30% — no date — verify student status
+- Going — 'Grocery getaways' newsletter — no date — editorial, not a store promo
+- Fandango — 30 Days of Anime on the House (free anime) — no date — promo
+- evo — 30% off one full-price item — expired 12/14 — code MEMBERS (members only)
+- Etsy — most-purchased products of 2026 — no date — editorial gift guide
+- Kohl's — extra 25% off Friends & Family + Beauty Insiders 20% off fragrance — no date — coupons/eligibility apply 🔔 [[Gift ideas]]
+
 ## 2026-12-14
 - Weee! — tofu & plant-based picks for dinner — no date — shop the picks, no price/code
 - Pinterest — recommended searches (Madhubani/Iranian/Lippan wall art, Pichwai, photobooth poses) — no date — not a store promo
