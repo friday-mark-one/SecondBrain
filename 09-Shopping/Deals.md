@@ -1,5 +1,43 @@
 # Deals
 
+## 2026-12-16
+- Macy's — 20% off a $150 beauty purchase (Star Rewards) — expires 12/17 — in store Dec 14–17, code 20ooffyournext150
+- Going — 1 new deal to Turkey (saved destination) — no date — flight deal
+- J.Crew Factory — extra 70% off clearance — no date — time running out
+- Going — Istanbul roundtrip $762 (Apr–May) — no date — rare deal
+- Firestone — $14.99 Winter Inspection package — no date — coupon details
+- Lyft — Shuttle ride $16.50 — no date — book in app
+- Michaels — FREE $5 bonus reward with $30+ purchase — expires 1/2/2027 — Rewards members
+- Michaels — free 8x11 Shutterfly wall calendar — expires 1/31/2027 — code MCHB-ATUK-FSZH-5Z9M7F
+- Summit at Snoqualmie — 2026-27 season passes Fall Sale — expires 12/17 — less than 3 days left
+- Chipotle — 300 extra points on next 3 entrée purchases — expires 12/31 — activate first
+- Nordstrom Rack — up to 70% off designer brands — no date — free ship over $89
+- Famous Footwear — extra 20% off — expires 12/17 — code MERRY20
+- Hallmark — $5 off $10 purchase — expires 12/24 — code SUIC1205464495
+- Going — India roundtrip $841 (May/Sep) — no date — flight deal
+- H&M — 40% off stocking stuffers — expired 12/15 — today only, gifts from $9.99
+- Going — Arctic Circle / Tromsø roundtrip $600 (Jan) — no date — flight deal
+- PointsYeah — 1-year Premium gift card, second 50% off — expires 12/25 — code BOGO
+- Skechers — 20% off entire order — expires 1/14/2027 — code SKX-PT3TZKF535, online only
+- Macy's — Flash Sale: up to 70% off jewelry & watches — expired 12/15 — online today only
+- Michaels — up to 50% off holiday decor, floral & DIY — expires 12/19 — 10 days left
+- Nordstrom Rack — Cinq à Sept up to 60% off; cold-weather gear up to 40% (UGG) — no date — free ship over $89
+- Macy's — Great Gift Sale: up to 60% off — no date — new deals added
+- Sephora — 20% off ALL fragrance — no date — Beauty Insider 🔔 [[Gift ideas]]
+- Macy's — Flash Sale: up to 65% off shoes — expired 12/14 — online today only
+- Macy's — One Day Sale Gift Edition + $10 promo gift card per $50 — expired 12/13 — one day only
+- Nordstrom — Savings Event: up to 25% off select fashion & beauty — expires 12/16
+- Macy's — 30% off The North Face — no date — coats & gear
+- Michaels — two 40% off coupons + FREE scented jar candle — expires 12/19 — Rewards members, in store
+- Famous Footwear — $10 off any pair — expires 12/16 — Rewards members
+- Nordstrom Rack — up to 60% off gifts — no date — free ship over $89
+- Sephora — 20% off purchase (last day) — expired 12/13 — Beauty Insider
+- Walgreens — 40% off Everything Photo — expires 12/19 — code CIDER40, online/app
+- Michaels — Big Gift Sale starts today + two 40% off coupons + free jar candle — expires 12/19 — Rewards members
+- Macy's — 20% off jumbo fragrances + One Day Sale up to 60% off — expired 12/13 — ends tonight
+- J.Crew Factory — extra 70% off clearance + 50% off everything else — no date
+- Kohl's — Super Weekend: extra 40% off + up to 50% off deals, earn Kohl's Cash — expired 12/13 — ends tonight
+
 ## 2026-12-15
 - Educative — Forward Deployed Engineering newsletter (OpenAI/Anthropic/Google hiring news) — no date — editorial, not a store promo
 - Pinterest — recommended searches (Desi art, Lippan wall art, Kalamkari painting) — no date — not a store promo
