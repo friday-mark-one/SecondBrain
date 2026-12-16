@@ -64,3 +64,4 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 - 2026-12-04 — AUTO: new 52-week low
 - 2026-12-09 — AUTO: opening gap +4.9%
 - 2026-12-15 — AUTO: new 52-week low
+- 2026-12-16 — AUTO: new 52-week low
