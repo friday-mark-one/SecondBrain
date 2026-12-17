@@ -1,5 +1,27 @@
 # Deals
 
+## 2026-12-17
+- Nordstrom Rack — Clear the Rack early access: extra 25% off clearance — expires 12/17 — Nordy Club, online until 9pm PT 12/17
+- Lumosity — 40% off Premium — no date — promo code REMINDER-40-26
+- Fabletics — Platinum Tier early sale access — expires 12/20 — VIP access, styles from $15
+- Going — Hawaii price drop $401 + 3 new deals (saved destinations) — no date — flight deals
+- point.me — Italy from 11K pts / 42K biz + 40% transfer bonus — no date — points deals
+- Michaels — up to 50% off holiday party supplies — expires 12/19 — festive decor & hosting
+- Meta — up to 25% off Ray-Ban Meta (from $285) & Meta Glasses (from $255) — no date — holiday gift
+- Frontier — 50,000 bonus miles + 1-yr Discount Den with World Mastercard — no date — card offer
+- Famous Footwear — extra 20% off online — expires 12/17 — code SV26812
+- Macy's — $24.99 active fleece + up to 50% off men's workout looks — no date — Great Gift Sale
+- H&M — 40% off holiday party looks — expires 12/16 — today only
+- Going — Ireland roundtrip $593 (Jan–Feb) — no date — flight deal
+- Going — Sweden roundtrip $486 (Apr) — no date — flight deal
+- Frontier — buy miles, earn up to 150% bonus — expires 12/30 — buy miles promo
+- PointsYeah — December card picks: 100K pts + $1,500 credits / 75K + $700 credits — no date — credit card offers
+- Going — Hawaii big sale $322–$401 (Jan–Mar/May) — expires 12/17 — Alaska promo WINTER30 up to 30% off
+- Macy's — Toy Flash Sale: up to 70% off — expires 12/16 — today only
+- J.Crew Factory — 50% off all new arrivals + extra 20% off $125+ — expires 12/20 — J.Crew Passport
+- Michaels — Big Gift Sale continues — expires 12/19 — 1,000s of gift ideas
+- Kohl's — 25% off Friends & Family + Kohl's Cash — no date — coupon on qualifying brands
+
 ## 2026-12-16
 - Macy's — 20% off a $150 beauty purchase (Star Rewards) — expires 12/17 — in store Dec 14–17, code 20ooffyournext150
 - Going — 1 new deal to Turkey (saved destination) — no date — flight deal
