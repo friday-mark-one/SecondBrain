@@ -7,18 +7,18 @@ pinned: false
 
 ### Ultimate travel checklist
 
-- [ ] Spot saver
+- [x] Spot saver
 - [ ] Take out trash
 - [ ] Empty water bottle
-- [ ] Check baggage requirements for airline
+- [x] Check baggage requirements for airline
 - [ ] Dopp kit
 - [ ] Multivitamin tablets
-- [ ] Gifts / Chocolates?
+- [x] Gifts / Chocolates?
 - [ ] Earpod
-- [ ] Lightning cable
-- [ ] Indian rupees
-- [ ] I-797
-- [ ] Passport
+- [x] Lightning cable
+- [x] Indian rupees
+- [x] I-797
+- [x] Passport
 - [ ] Pen
 - [ ] Masks
 - [ ] Kerchief
