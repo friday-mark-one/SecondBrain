@@ -1,5 +1,41 @@
 # Deals
 
+## 2026-12-18
+- Nordstrom Rack — Extra 25% off clearance (Clear the Rack) — expires 1/3 — in stores 12/18, free ship over $89
+- Bellevue Badminton Club — 20% off late-night court reservations — no date — code NIGHT20, 10-11pm from 1/2
+- Macy's — Great Gift Sale: up to 40% off watch brands (Bulova, Citizen) + up to 60% off jewelry — no date — no code
+- Fabletics — Mid-month drop: new arrivals — no date — VIP pricing
+- CardPointers — $166 in unused card credits expiring + 50% off CardPointers+ — expires 12/31 — AppleTV+/DoorDash credits
+- Lyft — Gift cards: extra $15 on $85+ — expires 12/31 — app only, max 1 per purchaser
+- Summit at Snoqualmie — Season pass sale ends tonight — expires 12/17 — passes go to full price 12/18
+- Macy's — Great Gift Sale: up to 60% off — no date — beauty, Dyson, jewelry & more
+- Macy's — Flash Sale: women's coats under $100 + 40-65% off fur-trimmed coats — no date — today only
+- Michaels — FREE kids' holiday craft fun — no date — in store event
+- Fandango — $5 off 2+ tickets (Avengers: Doomsday) — expires 12/31 — code 6946-68X2F2-33CC; 15% off $50+ gift cards code DEC26
+- Going — Portugal Business Class mistake fare $1,418-$1,730 — no date — Dec-May travel
+- Going — San Diego nonstop $133-$177 — no date — Jan-Mar travel
+- Going — Shanghai $772 — no date — Jan-Feb travel
+- Going — Monterey / Big Sur $181 — no date — Dec-Feb travel
+- Hallmark — $4 Crown Rewards bonus — expires 1/21/2027 — code SUIB1202301607
+- Macy's Star Rewards — 20% off $150 beauty purchase — expires 12/18 — last day, code 20ooffyournext150 🔔 [[Gift ideas]]
+- UNiDAYS — Day 3/5: win $100 gift card giveaway — no date — enter daily
+- H&M — Up to 50% off sitewide gifting — no date — order by 12/18 for Christmas delivery
+- ID.me Shop — Up to 70% off: Samsung, Mattress Firm, On Running, Therabody — no date — student discounts
+- Fandango — $10 promo code — expires 12/20 — monthly code
+- Huel — Hot & Savory meals from $4.16 — no date — no code
+- Fandango — Dune: Part Three tickets + $5 off 2+ — expires 12/31 — code 6946-68X2F2-33CC
+- Skechers — 20% off next online order — expires soon — code SKX-PT3TZKF535
+- HomeGoods — New luxe gifts arriving through 12/24 — no date — no code
+- Going — New York City $245 — no date — Feb travel
+- Famous Footwear — Last day: extra 20% off + free shipping, kids' Skechers $29.99 — expires 12/17
+- Macy's — Flash Sale: 40-70% off winter looks — no date — today only
+- Pandora — FREE silver bangle with $145+ ($250+ for 14k gold-plated) — no date — order by 12/21
+- Going — Atlanta to Puerto Rico mistake fare $137 — no date — Feb travel
+- Michaels — Up to 60% off holiday decor & trees — no date — no code
+- Going — Puerto Rico mistake fare $122-$133 — no date — Jan-Apr travel
+- Kohl's — 25% off Friends & Family + Kohl's Cash — no date — coupon on qualifying brands
+- Fandango — Restart FanClub membership: $10 bonus ticket code — expires in 3 days
+
 ## 2026-12-17
 - Nordstrom Rack — Clear the Rack early access: extra 25% off clearance — expires 12/17 — Nordy Club, online until 9pm PT 12/17
 - Lumosity — 40% off Premium — no date — promo code REMINDER-40-26
