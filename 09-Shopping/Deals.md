@@ -1,5 +1,33 @@
 # Deals
 
+## 2026-12-19
+- Fabletics — Winter savings: free rush delivery + gear up for winter — no date — Platinum VIP perks
+- Macy's — Flash Sale: 60% off Hotel Collection bedding & more + UGG throws from $39.99 — no date — sheets from $9.99, comforter sets from $23.99
+- Michaels — Gifts that WOW: storewide deals on creative gifts — no date — holiday gifting sale
+- Macy's — $40 off Michael Kors — no date — handbags & festive styles, targeted offer
+- HomeGoods — DIY & premade gift baskets in store — no date — open 7am-11pm through Christmas, 20-50% less than dept stores
+- Nordstrom — End-of-Season Clearance: up to 50% off fall styles — no date — outerwear, boots, sweaters
+- Michaels Custom Framing — 70% off custom frames — no date — last day for expedited delivery
+- Norm Reeves Genesis of Cerritos — $100 off brake service — expires 1/31/2027 — Genesis only; $10-$40 off service by spend
+- Macy's — 1 week left: up to 60% off top 21 gifts — no date — holiday gifting
+- Cinemark — 15% off gift cards on $50-$1,000 — expires 12/20 — flash sale, online only; Avengers: Doomsday now playing
+- UNiDAYS — Day 4/5: win $100 Sephora gift card — no date — find hidden logo to enter
+- H&M — Last day: up to 50% off sitewide + 30% back on $50+ e-gift cards — expires 12/18 — order by tonight for Christmas
+- Nordstrom Rack — Private Sale: SKIMS up to 40% off apparel — no date — online only, free ship over $89
+- Lenovo — Last Chance Sale on PCs and tech — no date — free expedited shipping through 12/20
+- Going — New Zealand roundtrip $793 — no date — Jan-Feb 2027 travel, book within 1-2 days
+- Going — London roundtrip $696 — no date — Jan-May 2027 travel, book within 1-2 days
+- Fandango — $5 off 2+ tickets — expires 12/31 — code 6946-68X2F2-33CC
+- Fabletics — 25% off college gear — no date — VIP, college styles rarely on sale
+- Macy's — Flash Sale: up to 65% off home — no date — 65% off bedding, 60% off Samsonite, towels from $8.99
+- Hallmark — $4 for last-minute holiday gifts — no date — buy online, pick up in store today
+- Frontier — Final day: win a 2027 GoWild Annual Pass + travel prize package — expires 12/18 — enter for free
+- evo — Winter Clearance Sale: up to 55% off gear — expires 12/31 — past-season skis, boards, bikes, kids' gear
+- Pandora — FREE bracelet with qualifying spend — no date — last-minute gifts + free bracelet
+- Michaels — Save on 1,000s of creative gifts + FREE Christmas ornament frame with any in-store purchase — no date
+- Kohl's — 25% off Friends & Family + Kohl's Cash — no date — coupon on qualifying brands
+- Lumosity — 40% off Premium — no date — holiday games unlock weekly
+
 ## 2026-12-18
 - Nordstrom Rack — Extra 25% off clearance (Clear the Rack) — expires 1/3 — in stores 12/18, free ship over $89
 - Bellevue Badminton Club — 20% off late-night court reservations — no date — code NIGHT20, 10-11pm from 1/2
