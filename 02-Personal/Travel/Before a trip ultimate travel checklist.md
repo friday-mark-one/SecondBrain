@@ -8,7 +8,7 @@ pinned: false
 ### Ultimate travel checklist
 
 - [x] Spot saver
-- [ ] Take out trash
+- [x] Take out trash
 - [x] Empty water bottle
 - [x] Check baggage requirements for airline
 - [x] Dopp kit
@@ -26,11 +26,11 @@ pinned: false
 - [x] Watch
 - [x] USB cable
 - [x] Clean out fridge
-- [ ] Start dishwasher
+- [x] Start dishwasher
 - [x] Wash clothes
 - [x] Plug bathroom sinkholes
-- [ ] Charge laptop
-- [ ] Flight entertainment downloads
+- [x] Charge laptop
+- [x] Flight entertainment downloads
 - [x] Belt
 - [x] Outdoor wear
 - [x] Indoor wear
@@ -41,7 +41,7 @@ pinned: false
 - [x] Compression sock
 - [x] Eye mask
 - [x] Check mailbox
-- [ ] Cooling glass
+- [x] Cooling glass
 - [x] Cap
 - [x] Towel
 - [x] Gloves
@@ -50,8 +50,8 @@ pinned: false
 - [x] Swim shorts
 - [x] Plastic bag for old clothes
 - [x] Plastic bag for socks
-- [ ] Offline google maps
-- [ ] Offline spotify
+- [x] Offline google maps
+- [x] Offline spotify
 - [x] Plan for food or snacks
 - [x] Extra pair of clothes, socks
 - [x] Jacket
@@ -59,4 +59,4 @@ pinned: false
 - [x] Sandals for beach or hostel
 - [x] Pause roborock schedule
 - [x] Mask 
-- [ ] Trimmer
+- [x] Trimmer
