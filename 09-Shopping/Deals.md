@@ -1,5 +1,29 @@
 # Deals
 
+## 2026-12-20
+- Weee! — Something good to sip: tea & drink picks — no date — shop picks link
+- Pinterest — recommended searches: Jharokha painting, Indian wall art, lippan art — no date — browsing ideas
+- Fabletics — $9.41 account credit — expires ~12/23 — 72 hours to redeem
+- Aroma Restaurant & Venue — 20% off holiday/NYE catering — expires 12/31 — $50 off $250 | $75 off $500 | $200 off $1000; Bothell WA
+- Summit at Snoqualmie — 2026-27 season opens Dec 20 at Summit West — no date — fresh snow
+- Coinbase — Bittensor (TAO) top mover +9% in 24h — no date — market info
+- point.me — earn twice on last-minute holiday shopping — no date — 80K bonus miles card, $0 first year fee
+- MOD Pizza — buy $35 gift card, get free pizza/salad + drink bounceback coupon — expires 1/3/27 — bounceback valid 1/4–1/24/27
+- Xfinity — free mobile line for a year for members — no date — new & existing members
+- Edmunds — year-end auto offers: Rivian R1 1.99% APR, Camry $2,154 under MSRP — expires 12/31 — car deals roundup
+- NerdWallet — high-yield savings up to 4.40% APY — no date — banking roundup
+- H&M — customer survey: chance to win $50 gift card — no date
+- H&M — Sale starts now: up to 60% off + picks from $4.99 — no date
+- UNiDAYS — Day 5/5: win $200 AMC Theatres gift card — no date — giveaway
+- CardPointers — 50% off lifetime ($150) — expires 12/19 — Super Saturday, today only
+- PointsYeah — 80,000 bonus miles card offer — no date — $99 fee waived first year, $3.5K spend
+- Going — Hong Kong roundtrip $704 — no date — Feb-Mar / May travel
+- Fabletics — early access to January 2027 styles — no date — VIPs only
+- Fandango — 15% off movie + merch bundles — expires 12/31 — code BUNDLE15
+- evo — Winter Clearance: up to 55% off favorite brands — expires 12/31 — 3-day shipping order by 12/21
+- Etsy — NYE night-in / night-out picks — no date — inspiration
+- Kohl's — Holiday Savings Blitz: up to 50% off + extra 25% — no date — Friends & Family, Kohl's Cash
+
 ## 2026-12-19
 - Fabletics — Winter savings: free rush delivery + gear up for winter — no date — Platinum VIP perks
 - Macy's — Flash Sale: 60% off Hotel Collection bedding & more + UGG throws from $39.99 — no date — sheets from $9.99, comforter sets from $23.99
