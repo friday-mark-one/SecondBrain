@@ -1,5 +1,48 @@
 # Deals
 
+## 2026-12-21
+- Weee! — meat & seafood picks for dinner — no date — shop picks link
+- Vida Integrated Health — free Winter Wellness Guide — no date — wellness tips from their providers
+- Fabletics — VIP styles from $15 (deal almost gone) — expires 12/21 2:59 PM PT — no code; free rush shipping on $200+ w/ FREERUSHSHIP2026
+- Costco — Member-Only Savings preview — expires 1/18/27 — valid 12/21/26–1/18/27; Charmin $23.99, $80 off 4 Michelin tires, whey $19 off
+- Macy's — designer gift sets from $49.99 + deals from top brands — no date — macys.com
+- My Best Buy Visa (Citi) — activate promotional APR — expires 1/4/2027 — offer code 1491583922
+- Yuan Spa — gift card bonus: $100→$10, $250→$25 or hydrotherapy pass, $500→$60 or 2 passes — no date — in store only; Yuan Cash usable 12/26/26–1/26/27 🔔 [[Gift ideas]]
+- Going — nonstop South Korea economy 38k–74k pts + $48–80 rt — no date — from SEA, Jan–Nov 2027; 40% Chase→Virgin Atlantic bonus through 12/30
+- Uber One — 10% back in Uber One credits on hotel bookings + 20%+ off select hotels — no date — members only
+- Bilt — 2026 rewards year-in-review — no date — recap
+- Michaels Rewards — redeem $5 rewards in store + FREE Christmas ornament frame — no date — in store today
+- Doctor On Demand — online mental health visits — no date — book a video visit
+- Educative — top MCP & LLM courses of 2026 — no date — course roundup
+- Etsy — heritage menswear gift picks — no date — inspiration
+- Points Insider (PointsYeah) — $200 Amazon gift card w/ no spend + weekly mailbag — no date — newsletter
+- The Immigration Professor — holiday greeting — no date — no offer
+- Nordstrom Rack — Clear the Rack: extra 25% off clearance, up to 70% off new arrivals — expires 1/3 — free ship $89+
+- Hallmark — FREE Just Because card (reg $2.99) — expires 12/31/2026 — code SUIC1210971026; Crown Rewards
+- Costco — Holiday Comforts for Your Home — expires 12/20/26 — valid 11/16–12/20; furniture, TVs, appliances, robot vacs
+- Macy's — Great Gift Sale: up to 60% off gifts + free ship $25+ — expires 12/20 (tonight) — cashmere from $59.99, jewelry 40–70% off
+- H&M — BIG sale: up to 60% off top picks — no date
+- Fabletics — $20 off UTR Sports Power Membership — no date — VIP perk
+- Fandango — $5 off 2+ tickets — expires 12/31/2026 — code 6946-68X2F2-33CC; one more purchase earns $5 reward
+- Macy's — Great Gift Sale: up to 60% off gift ideas & holiday dressing — expires 12/20 (tonight) — makeup 30–40%, jewelry 40–70%, men's suits 50–70%
+- Delta — post-flight survey (SEA→FLL 12/17) — expires ~12/22 — 5-day response window
+- UNiDAYS — holiday gift guide: 40% off Marcus Theatres, 50% off Prime 18–24, $45 Costco Shop Card, Disney+/Hulu $6.49/mo — no date — student deals
+- NerdWallet — high-yield savings up to 4.40% APY — no date — banking roundup
+- Michaels — Big Gift Sale: fill your sleigh for less — no date — earn $5 rewards on $30+ through 1/2/27
+- Kohl's — Holiday Savings Blitz: up to 50% off + extra 25% Friends & Family — expires 12/20 (last day to ship by Christmas) — coupons/Kohl's Cash excluded
+- Macy's — up to 60% off PJs & everyday gifts — no date — macys.com
+- J.Crew Factory — Stack It Saturday: extra 60% off clearance + extra 20% off orders $125+ — expires 12/20 — today only
+- Macy's — Donna Karan New York Holiday 2026 collection — no date — new arrivals
+- Michaels — Big Gift Sale: save on fave gifts — no date — earn $5 rewards on $30+ through 1/2/27
+- Hallmark — $5 off $10 last-minute holiday gifts — expires 12/24/2026 — code SUIC1205464495; excludes gift cards/stamps
+- Nordstrom Rack — up to 65% off coats, boots & more — no date — free ship $89+
+- Macy's — 13 jewelry gifts that catch the light — expires 12/20 — sale picks
+- Skechers — exclusive offer (last chance) — expires 1/14/2027 — code SKX-PT3TZKF535; skechers.com only
+- HomeGoods — hosting essentials: barware, quilts + holiday savings — no date — stores open 7am–11pm
+- Macy's — men's cashmere sweaters from $69.99 — no date — macys.com
+- Michaels — Big Gift Sale + FREE ornament frame w/ in-store purchase — no date — earn $5 rewards on $30+ through 1/2/27
+- Kohl's — Holiday Savings Blitz: up to 50% off deals — no date — hurry
+
 ## 2026-12-20
 - Weee! — Something good to sip: tea & drink picks — no date — shop picks link
 - Pinterest — recommended searches: Jharokha painting, Indian wall art, lippan art — no date — browsing ideas
