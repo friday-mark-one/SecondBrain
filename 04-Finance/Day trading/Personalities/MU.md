@@ -24,6 +24,7 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 - 2026-10-28 — SK Hynix read-across reasserted over the CXMT discount: Hynix's record quarterly revenue (>100T won) gapped MU +3.6% back above its 50d, so the memory-cycle pricing signal from Korea is again the dominant swing factor even with the China-competition overhang live
 - 2026-11-05 — New macro hook on top of the memory cycle: the AI-regulation/'AI bubble' sell-off (SOX -12%) took MU -17.5% through its 200d with a -5.3% gap, so broad AI-valuation sentiment now swings it alongside HBM supply-demand and the China-competition discount
 - 2026-12-07 — Sell-side conviction is now a discrete swing factor: Bernstein downgraded MU and cut its price target, and it gapped −6.2% in a session where the whole memory/AI complex sold off on AI-spend worries — so broker downgrades plus the Nvidia-reporting scare now add a name-specific catalyst layer on top of the Korea/HBM cycle and China-competition discount.
+- 2026-12-22 — A policy overhang landed on the demand side of the HBM cycle: S.6088 (Export Controls Modernization Act) passed the Senate by unanimous consent Dec 20 and the House 331–0 Dec 21, blocking licences for the most advanced AI chips to China/countries of concern for ≥18 months. MU gapped −5.2% and lost its 50d with the SOX −5.4% — US export legislation on AI accelerators now sits alongside the CXMT China-competition discount as a swing factor on memory demand.
 
 ## Observations log (append-only)
 - 2026-07-27 — note created.
@@ -76,3 +77,4 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 - 2026-12-16 — AUTO: opening gap +6.1%; crossed above its 50d average; crossed above its 200d average
 - 2026-12-18 — AUTO: opening gap -7.2%
 - 2026-12-21 — AUTO: crossed below its 200d average
+- 2026-12-22 — AUTO: opening gap -5.2%; crossed below its 50d average

@@ -19,6 +19,7 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 - 2026-11-05 — New macro/regulatory hook: AI-regulation and 'AI bubble' fears drove a semis meltdown (SOX -12%, Nasdaq into correction, Dow -1,800) and AMD fell -17.3% through its 200d on 3.2× volume right after a record quarter — regulatory/valuation sentiment now swings it alongside the AI-capex and TAM story
 - 2026-11-06 — Highest-beta expression of the same hook: +9.9% gap (back above its 200d) was a reflex reversal of the midterm data-center-regulation scare, not new demand — expect ±10% gap days on state-level data-center policy headlines and treat post-crash bounces as positioning, not confirmation
 - 2026-12-17 — China-export relief is now a direct driver: AMD gapped +4.1% and closed +11.6% (reclaiming its 50d) on day two of the chip rally as reports that Trump is open to more US chip exports to China lifted the whole SOX — export-policy headlines now swing it alongside the AI-capex/TAM and regulatory-valuation hooks
+- 2026-12-22 — The export swing reversed hard into legislated restriction: S.6088 (Export Controls Modernization Act) passed the Senate by unanimous consent Dec 20 and the House 331–0 Dec 21, barring licences for the most advanced AI chips to China/countries of concern for ≥18 months and requiring 15 days' congressional notice on others. AMD gapped −5.1% and lost its 50d (worst of the megacap chip names on the day alongside Marvell/Lam) — so the Dec-17 export-relief bid is now an 18-month legislative overhang, with signature/implementation headlines the next trigger.
 
 ## Observations log (append-only)
 - 2026-07-27 — note created.
@@ -67,3 +68,4 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 - 2026-12-07 — AUTO: opening gap -5.7%; crossed below its 200d average
 - 2026-12-16 — AUTO: opening gap +7.0%; crossed above its 200d average
 - 2026-12-17 — AUTO: +11.6% day (≥2× its typical range); opening gap +4.1%; crossed above its 50d average
+- 2026-12-22 — AUTO: opening gap -5.1%; crossed below its 50d average

@@ -17,6 +17,7 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 - 2026-08-18 — Trades on AI demand and the foundry cycle; new swing factor: AI-spending fears are hitting foundries (TSM slid >4% despite +45% revenue surge; peers UMC -7%, Tower -10%, GFS -7%)
 - 2026-11-05 — The AI-spending fear became an AI-regulation/'AI bubble' shock: SOX -12% on the day, TSM -10.8% on 3.8× volume with a -4% gap — regulatory/valuation sentiment is now a first-order driver of the foundry cycle, not just order flow
 - 2026-12-17 — China chip-export policy is now a foundry driver: TSM gapped +3.4% and closed +7.1% on day two of the SOX rally as reports that Trump is open to more US chip exports to China lifted the sector (Anthropic's $17B chip-buy financing added to AI-demand optimism) — export-licence headlines now move the foundry cycle alongside AI-spend sentiment
+- 2026-12-22 — Export-licence policy flipped to legislated restriction: S.6088 (Export Controls Modernization Act) passed the Senate by unanimous consent Dec 20 and the House 331–0 Dec 21, banning licences for the most advanced AI chips to China/countries of concern for ≥18 months with 15 days' congressional notice on others. TSM gapped −4.2% with the SOX −5.4% on a day the dollar, yen and VIX were flat — so the Dec-17 export-relief bid is now an 18-month overhang on the AI-demand side of the foundry cycle.
 
 ## Observations log (append-only)
 - 2026-07-27 — note created.
@@ -57,3 +58,4 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 - 2026-12-07 — AUTO: opening gap -4.3%
 - 2026-12-16 — AUTO: opening gap +3.4%
 - 2026-12-17 — AUTO: +7.1% day (≥2× its typical range); opening gap +3.4%
+- 2026-12-22 — AUTO: opening gap -4.2%

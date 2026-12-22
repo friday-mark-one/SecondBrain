@@ -16,6 +16,7 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 ## What it trades on (narrative — maintain by hand)
 
 - 2026-12-11 — Trades primarily on the crude tape: an oil rout to four-month lows (Iran war risk premium unwinding after Israel replaced Netanyahu, plus IEA's 2.7 mb/d 2026 demand-decline forecast) knocked XOM -5.3% through its 200d. Oil-price direction and OPEC/IEA supply-demand headlines are the swing factor; single-name news is secondary.
+- 2026-12-22 — The crude driver flipped back the other way: Brent surged ~$10 to ~$94 in the pre-Christmas week on escalating Middle East tensions (supply-crisis re-ignition fears), reversing the Dec-11 Iran-premium-unwind rout, and XOM reclaimed its 200d on the move — confirming it is still a pure crude-tape trade where geopolitical escalation now replaces the IEA demand-decline narrative as the swing factor.
 
 ## Observations log (append-only)
 - 2026-07-27 — note created.
@@ -33,3 +34,4 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 - 2026-11-12 — AUTO: crossed above its 50d average
 - 2026-11-16 — AUTO: crossed below its 50d average
 - 2026-12-11 — AUTO: -5.3% day (≥2× its typical range); opening gap -4.0%; crossed below its 200d average
+- 2026-12-22 — AUTO: crossed above its 200d average
