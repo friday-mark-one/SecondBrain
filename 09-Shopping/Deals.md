@@ -1,5 +1,37 @@
 # Deals
 
+## 2026-12-22
+- Kohl's — 40% off last-minute gifts — no date — sale alert signup adds 15% off
+- Fandango — FanClub: $10 off any ticket or streaming purchase + $10 off FanStore each month — expires monthly — membership perk
+- Aroma — $10 off $40+ — expires 12/30/2026 — code HOLIDAYS, aromarestaurant.us
+- Fabletics — gift of Fabletics (last-minute gifting) — no date — no code
+- Macy's — last-minute gift sale + $5 same-day delivery via DoorDash — no date — 20-50% off; DKNY 30-40%; ornaments 75% off
+- My Best Buy Visa (Citi) — early access: pick your new bonus category — no date — cardholders
+- Costco — In-Warehouse & Online Member-Only Savings are live — no date — $200 off Sealy mattress, $500 off Sanders leather sofa, $400 off Dell 16" laptop
+- Macy's — DKNY holiday collection — no date — new arrivals
+- Costco — NEW Member-Only Savings start today — no date — Charmin $6 off, Novaform $100 off, Chobani 20g protein $6 off 🔔 [[Buy List]]
+- Michaels — holiday craft deals — expires 1/2/2027 — BOGO 50% off; earn $5 rewards on $30+
+- Meta — 10% off Meta Quest 3S — expires 12/24/2026 — also 15% off Meta Glasses through 12/27; order tonight
+- MOD Pizza — free 16oz fountain drink w/ regular pizza (rewards) or BOGO kids meal Sundays — no date — 12 and under
+- Hallmark — $5 off $10+ — expires 12/24/2026 — code SUIC1205464495; Grinch gifts 20% off
+- Costco Same-Day (Instacart) — holiday gift shop; up to 3.5% back w/ Instacart+ — no date
+- PointsYeah — 7.5k+ pts premium seats to Europe; Premium gift card BOGO 50% off — expires 12/25/2026 — code BOGO
+- Chase Sapphire Preferred — $10 off next Lyft Black ride — expires 12/29/2026 — targeted offer
+- Nordstrom Rack — up to 65% off winter essentials — no date — free ship $89+
+- Macy's — 11 tiny stocking stuffers (Day 21 of 25 Days of Gifting) — no date — sale picks
+- Life Time — "gift of health": rejoin membership — no date — Life Time Bellevue
+- Capital One Shopping — spend $300, get $180 in rewards at Booking — expires 12/24/2026 — single-use; Caesars Rewards $350→$200
+- H&M — Winter Sale: up to 60% off — no date — online & in stores
+- Etsy — staff favorite finds — no date — inspiration
+- Lenovo — last-chance holiday deals + extra 15% off outlet — expires 1/4/2027 — code OUTLET15 (outlet only); sale ends 1/1/2027 3AM ET
+- IDMe Shop — student deals: HOKA 15%, Oura 10%, Samsung up to 30%, Reebok 30%, Stanley 20% — no date — verify at shop.id.me
+- Fabletics — VIP styles from $15; 690 reward points expiring — expires today — VIP, no code
+- Going — best flight deals of 2026 roundup + 40% off gift cards — no date
+- Pandora — 30% off gift sets + free bangle at $145 (silver) or $250 (14k plated) — expires 12/25/2026 — engraving/free delivery before 12/25
+- Macy's — up to 50% off last-minute gifts; free ship $25+ — expires tonight 12/22 — 20-50% off select styles
+- Michaels — Christmas is Friday: wrap up last-minute needs — expires 1/2/2027 — earn $5 rewards on $30+
+- Kohl's Friends & Family — save 25% + Kohl's Cash — no date — last-minute gifting before Christmas
+
 ## 2026-12-21
 - Weee! — meat & seafood picks for dinner — no date — shop picks link
 - Vida Integrated Health — free Winter Wellness Guide — no date — wellness tips from their providers
