@@ -1,5 +1,23 @@
 # Deals
 
+## 2026-12-23
+- Kohl's — 40% off last-minute gifts (qualifying brands incl. Apt. 9, Sonoma, Tek Gear, The Big One) — no date — coupon required, see Kohls.com/details
+- IndiGo — IndiGo Kotak Credit Card with zero joining fee — no date — credit card offer
+- Weee! — breakfast picks: bread & pastries for next morning — no date — grocery
+- Lumosity — 50% off Annual Premium and Platinum — no date — code CHRISTMAS-EMAIL-50
+- point.me — Year-End sale: up to 40% off annual membership — no date — link in email
+- Fabletics — VIP Offer (open to unlock) — no date — members only
+- My Best Buy Visa (Citi) — balance transfer offer — expiring soon — no date — see email
+- NerdWallet — SoFi Checking & Savings: up to $500 bonus (+$100 extra) — expires 12/30 — direct deposit $1,000 by 2/28/27
+- Costco — Hot Buys: Tuxedo Chocolate Mousse Cake $14.99, Kirkland baguettes $3.99, Lobster Mac & Cheese $5 off, strawberries $6.99; rib roast $15.99/lb — expires 12/24 — in-warehouse pricing
+- Going — Denmark $495 roundtrip (Jan-Feb) — no date — flight deal
+- Going — Seattle to Sri Lanka / India $768-$809 roundtrip (Apr-Jun) — no date — flight deal
+- H&M — Winter Sale: up to 60% off online & in stores — no date — member prices
+- Interactive Brokers — referral: earn USD 200 per friend (up to 15/yr, USD 6,000 lifetime) — no date — referral link
+- Pandora — 25% off full-priced items + free bracelet $145+ + free express shipping — expires 12/25 — code CART25
+- evo — Winter Clearance sale 12/18-12/31; last day for 2-day shipping (in-store thru 12/24) — expires 12/31 — shop deals
+- Google Play — earn Play Points on last-minute digital gift cards — no date — Google Play
+
 ## 2026-12-22
 - Kohl's — 40% off last-minute gifts — no date — sale alert signup adds 15% off
 - Fandango — FanClub: $10 off any ticket or streaming purchase + $10 off FanStore each month — expires monthly — membership perk
