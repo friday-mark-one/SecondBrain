@@ -79,6 +79,7 @@ pinned: true
 
 ### Fun
 - [ ] Kindle devices as photo frame - jail break kindle - https://www.youtube.com/watch?v=Qtk7ERwlIAk
+- [ ] Font in my own handwriting
 - [ ] Creating new words in a language from patterns of existing words
 - [ ] Heat map internet usage as colors or audio
 - [ ] Binary art generator
