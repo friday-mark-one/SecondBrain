@@ -9,6 +9,9 @@ checked items automatically; unchecked ones stay for next time.
 - [ ] [[Harvest snaps]]
 - [ ] [[Peas]]
 - [ ] [[Cumin seeds]]
+- [ ] [[Hemp seeds]]
+- [ ] [[Pumpkin seeds]]
+- [ ] [[Walnuts]]
 
 
 ## Regulars
