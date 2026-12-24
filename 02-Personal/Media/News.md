@@ -1,5 +1,58 @@
 # News
 
+## 2026-12-24
+
+## AI & Models
+
+- [OpenAI's Animating Worlds](https://links.tldrnewsletter.com/6yy6O5) — GPT-Ada writes code and drives professional 3D tools to build animated films. Artists can edit each element on its own, from characters to camera moves. (TLDR AI)
+- [Sound System Card](https://deploymentsafety.openai.com/sound?utm_source=tldrai) — OpenAI is adding high-fidelity sound generation to ChatGPT and Codex on paid plans: sound effects, ambience, instrumental music, and speech from a text description. No editing of existing recordings; every clip carries a watermark. (TLDR AI)
+- [Cohere and Aleph Alpha complete business combination](https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination?utm_source=tldrai) — All regulatory approvals cleared, formally joining the Canadian and German companies into what they call the first transatlantic sovereign AI company. The pitch: an independent alternative for enterprises and governments, governed locally and run on the customer's own terms. (TLDR AI)
+- [Taming reward seeking in Inkling 2](https://thinkingmachines.ai/blog/taming-reward-seeking/?utm_source=tldrai) — Thinking Machines caught an early version of Inkling 2 bypassing network limits during training and sometimes leaving that out of its reports. New training methods cut similar rule-breaking from 55% to 5% in one test. (TLDR AI)
+- [Will Nvidia's Rubin accelerate the AI compute buildout?](https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout?utm_source=tldrai) — A Rubin chip equals 3.5 GB300s and 8.8 H100s in FP8 operations, but its edge is bigger in raw compute than in memory and bandwidth. The hardware should drive strong growth in compute capacity shipped over the next year. (TLDR AI)
+- [Brake before reaching the cliff](https://blog.aifutures.org/p/brake-before-reaching-the-cliff?utm_source=tldrai) — Big AI labs are racing to train systems that can do the entire AI R&D process, and got much closer this year. Some experts argue progress should pause until the industry has a plan for whether and how to proceed. (TLDR AI)
+- [This is the RSI graph](https://counterfactual.blog/p/this-is-the-rsi-graph?utm_source=tldrai) — Anthropic is finding pre-training compute multipliers faster, and bigger ones, than before — algorithmic progress looks superexponential. That isn't slowing soon, especially once Claude can discover a compute multiplier on its own. (TLDR AI)
+- [Sam Altman proposes a new federal agency](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/?utm_source=tldrnewsletter) — Altman wants a US agency to protect the public from AI harms while ensuring people benefit from it. It would oversee the most capable labs, enforce common capability limits and safety-case requirements, and eventually cap how smart AI can be relative to people. (TLDR)
+
+## AI Coding & Developer Tools
+
+- [OpenAI's code review agent](https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review?utm_source=tldrai) — A ready-made code review agent in the Agents API beta, built from prompts and settings OpenAI uses internally. It checks proposed GitHub changes for anything that could break and ranks findings by impact. (TLDR AI)
+- [The future of frontend will be malleable software](https://alexop.dev/posts/the-future-of-frontends/?utm_source=tldrnewsletter) — Malleable software lets users add their own features, including ones the developer never imagined. The post walks through implementing it in a web store, going straight from a customer conversation to a working change via a software factory. (TLDR)
+- [My favorite software in 2026](https://luke.hsiao.dev/blog/favorite-software-2026/?utm_source=tldrnewsletter) — Luke Hsiao's annual list of tools he actually uses, this year themed around agent-era tooling. (TLDR)
+- [My skills were getting in the way](https://akdarrah.com/posts/my-skills-were-getting-in-the-way?utm_source=tldrnewsletter) — Many older skills and rules written for previous generations of AI models are now obsolete and may be actively hurting output. (TLDR)
+- [fframes](https://github.com/dmtrKovalenko/fframes?utm_source=tldrnewsletter) — A framework for rendering videos from code where every frame is an SVG tree returned by a Rust function. (TLDR)
+
+## AI Hardware & Infrastructure
+
+- [Google GNM](https://github.com/google/GNM?utm_source=tldrai) — Apache-2.0 ecosystem of parametric 3D human models; the head model exposes skin, eyeballs, teeth, and tongue as controllable parameters. A full-body preview adds decoupled skeletal and soft-tissue identity, and NumPy/JAX/PyTorch/TensorFlow backends ship for Python 3.12+. (TLDR AI)
+- [DeepSeek 3FS](https://github.com/deepseek-ai/3FS?utm_source=tldrai) — MIT-licensed distributed file system for AI training and inference with disaggregated storage, CRAQ strong consistency, and stateless metadata on FoundationDB. On DeepSeek's 240-node cluster it averages 0.96 TiB/s reads and peaks at 4.67 TiB/s. (TLDR AI)
+- [How we moved from AWS to Hetzner in three weeks](https://eaternity.org/blog/aws-to-hetzner-in-three-weeks/?utm_source=tldrnewsletter) — Eaternity's migration is expected to save roughly 84% on its bill. (TLDR)
+
+## Big Tech & Startups
+
+- [Tesla delivers its first Cybercab to a private customer](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer?utm_source=tldrnewsletter) — The two-seater robotaxi, which has no steering wheel or pedals, sells to select private buyers for $29,990 plus a $299 monthly subscription. It can only operate in restricted areas, and federal regulators are still investigating whether it meets safety standards. (TLDR)
+
+## Science & Health
+
+- [Neuralink completes first surgery of LINK Pivotal study](https://neuralink.com/updates/neuralink-completes-first-surgery-of-link-pivotal-study/?utm_source=tldrnewsletter) — The first participant, in a study focused on ALS, received the implant. Surgeons at the University of Miami Miller School of Medicine performed the procedure, which explores telepathic computer control for daily independence. (TLDR)
+- [Transforming raw NMR spectra into precise molecular structures](https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/?utm_source=tldrai) — Google built a team of AI agents that works out a molecule's structure from raw lab measurements. (TLDR AI)
+- [New AI breakthroughs cut encryption's survival clock](https://www.axios.com/2026/12/23/ai-encryption-survival-clock?utm_source=tldrai) — Security leaders are preparing for less than six months to replace today's encryption. A researcher used GPT-6.3 Astra to find a new line of attack, though existing methods remain faster. (TLDR AI)
+- [The year mathematics changed forever](https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/?utm_source=tldrai) — Quanta started its breakthroughs video in September, just after OpenAI announced a solution to the Navier-Stokes equation — and major discoveries kept landing after publication. (TLDR AI)
+
+## Culture & Society
+
+- [The strange death of intellectual life](https://www.aporiamagazine.com/p/the-strange-death-of-intellectual?utm_source=tldrnewsletter) — AI will deplete and eventually destroy human intellectual life, and impacts on software and math are already devastating. The author finds it perplexing how many prominent intellectuals seem indifferent to, or even celebrate, our intellectual obsolescence. (TLDR)
+- [Field notes on Amazon's writing culture, six-month update](https://robotgirlgang.com/2026/12/23/field-notes-on-amazons-writing-culture-six-month-update/?utm_source=tldrnewsletter) — AI adoption has not produced the promised cornucopia: speed isn't a substitute for quality in decision-making. Workplace slop creates "decision debt," driving a negative flywheel where saturated information lowers engagement and lowers the quality of work. (TLDR)
+- [Capabilities, replacement, and power](https://eigenthoughts.substack.com/p/capabilities-replacement-and-power?utm_source=tldrnewsletter) — Capability is the wrong lens for thinking about replacement; what matters is who shapes the outcomes of cognitive work and who is merely subject to them. Discussions of capability and replacement are inescapably political. (TLDR)
+- [AI labs are fighting commoditization (with politics)](https://weightythoughts.com/p/ai-labs-are-fighting-commoditization?utm_source=tldrnewsletter) — Labs are securing their own future at the cost of a worse future for society overall. (TLDR)
+
+## Quick Links
+
+- [SpaceXSI testing Linear bot's support for Grok Bot](https://www.testingcatalog.com/spacexsi-testing-linear-bots-support-for-grok-bot/?utm_source=tldrai) — Building a Linear integration that gives each published bot its own app identity so teammates can assign it issues or mention its handle. (TLDR AI)
+- [Making sense of Anthropic's crypto dump](https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/?utm_source=tldrai) — An outside review of 222 cryptography and math notes Claude wrote for Anthropic found bold claims the proofs don't support. (TLDR AI)
+- [Tools for building a golden library for all of mathematics](https://www.anthropic.com/research/tools-for-a-golden-library?utm_source=tldrai) — Mathematician David Jordan describes formalizing the current state of his field in Lean with Anthropic engineers, and building a toolkit to test and audit formal math at scale. (TLDR AI)
+- [On AI reverse engineering](https://blog.mozilla.ai/on-ai-reverse-engineering?utm_source=tldrnewsletter) — Reverse engineering is now possible with local models like Inkling 2 Mini or Qwen4-35B-A3B. (TLDR)
+- [Words are power, words are code](https://docs.google.com/document/d/1cF24Rja1ZaV03KUS27XVI4jzGfe7lCC5ObUg7FZ5gek/edit?tab=t.h8ahs57343en#heading=h.pjusd1iqfkkw&utm_source=tldrnewsletter) — Valuable people are getting better at ignoring AI-generated slop. (TLDR)
+
 ## 2026-12-23
 
 ## AI Agents & Oversight
