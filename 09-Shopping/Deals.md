@@ -1,5 +1,16 @@
 # Deals
 
+## 2026-12-24
+- Weee! — New in the aisles: new arrivals — no date — grocery
+- Aroma — 25% off gift cards (holiday gift promo) — no date — buy gift card online
+- Aroma — $5 off next visit (reward coupon) — expires 12/24/2026 — code SGEPGQ, in-store or Square Online
+- point.me — Featured award deals: Boston–Tokyo 55K biz, NY–Madrid 9K econ, LA–Cape Town 12K econ; 40% transfer bonus — no date — link in email
+- MOD Pizza — Buy $35 gift card, get bounceback coupon for free regular pizza/salad + 16oz drink (valid 1/4–1/24/27) — expires 1/3/27 — modpizza.com
+- Costco — Holiday Finds: last-minute gift ideas in-warehouse or online — no date — costco.com
+- Sephora at Kohl's — 20% off ALL fragrance when you become a Beauty Insider; beauty gifts from $25 — ends soon — sign up at Kohl's 🔔 [[Gift ideas]]
+- H&M — Outerwear from $15.99, up to 60% off; 30% back (up to $30) on $50+ e-gift cards — gift card bonus expires 12/25/2026 — hm.com
+- Frontier Airlines — Buy miles: up to 150% bonus miles — expires 12/30/2026 — flyfrontier.com
+
 ## 2026-12-23
 - Kohl's — 40% off last-minute gifts (qualifying brands incl. Apt. 9, Sonoma, Tek Gear, The Big One) — no date — coupon required, see Kohls.com/details
 - IndiGo — IndiGo Kotak Credit Card with zero joining fee — no date — credit card offer
