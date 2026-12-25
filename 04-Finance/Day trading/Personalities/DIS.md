@@ -44,3 +44,4 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 - 2026-12-22 — AUTO: new 52-week high
 - 2026-12-23 — AUTO: new 52-week high
 - 2026-12-24 — AUTO: new 52-week high
+- 2026-12-25 — AUTO: new 52-week high
