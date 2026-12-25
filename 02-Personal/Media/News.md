@@ -1,5 +1,36 @@
 # News
 
+## 2026-12-25
+
+## Big Tech & Startups
+
+- [Cancelled Nvidia orders spark glut in secondhand AI chip market](https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market?CMP=Share_AndroidApp_Other&utm_source=tldrnewsletter) — Billions of dollars of debt collateralized by GPU chips is being sold on public markets and held by institutions and pension funds. Repayment depends on those chips holding value on secondary markets; if they don't, bondholders could be left with worthless paper. Demand for secondhand chips is still sharp, but many of the deals fueling optimism involve only small volumes of GPUs.  (TLDR)
+- [OpenAI resumes use of experimental AI under better controls](https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODE1OTI1MCwiZXhwIjoxNzk4NzY0MDUwLCJhcnRpY2xlSWQiOiJUUUdIODFLSzNOWUEwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.icOHuGKwJC5lCR8ilubuUWSf4dwwq2wGNp50P4X750A&utm_source=tldrnewsletter) — OpenAI has resumed internal use of an experimental model it had paused over safety concerns, adding new safeguards and tighter restrictions. The incident fuels worries that leading labs are building systems they can't predict or fully control, and comes as lawmakers and AI employees call for slower development and stronger precautions.  (TLDR)
+
+## Science & Futuristic Technology
+
+- [One of the most intricate planetary missions ever stung by its own complexity](https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/?utm_source=tldrnewsletter) — BepiColombo reached Mercury's orbit after a quarter century of development and interplanetary flight, and will study the planet's landscape, surface composition, and atmosphere. One orbiter failed to jettison its sunshield, though most science instruments sit on the opposite side of the spacecraft. ESA is working out a new course of action with an update due by mid-January.  (TLDR)
+- [Humanoid robots take a step back from legs](https://spectrum.ieee.org/wheeled-humanoid-robot?utm_source=tldrnewsletter) — Some robotics firms are opting for human-like upper bodies on wheeled bases instead of legs, citing the cost and complexity of legged platforms. Legged robots are more versatile but need bigger batteries and are inherently less stable, while wheeled designs suit predictable settings like factories and warehouses. The trade-off may deliver near-term scalability.  (TLDR)
+
+## Programming, Design & Data Science
+
+- [Can we "prove" a browser spec?](https://nolanlawson.com/2026/12/24/can-we-prove-a-browser-spec/?utm_source=tldrnewsletter) — Browser specs are meticulously documented, and formalizing them can surface odd edge cases, new browser bugs, and inconsistencies in the spec itself. A developer tried formalizing IndexedDB's spec with Claude and found several browser bugs and spec mismatches. Some were already known and many were low severity.  (TLDR)
+- [Rust in 2027: runtime safety as the new normal](https://smallcultfollowing.com/babysteps/blog/2026/12/24/runtime-safety/?utm_source=tldrnewsletter) — Rust's goal for 2027 should be making proven runtime safety the norm — a much higher bar than the language currently guarantees. The post surveys what runtime safety means and what tooling can do today. Whether the community adopts an existing tool or changes the language itself remains up for debate.  (TLDR)
+
+## Miscellaneous
+
+- [Trump to sign legislation restricting chip exports to China despite concerns](https://www.wsj.com/politics/policy/trump-to-sign-legislation-restricting-chip-exports-to-china-despite-concerns-25c82372?st=8Q2V6m&reflink=desktopwebshare_permalink?utm_source=tldrnewsletter) — President Trump plans to sign a bill restricting exports of advanced chips to US adversaries, despite earlier reservations that it would hurt the US chip industry and risk a trade war with China. He says the US wants to sell chips globally while guarding its most advanced parts. The US and China recently extended a narrowly focused trade truce that doesn't cover export controls.  (TLDR)
+- [The best marketing I saw in December was fonts](https://clementrog.com/marketing-2027?utm_source=tldrnewsletter) — Several engineers released custom fonts with novel features, such as highlighting spam-like phrases or coloring code. The releases came from personal accounts, but each creator had a company behind them — Vercel, Resend, Context.dev. They weren't tied to company accounts, but anyone who likes the font will look up who made it.  (TLDR)
+
+## Quick Links
+
+- [The App Store and the end of software scarcity](https://www.manton.org/2026/12/24/the-app-store-and-the.html?utm_source=tldrnewsletter) — The App Store needs to be reinvented for the AI era, as development costs are set to plummet and the market for commercial apps is about to implode.  (TLDR)
+- [Meta staff warned its AI could cost publishers traffic, filing says](https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing?utm_source=tldrnewsletter) — Meta's own staff were aware the company profits from publishers' content without sharing the benefits.  (TLDR)
+- [Open source, by invitation](https://lemire.me/blog/2026/12/24/open-source-by-invitation/?utm_source=tldrnewsletter) — More and more open source projects are moving to a "not open-contribution" setup.  (TLDR)
+- [Amazon made one of the year's buzziest movies—then refused to release it](https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=uA1vEW&reflink=desktopwebshare_permalink&utm_source=tldrnewsletter) — CEO Andy Jassy told Amazon Studios to drop a film about OpenAI's Sam Altman, an important partner, because it portrayed him as dishonest and manipulative.  (TLDR)
+- [Why isn't there a Spotify for movies?](https://www.timwehrle.de/writing/why-isnt-there-a-spotify-for-movies/?utm_source=tldrnewsletter) — Wianu is a macOS app that unifies streaming services with a watch list, a shared Continue Watching section, and search that shows where a title is available.  (TLDR)
+- [Your job is to automate](https://flaviocopes.com/your-job-is-to-automate/?utm_source=tldrnewsletter) — Software has always been about automating manual work for other people.  (TLDR)
+
 ## 2026-12-24
 
 ## AI & Models
