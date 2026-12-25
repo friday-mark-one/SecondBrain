@@ -1,5 +1,11 @@
 # Deals
 
+## 2026-12-25
+- Going — 40% off 1-year Going gift cards — expires 12/31/2026 — gift of travel, link in email
+- Costco — Last-Minute Holiday Savings: chocolate mousse cake $14.99, baguettes $3.99, lobster mac & cheese $5 off/pkg, Lenovo IdeaPad $300 off — expires 12/24–12/25/2026 — in-warehouse/online
+- Fandango — $5 off 2+ movie tickets — expires 12/31/2026 — code 6946-68X2F2-33CC; gift cards 15–20% off (DEC26 / DECMORE26 / HOLIDAY26)
+- point.me — 40% off Premium ($156) / 30% off Standard — expires 12/31/2026 — code CHEERS40
+
 ## 2026-12-24
 - Weee! — New in the aisles: new arrivals — no date — grocery
 - Aroma — 25% off gift cards (holiday gift promo) — no date — buy gift card online
