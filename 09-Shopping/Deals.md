@@ -1,5 +1,13 @@
 # Deals
 
+## 2026-12-26
+- Kohl's — Clearance sale up to 70% off + Kohl's Cash — expires no date — no code needed
+- Nordstrom Rack — Extra 25% off clearance (online & in stores) — expires 1/3 — no code needed
+- Michaels — Mega Clearance Event up to 60% off — expires no date — in stores & online
+- Nordstrom — End-of-season savings up to 50% off — expires no date — no code needed
+- Chipotle — Buy a gift card, get a $10 bonus — expires no date — gift cards only
+- Grok — Grok Bot Premium free for 2 weeks — expires Jan 4 — new/trial signup
+
 ## 2026-12-25
 - Going — 40% off 1-year Going gift cards — expires 12/31/2026 — gift of travel, link in email
 - Costco — Last-Minute Holiday Savings: chocolate mousse cake $14.99, baguettes $3.99, lobster mac & cheese $5 off/pkg, Lenovo IdeaPad $300 off — expires 12/24–12/25/2026 — in-warehouse/online
