@@ -1,7 +1,7 @@
 #!/bin/bash
 
-MD_SOURCE="/Users/openclaw/SecondBrain/80-LifeOS/agent-protocol/"
-MD_DEST="/Users/openclaw/.openclaw/workspace/"
+MD_SOURCE="$HOME/SecondBrain/80-LifeOS/agent-protocol/"
+MD_DEST="$HOME/.openclaw/workspace/"
 
 echo "Running initial sync..."
 
