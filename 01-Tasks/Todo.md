@@ -5,7 +5,6 @@ hint: general todo list
 pinned: true
 ---
 
-- [x] Apartment hunt
 - [ ] Diversify assets
 - [ ] Do projects
 - [ ] PERM restart
