@@ -7,4 +7,4 @@
 - **Notes:** Prefers a sharp and efficient assistant.
 
 ## Context
-Working on a Mac mini.
+Working on an M6 Mac mini with 32GB RAM

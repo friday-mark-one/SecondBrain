@@ -16,7 +16,9 @@
                 "file": "00-Dashboard/Home.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -57,8 +59,7 @@
               "title": "Todo"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -195,7 +196,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "01-Tasks/Todo.md",
+                "file": "00-Dashboard/Home.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -235,8 +236,9 @@
       "homepage:Open homepage": false
     }
   },
-  "active": "1fd51f065393f54f",
+  "active": "c59c821c7d19efd0",
   "lastOpenFiles": [
+    "01-Tasks/Todo.md",
     "80-LifeOS/_scripts/swing/live/__pycache__",
     "80-LifeOS/_scripts/swing/tests/__pycache__",
     "06-Learning/Media",
@@ -272,7 +274,6 @@
     "80-LifeOS/_scripts/notify.js",
     "80-LifeOS/_scripts/recgov_watch.log",
     "80-LifeOS/_scripts/recgov_watch.py",
-    "80-LifeOS/logs/08-23-26.md.tmp",
     "99-Meta/Attachments/Screenshot_20260805-131302.png",
     "99-Meta/Attachments/image-1682813995895.jpg6640269332611358638.jpg",
     "99-Meta/Attachments/image-1654757751304.jpg1796082842096553027.jpg",
