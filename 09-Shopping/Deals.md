@@ -1,5 +1,28 @@
 # Deals
 
+## 2026-12-27
+- Fabletics — VIP 60% off 2 items — expires 12/28/2026 8:59 AM PT — auto-applied, no code
+- Costco — Weekly warehouse deals: $10 off Kirkland Black Tiger Shrimp, $4 off Colombian coffee 3 lb, $3.20 off Simple Mills crackers — expires 12/31/2026 (varies by item) — in-warehouse, limits apply
+- Macy's — Holiday style with Ralph Lauren edit — expires no date — no code
+- FS8 Woodinville (F45 Bothell) — Up to 30% off Foundation membership for F45 members + 2 weeks free — expires before public sale 1/1/2027 — presale access
+- J.Crew Factory — Extra 70% off clearance — expires 12/28/2026 11:59 PM ET — code TOASTY70 (auto in store)
+- Macy's — Top 11 trends for 2027 style edit — expires no date — no code
+- Michaels Rewards — Earn $5 in Rewards on $30+ next purchase — expires 1/2/2027 — members only
+- Nordstrom Rack — Vacation edit: Free People, Birkenstock & more; free shipping $89+ — expires no date — extended holiday returns
+- Etsy — Bouclé trend edit + Capricorn gift picks — expires no date — no code
+- Costco — Appliance savings: LG, Sealy $200 off, Samsung Galaxy Watch9 $80 off, Lenovo laptop $400 off — expires 1/18/2027 (varies) — while supplies last
+- H&M — LAST DAY: 15% off $100 or 20% off $125 + free shipping (Winter Sale up to 60%) — expires 12/27/2026 — online only, exclusions apply
+- NerdWallet — High-yield savings accounts up to 4.40% APY — expires no date — rates vary by lender
+- Meta — 15% off Oakley Meta Vanguard ends today; 15-25% off Meta Glasses, Ray-Ban Meta & Oakley Meta HSTN — expires 12/27/2026 (Vanguard) / 1/2-2/7/2027 — link in email
+- Going — End-of-year credit-card triple-dip perks checklist — expires 12/31/2026 — link in email
+- UNiDAYS — Post-holiday deals: 70% off Proton VPN 1-yr, extra 20% off + free gift, more — expires no date — student deals
+- Walgreens — Garnier Fructis/Whole Blends hair care from $4.49; extra 15% off $35+ code CHEERS15 or 20% off $45+ code CHEERS20 — expires 1/2/2027 — myWalgreens required
+- Macy's — Petites holiday styles edit — expires no date — no code
+- Michaels — Mega Clearance up to 60% off + $5 Rewards on $30+ — expires 1/2/2027 (rewards) — in stores & online
+- point.me — Year-End Cheers: 40% off Premium ($156) / 30% off Standard ($90.30) — expires 12/31/2026 — code CHEERS40
+- Kohl's — End-of-year clearance up to 70% off + Kohl's Cash; $5 Cash on $49+ store pickup — expires no date — in store & online
+- Apple Music — 3 months free for new subscribers with eligible device — expires no date — new subscribers only
+
 ## 2026-12-26
 - Kohl's — Clearance sale up to 70% off + Kohl's Cash — expires no date — no code needed
 - Nordstrom Rack — Extra 25% off clearance (online & in stores) — expires 1/3 — no code needed
