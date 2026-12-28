@@ -1,5 +1,11 @@
 # Deals
 
+## 2026-12-28
+- Kohl's — Up to 70% off new clearance markdowns — no date — sitewide clearance, home + more
+- Weee! — 'Stock the freezer' easy meals — no date — grocery deal on frozen/easy meals
+- Fandango — $10 promo code to rejoin FanClub — expires 12/31/26 — code emailed 24-48h after reactivating
+- Ember — Feedback survey (no offer) — no date — rate recent visit
+
 ## 2026-12-27
 - Fabletics — VIP 60% off 2 items — expires 12/28/2026 8:59 AM PT — auto-applied, no code
 - Costco — Weekly warehouse deals: $10 off Kirkland Black Tiger Shrimp, $4 off Colombian coffee 3 lb, $3.20 off Simple Mills crackers — expires 12/31/2026 (varies by item) — in-warehouse, limits apply
