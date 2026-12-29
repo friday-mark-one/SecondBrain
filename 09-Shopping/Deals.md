@@ -1,5 +1,43 @@
 # Deals
 
+## 2026-12-29
+- Costco — Appliance savings: $250 off GE Profile fridge, $200 off Samsung, $400 off Frigidaire, $1,000 off Samsung washer/dryer combo, up to $1,100 off LG — expires 1/24/2027 (varies) — online only, while supplies last
+- Fabletics — $20 off for completing survey — expires 1/28/2027 — select styles, $20 purchase threshold
+- Frontier Airlines — Sahara Las Vegas flight + hotel up to 62% off — no date — 2-night minimum, flight+hotel package required
+- NerdWallet — Car insurance cost calculator — no date — free tool
+- Bath & Body Works — Semi-Annual Sale: select candles from $7.99 — no date — sale on now
+- Canyon Park Vision Clinic — Review request (no offer) — no date — patient survey
+- Going Flight Deals — Portugal Business Class mistake fare $1,833-$1,843 — no date — Jan-Apr travel dates
+- Apple News+ — 3 free months with new device — no date — auto-renews, new device promo
+- Kohl's — Up to 70% off new clearance markdowns — no date — online & in stores
+- Weee! — Tofu and plant-based dinner picks — no date — grocery deal 🔔 [[Buy List]]
+- Aroma Restaurant & Venue — 25% off holiday gift — no date — online store / gift cards
+- Fabletics — Year-End Sale (VIP) — expires 12/31/2026 8:59 AM PT — no code needed, select product
+- Club Pilates Bothell — $250 off Comprehensive Teacher Training deposit — expires 12/29/2026 — new enrollments
+- Going — Turkey roundtrip from Seattle $782 (was $1,185) — no date — Apr & Sep-Oct 2027, 1-stop
+- Interactive Brokers — Traders' Insight newsletter (no offer) — no date — Nvidia commentary
+- UNiDAYS — Extra discount on sale styles: 10-40% off + 10% extra — no date — student deals
+- Bilt Rewards — January Rent Day collab with Common — no date — members only
+- My Best Buy Visa Card — Year-End Sale: 12-mo financing $299+ or 5% back — expires 12/31/2026 — cardmembers
+- Life Time Bellevue — Rejoin membership offer — no date — contact membership consultant
+- Club Pilates Bothell — Buy $100 e-gift card, get $20 bonus card — expires 12/31/2026 — bonus expires 12/31/2027
+- MOD Pizza — Buy regular pizza/salad, get cheesy garlic bread for $3 — expires 1/3/2027 — Rewards members, limit 1/day
+- Etsy — 10% off (up to $10) next small shop purchase — expires 1/4/2027 11:59 PM ET — code SELLERLOVE
+- Going Flight Deals — Egypt $850 — no date — Sep-Oct
+- Going Flight Deals — Yellowstone / Bozeman $157 — no date — Feb-Mar
+- H&M — Winter Sale up to 60% off + pink basics color drop — no date — online & in stores
+- Costco — Home essentials: $700 off Merrithew Reformer, $300 off Centr trainer, $600 off sauna, $2,500 off Osaki massage chair — expires 1/18/2027 (varies) — while supplies last
+- JetBlue — 60,000 bonus points with JetBlue Plus Card — no date — terms apply
+- Amica Insurance — New quote offer — no date — customer-owned insurer
+- Lenovo — Extra 15% off outlet products — expires 1/4/2027 3AM ET — code OUTLET15, free shipping
+- IDMe Shop — Student deals: 30% off Merrell, 10% off Oura Ring, up to 30% off Samsung — no date — verify student status
+- Fabletics — $10.05 account credit — expires 12/31/2026 11:59 PM PT — select product
+- Lumosity — 50% off Annual Premium and Platinum — no date — code NEWYEAR-EMAIL-50
+- Going — 2026 travel predictions report card — no date — newsletter
+- Etsy — Custom color palette picks — no date — no code
+- NerdWallet — Debt consolidation loan comparison — no date — free tool
+- point.me — Up to 40% off annual plans: Premium $156, Standard $90.30 — expires 12/31/2026 — ends Thursday
+
 ## 2026-12-28
 - Kohl's — Up to 70% off new clearance markdowns — no date — sitewide clearance, home + more
 - Weee! — 'Stock the freezer' easy meals — no date — grocery deal on frozen/easy meals
