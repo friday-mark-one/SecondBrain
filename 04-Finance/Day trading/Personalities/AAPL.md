@@ -51,3 +51,4 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 - 2026-12-10 — AUTO: crossed below its 50d average
 - 2026-12-24 — AUTO: crossed above its 50d average
 - 2026-12-25 — AUTO: crossed above its 50d average
+- 2026-12-28 — AUTO: crossed above its 50d average. Headlines: Lamborghini sells 10,000+ cars a year: Why its CEO says no to EVs | S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage —  BE, NVDA, ASML, AAPL, IONQ In Focus | The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money

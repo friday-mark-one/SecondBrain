@@ -53,3 +53,4 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 - 2026-12-21 — AUTO: opening gap +4.2%
 - 2026-12-24 — AUTO: crossed above its 50d average
 - 2026-12-25 — AUTO: crossed above its 50d average
+- 2026-12-28 — AUTO: crossed above its 50d average. Headlines: Berkshire Hathaway (BRK.A), Why Is It Getting Fresh Attention Today? | Alphabet’s Waymo Robotaxis Get Green Light In Pennsylvania Ahead Of Tesla Or Zoox | Is Trade Desk's Cash Worth Buying While Sales Stall?

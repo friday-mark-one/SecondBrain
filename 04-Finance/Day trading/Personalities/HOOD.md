@@ -59,3 +59,4 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 - 2026-12-17 — AUTO: +12.1% day (≥2× its typical range); opening gap +4.5%
 - 2026-12-24 — AUTO: opening gap +4.5%
 - 2026-12-25 — AUTO: opening gap +4.5%
+- 2026-12-28 — AUTO: opening gap +4.5%. Headlines: Crypto had a terrible year. Wall Street is pushing ahead anyway. | He Rolls His $900,000 401(k) Into an App at 66 and Hands the Trading to an AI Agent. The Fine Print Says Nobody Answers for Its Losses | 'Nice looking guy' Robinhood's Vlad Tenev Gets Trump's Praise as CEO Calls Trump Accounts 'Most Powerful' Charitable Giving Vehicle

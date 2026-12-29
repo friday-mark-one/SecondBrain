@@ -46,3 +46,4 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 - 2026-12-23 — AUTO: new 52-week high
 - 2026-12-24 — AUTO: new 52-week high
 - 2026-12-25 — AUTO: new 52-week high
+- 2026-12-28 — AUTO: new 52-week high. Headlines: Disney cuts health coverage for some employee spouses starting in 2027 | The Call Walt Disney (DIS) Bulls Got Right | Disney Stock Signal Could Mean More Gains in 2027

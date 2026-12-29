@@ -70,3 +70,4 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 - 2026-12-18 — AUTO: opening gap -3.2%
 - 2026-12-24 — AUTO: opening gap +3.0%
 - 2026-12-25 — AUTO: opening gap +3.0%
+- 2026-12-28 — AUTO: opening gap +3.0%. Headlines: Crypto had a terrible year. Wall Street is pushing ahead anyway. | Holiday Glitch Reportedly Cost Coinbase Nearly $86M In Corporate Funds | He Rolls His $900,000 401(k) Into an App at 66 and Hands the Trading to an AI Agent. The Fine Print Says Nobody Answers for Its Losses
