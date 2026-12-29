@@ -74,3 +74,4 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 - 2026-12-24 — AUTO: crossed below its 50d average
 - 2026-12-25 — AUTO: crossed below its 50d average
 - 2026-12-28 — AUTO: crossed below its 50d average. Headlines: “They Need the Money”: OpenAI’s Reported Q4 Miss Tests AMD’s Up-to-6-Gigawatt Deal | AMD's $17 Billion Forecast Meets New Chip Export Rules on January 1 | Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why
+- 2026-12-29 — AUTO: crossed below its 50d average. Headlines: The biggest stock winners of 2026 | Baidu (BIDU) Stock Slides Nearly 4% as Trump’s Chip Decision Puts AI Growth at Risk | Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027
