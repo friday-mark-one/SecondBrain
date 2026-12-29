@@ -71,10 +71,10 @@ pinned: true
 
 ### AI wrapper
 - [ ] Convert bad quality to good quality images using ml. input - poor photo. Output - good photo
-- [ ] Create my own font by uploading a screenshot of my sample handwriting
 
 ### IoT
 - [ ] Amazon Go for Home (tracking where each object is)
+- [ ] Hack Alexa to be Friday
 - [ ] Smart coaster
 
 ### Fun
