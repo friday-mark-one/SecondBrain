@@ -38,3 +38,4 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 - 2026-12-08 — AUTO: crossed above its 50d average
 - 2026-12-10 — AUTO: crossed below its 50d average
 - 2026-12-16 — AUTO: crossed above its 50d average
+- 2026-12-30 — AUTO: new 52-week high. Headlines: Learn Why The Bull Case For Palantir Stock Could Change Following Guidance Raise | 5 Mega-Cap Stocks Hedge Funds Are Piling Into Ahead of 2027 | Oracle Is Down 40% in 2026 While Palantir Is Up 28%: Which Is the Better Buy?
