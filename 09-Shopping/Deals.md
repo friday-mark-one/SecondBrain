@@ -1,5 +1,34 @@
 # Deals
 
+## 2026-12-30
+- Weee! — Best-seller grocery picks (weekly shop) — no date — no specific discount
+- Pinterest — Trending searches: Mehndi designs, Rishikesh aesthetic, Super Meteor 650 — no date — no offer
+- Macy's — After Christmas Sale: UGG clothing from $19.99 — no date — select styles
+- Bath & Body Works — Hand soap restock reminder — no date — shop all hand soaps, no discount
+- UNiDAYS — Beauty sale: up to 50% off + extra 20% off & free gift; 15% off sitewide — no date — student members
+- Interactive Brokers — Traders' Insight: 'The VIX Is Calm. Should Investors Be Worried?' — no date — newsletter, no offer
+- Bath & Body Works — 5-minute feedback survey — expires 1/1/2027 9:00 AM — survey only, no offer
+- Michaels — Mega Clearance up to 60% off + $5 Rewards on $30+ — expires 1/2/2027 — NYE balloons 5 for $15, bundles from $24.99
+- Chipotle — 2026 'unwrapped' year in review — no date — rewards recap, points toward free Chipotle
+- Macy's — 4 linen outfits for winter escape — no date — style edit, no offer
+- Points Insider — Amex MR/Citi ThankYou Amazon offers up to 50% off + Bilt Rent Day preview — expires 12/31/2026 8 PM ET (Amex) — newsletter
+- Etsy — 'Make room for play' kids toy storage + gift picks — no date — gift guide
+- Kinect @ Lynnwood — Up to 6 weeks free rent — no date — Lynnwood, WA apartments
+- Going — Nonstop Seattle flight $287 — no date — January travel
+- Nordstrom Rack — Clear the Rack: extra 25% off clearance (up to 75% off) + handbags under $100 — expires 1/3/2027 — online & in stores, all sales final
+- Going — Fall New York City flight $245 — no date — November travel
+- H&M — Sweaters from $7.99; Winter Sale up to 60% off — no date — select styles, while supplies last
+- Sephora — Extra 20% off Sale, code ENJOY20; 20% off select jumbo hair care — expires 1/23/2027 — Pureology, Mizani, L'Oréal Pro, Color Wow
+- Macy's — 'Traveling soon? What to pack' guide — no date — style edit, no offer
+- Michaels — Party supplies from $1.99 + $5 Rewards on $30+ — expires 1/2/2027 — party shop
+- Kohl's — Up to 70% off new clearance; Tek Gear from $19.99; 15% off next purchase w/ sale-alert signup — no date — $5 Kohl's Cash on $49+ pickup
+- Macy's — Up to 65% off mattresses + free base — no date — Sealy, Serta, Beautyrest & more
+- Michaels — Up to 50% off NYE party supplies + BOGO 50% off planners — expires 1/2/2027 — NYE balloons 5 for $15
+- Nordstrom Rack — Barbour up to 50% off, Helmut Lang up to 60% off — no date — free shipping $89+
+- Macy's — Exclusive 15% off New Year ready: luggage, kitchen & more — no date — link in email
+- Macy's — Winter getaway style edit: what to wear — no date — no offer
+- Michaels — Up to 40% off storage + 40% off modular & craft storage — expires 1/2/2027 — holiday decor storage
+
 ## 2026-12-29
 - Costco — Appliance savings: $250 off GE Profile fridge, $200 off Samsung, $400 off Frigidaire, $1,000 off Samsung washer/dryer combo, up to $1,100 off LG — expires 1/24/2027 (varies) — online only, while supplies last
 - Fabletics — $20 off for completing survey — expires 1/28/2027 — select styles, $20 purchase threshold
