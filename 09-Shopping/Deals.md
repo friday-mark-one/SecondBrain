@@ -1,5 +1,30 @@
 # Deals
 
+## 2026-12-31
+- Educative — Golden Ticket credit: >60% off Year End subscription — expires 12/31/2026 — trending tech courses, link in email
+- Pinterest — Trending searches: Salman Khan edit, Kashmir snowfall, men's suits & more — no date — no offer
+- Summit at Snoqualmie — 20% off lift tickets when buying ≥1 day ahead; Sunday night tickets $49 — no date — all areas open, night skiing through Sunday
+- Going — Hawaii flight alert: Everett (PAE)→Kailua-Kona $485 roundtrip (was $1,015) — no date — Jan–May 2027, economy, 1-stop
+- Interactive Brokers — Traders' Insight: 'Why Are Stocks Falling as 2026 Comes to a Close?' — no date — newsletter, no offer
+- UNiDAYS — Extra discounts on tech, gaming & more: 20% off select, 50% off Prime, up to 50% off tickets & food — no date — student members
+- DoorDash — New flavors unlocked: Chipotle, Chick-fil-A, Taco Bell & more — no date — no discount
+- My Best Buy Visa Card — Activate promotional APR on new purchases — expires 1/4/2027 — cardmembers, link in email
+- Xfinity — Free Mobile Select line when you buy 2 (3 lines total) — no date — Xfinity Internet req., code from Xfinity.com/Membership; free 5G phone w/ trade-in ends 1/14/27
+- PointsYeah — Hawaii award flights from 12,500 pts (SFO→HNL, Alaska/Bilt) — no date — coast-to-coast departures
+- Costco Travel — Hilton stays deal: 'Enjoy a Memorable Stay at Hilton' — no date — Costco Travel hot buys
+- Going Flight Deals — Asia roundtrip $732–$783 — no date — Sep–Nov 2027, book within 2–3 days
+- Costco — Member-Only Savings: $150–$1,900 off select appliances, Dyson V10 $150 off, TCL QLED $400 off — expires 1/18/2027 — in-warehouse & online
+- Going Flight Deals — Dubai roundtrip $759 — no date — Sep 2027, book within 1–2 days
+- Edmunds — The Longest-Range EVs We Tested in 2026 — no date — newsletter, no offer
+- Genesis of Milford — Lease 2027 G70 2.5T AWD $469/mo 24mo ($4,999 due at signing) — expires 1/4/2027 — also 2025 Mercedes C300 $38,993
+- Life Time — Weekly Wellness Guide: fitness goals, healthy recipes — no date — no offer
+- H&M — Winter Sale: further markdowns up to 60% off; dresses under $20 (knit polo dress $12.99); free shipping $50+ for members — no date — online & in stores
+- NerdWallet — Cheapest car insurance comparison tool — no date — free tool
+- Lenovo — Tech picks wish list: ThinkVision monitors, webcams + giveaway — no date — free shipping
+- Going Flight Deals — Singapore nonstop roundtrip $702 — no date — Apr–May / Aug–Nov, book within 1–2 days
+- Bath & Body Works — Semi-Annual Sale: select body care $4.99 + new items — expires 1/11/2027 — in stores & online
+- Etsy — New year trends edit: matcha accessories, personalized planners & more — no date — no offer
+
 ## 2026-12-30
 - Weee! — Best-seller grocery picks (weekly shop) — no date — no specific discount
 - Pinterest — Trending searches: Mehndi designs, Rishikesh aesthetic, Super Meteor 650 — no date — no offer
