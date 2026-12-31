@@ -71,3 +71,4 @@ _Descriptive statistics only — expectations for stops, dips, and earnings week
 - 2026-12-24 — AUTO: opening gap +3.0%
 - 2026-12-25 — AUTO: opening gap +3.0%
 - 2026-12-28 — AUTO: opening gap +3.0%. Headlines: Crypto had a terrible year. Wall Street is pushing ahead anyway. | Holiday Glitch Reportedly Cost Coinbase Nearly $86M In Corporate Funds | He Rolls His $900,000 401(k) Into an App at 66 and Hands the Trading to an AI Agent. The Fine Print Says Nobody Answers for Its Losses
+- 2026-12-31 — AUTO: opening gap +3.4%. Headlines: Claude Predicts How Much Bitcoin Could Gain in the Next Halving Cycle | A Judge Halts Stock Perpetuals, Finding Trump’s CFTC Likely Overstepped. That’s a Setback for Coinbase | Strategy's Real Risk: Even 1.5x Bitcoin Swings Since 2024
