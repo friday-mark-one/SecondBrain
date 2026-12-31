@@ -26,3 +26,4 @@ pinned: true
 - [ ] Restring rackets
 - [ ] Fix hand cast
 - [ ] TreasuryDirect mail
+- [ ] Try Angar Indian Kitchen
