@@ -1,5 +1,49 @@
 # News
 
+## 2026-12-31
+
+## Big Tech & Startups
+
+- [OpenAI's chip guru considers going 'full vertical'](https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical?utm_source=tldrnewsletter) — OpenAI's Jalapeño chips let it cut inference costs and lift margins, but they need faster, more energy-efficient optical connections and high-bandwidth memory to be usable at scale. (TLDR)
+- [Musk says SpaceX's Anthropic access restored after dispute](https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODY5NjA1MywiZXhwIjoxNzk5MzAwODUzLCJhcnRpY2xlSWQiOiJUUVY3QzNLSkg2VjQwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.fH6tfbPMb1ZgA4rIv13lINM6hkI7bqrVQ5br3GytqFE&utm_source=tldrnewsletter) — SpaceX and Anthropic have resolved their dispute over access to Anthropic's models, which SpaceX cut off after Anthropic complained its technology was being used covertly to develop competing products. Musk called the number of coding examples Grok used 'microscopic' and 'irrelevant.' (TLDR, TLDR AI)
+
+## AI Models & Research
+
+- [Grok 5](https://threadreaderapp.com/thread/2138440381725319215.html?utm_source=tldrai) — Grok 5 exceeds all publicly released frontier models on some real-world Tesla/SpaceX benchmarks, and the beta is now open to select users for feedback. (TLDR AI)
+- [Anthropic is making security its top priority in the new year](https://threadreaderapp.com/thread/2138418069097906601.html?utm_source=tldrai) — Anthropic has reassigned some of its best capabilities staff to security over the last few months and will increase that focus further in January. It supports legislation tying available AI R&D compute to clear security milestones. (TLDR AI)
+- [Qwen-Image-3.5 takes 10 reference images](https://www.qwencloud.com/models/qwen-image-3.5?utm_source=tldrai) — Alibaba's new image model can combine people, products, backgrounds, and styles from up to 10 images in one request, and users can edit an image 100+ times while keeping untouched areas consistent. (TLDR AI)
+- [Qwen-Audio-4-Live listens while it speaks](https://www.qwencloud.com/models/qwen-audio-4-live?utm_source=tldrai) — Alibaba's new voice model lets users interrupt a reply to change a request or add instructions, distinguishing interruption from hesitation or acknowledgment using pauses, intonation, and context. (TLDR AI)
+- [Ant's LLaDA drafts tokens in parallel](https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview?utm_source=tldrai) — LLaDA3.0-Air-Preview drafts several tokens at once and checks them in a single pass without a separate draft model; Ant reports 3.27x faster generation on general tasks. (TLDR AI)
+- [Heuristic learning as LLM evaluation](https://www.wangxisen.com/blogs/hl-for-llm-eval?utm_source=tldrai) — Turns the loop of writing a program, running it, and revising it into a fixed-budget evaluation, ranking models by the programs they produced. (TLDR AI)
+- [What's left for robot learning?](https://itcanthink.substack.com/p/is-robot-learning-over?utm_source=tldrai) — As general models improve at spatial reasoning, robotics teams may gain an edge by collecting and testing deployment data; one robot folded 850 napkins in a day at 99.4% success with no human help. (TLDR AI)
+- [Xiaomi's robots fold 3,294 boxes](https://github.com/XiaomiRobotics/Xiaomi-Robotics-2?utm_source=tldrai) — Xiaomi's XR-2 robots folded 3,294 boxes autonomously in a 20-hour factory run and followed natural-language instructions for 200+ tasks without extra training. (TLDR AI)
+- [Do we still need preprints?](https://moritz.so/thoughts/future-information-exchange/?utm_source=tldrnewsletter) — Most fields could be formalized by 2030, making preprints less useful when agents can tailor explanations from formal sources. (TLDR)
+- [What is a pause for?](https://www.greaterwrong.com/posts/xk6mwCddkQbyGEpAM/what-is-a-pause-for?utm_source=tldrai) — Argues a pause should give alignment research and policy time to catch up. (TLDR AI)
+
+## 2027 Predictions
+
+- [10 predictions for 2027](https://aspiringforintelligence.substack.com/p/predictions-for-2027?utm_source=tldrai) — Predictions include cybersecurity's best funding year yet, OpenAI going public with higher net favorability than Anthropic, a top inference cloud acquired for under $10B, and agents outnumbering humans in the workforce. (TLDR AI)
+- [2027 AI predictions](https://cocohearts.substack.com/p/2027-ai-predictions?utm_source=tldrai) — Forecasts a collision of compute buildout, RSI, and government intervention, full virtual coworkers arriving mid-2027, a spreading junior hiring freeze, and likely one major cyberattack. (TLDR AI)
+- [Michael's Python and tech predictions for 2027](https://mkennedy.codes/posts/michaels-python-and-tech-predictions-for-2027/?utm_source=tldrnewsletter) — Python will grow, more developers will use AI coding agents, CVEs will diminish, free-threaded Python will stay niche, and the AI bubble won't pop. (TLDR)
+
+## Science & Security
+
+- [NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography](https://links.tldrnewsletter.com/Iqkihu) — Mathematical discoveries by AI labs put several widely used encryption algorithms at risk; DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography are deemed most vulnerable and should be mitigated immediately. (TLDR)
+- [Nobody asked for this AI future](https://www.natesilver.net/p/nobody-asked-for-this-ai-future?utm_source=tldrnewsletter) — Meta's chief AI officer made controversial remarks about humanity's inevitable disempowerment, reflecting views widespread in Silicon Valley — but most people don't want the future frontier labs claim to be building. (TLDR)
+- [AI is taking away my vacation](https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation?utm_source=tldrnewsletter) — Taking a break now means risking being left behind. (TLDR)
+
+## Programming, Design & Data Science
+
+- [Break or die](https://fzakaria.com/2026/12/30/break-or-die?utm_source=tldrnewsletter) — Language ecosystems are built by a tiny group of contributors; as AI makes contributing easier, projects must be willing to break and evolve continuously. (TLDR)
+- [The faster I can build, the slower I need to write](https://olshansky.info/tix/2026-12-23-we-are-entering-the-software-singularity?utm_source=tldrnewsletter) — In a world where everything can be done quickly, writing and taking notes by hand can force reflection and clarification of thinking. (TLDR)
+- [Ten coding agents, one repo](https://discuss.huggingface.co/t/ten-coding-agents-one-repo-what-breaks-first/194935?utm_source=tldrai) — A team running coding agents in parallel found 132 Git worktrees consumed 82 GB, leaving just 115 MB free. (TLDR AI)
+- [Google's chart skill gets a test run](https://flaviocopes.com/research-visuals?utm_source=tldrai) — Flavio Copes tested three ways Google's research-visuals skill draws diagrams, from coded charts to AI-generated maps. (TLDR AI)
+- [RSS is the best social media network/platform/protocol, here's why](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html?utm_source=tldrnewsletter) — RSS is trivial to generate, easy to host, opt-in by design, and has no way to ping you; replies happen on your own blog. (TLDR)
+- [TGK: Terminal Graphics Kit](https://github.com/terminal-graphics/tgk?utm_source=tldrnewsletter) — Brings interactive, animated, high-performance graphics into the terminal. (TLDR)
+- [Wet Pixels](https://github.com/DeadInternetStudios/wet-pixels?utm_source=tldrnewsletter) — An AI skill that enables agents to make pixel-art games in Godot or other engines. (TLDR)
+- [Mozilla says Europe's DMA helped Firefox gain 8 million users](https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/?utm_source=tldrnewsletter) — Firefox holds 5% of Europe's browser market where a choice screen is required, versus 3% in the US. (TLDR)
+- [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/?utm_source=tldrnewsletter) — The native Windows build uses the same engine as macOS and Linux and integrates with spelling and media controls. (TLDR)
+
 ## 2026-12-30
 
 ## Big Tech & Startups
