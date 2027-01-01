@@ -1,5 +1,18 @@
 # Deals
 
+## 2027-01-01
+- Weee! — pantry deals on sale — expires no date — no code
+- point.me — Year-end sale: 30% off Standard ($90.30), 40% off Premium ($156) — expires Dec 31 — no code
+- Costco Travel — Alaska/Hawaii cruises + weekly Travel Hot Buys — expires no date — no code
+- MOD Pizza — buy $35 gift card, get free regular pizza/salad + 16oz drink bounceback voucher — expires Jan 3 — no code
+- Costco — savings on PCs, vacuums, apparel; $400 off Dell desktop, $200 off fridge, $100 off Shark vacuum — expires Dec 31 — no code
+- Lenovo — Winter Savings sale on PCs/accessories + Legion Tower giveaway — expires no date — free shipping
+- Club Pilates Bothell — 20% off first month + $0 enrollment (8-class or Unlimited) — expires Jan 31 — code CP2027
+- Fandango — $5 off 2+ movie tickets — expires Dec 31 — code 6946-68X2F2-33CC
+- Bath & Body Works — select candles starting at $7.99 — expires no date — no code 🔔 [[Gift ideas]]
+- Kohl's — New Year's Refresh Sale + Kohl's Cash, up to 70% off clearance markdowns — expires no date — no code
+- Weee! — dumplings and buns sale picks — expires no date — no code
+
 ## 2026-12-31
 - Educative — Golden Ticket credit: >60% off Year End subscription — expires 12/31/2026 — trending tech courses, link in email
 - Pinterest — Trending searches: Salman Khan edit, Kashmir snowfall, men's suits & more — no date — no offer
