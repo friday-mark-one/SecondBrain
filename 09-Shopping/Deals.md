@@ -1,5 +1,59 @@
 # Deals
 
+## 2027-01-02
+- Kohl's — BIG SALE + Kohl's Cash; 50% off select Sephora at Kohl's skincare — expires no date — no code
+- Weee! — stock-up picks on everyday staples/best sellers — expires no date — no code
+- Pinterest — Trending searches: Simple Mehndi Designs, Kasol, farewell outfit ideas & more — expires no date — no offer
+- Fabletics — NEW JANUARY DROP / Winter Essentials Sale for VIP members — expires Jan 7 — auto-applied, no code
+- TurboTax — Start your 2026 return now; forms added as they arrive — expires no date — no code
+- UNiDAYS — Wellness deals: 15% off Premium monthly, 30% off 3 months, 20% off 12-month plans, up to 50% + extra 12% off — expires no date — student members
+- Etsy — Top 100 Reset Essentials: gratitude journals, home spa, DIY kits — expires no date — no offer
+- point.me — Planuary: chance to win 1 million points + 80K-mile bonus feature — expires no date — points newsletter
+- Michaels — Clearance Event: big markdowns on customer favorites — expires no date — online & in stores
+- Costco — New Online-Only Savings: $500 off HP OmniBook 5 laptop, $200 off NordicTrack treadmill/NewAge cabinets, $80 off faux olive tree + tires/T-Mobile/AT&T offers — expires 1/31/27 — Costco.com
+- Macy's — 65% off jewelry clearance; 25-30% off designer watches, 20-50% off shoes & sunglasses — expires no date — online
+- Frameo — New Year's Greeting photo template — expires no date — no offer
+- Going — Nonstop Seattle→Denmark roundtrip $491 — expires no date — May/Aug travel, book within 1-2 days
+- CardPointers — $10 DoorDash credit (Chase Sapphire Preferred) + 50% off CardPointers+ ($4/mo) — expires 1/1/27 (sale) — monthly card credits
+- NerdWallet — High-yield savings accounts up to 4.40% APY — expires no date — comparison tool
+- Sephora at Kohl's — Extra 20% off for Beauty Insiders — expires no date — free to join 🔔 [[Gift ideas]]
+- Nordstrom Rack — Clear the Rack: extra 25% off clearance + Nike kicks — expires 1/3/27 — online & in stores, free shipping $89+
+- Sephora at Kohl's — Extra 20% off for Beauty Insiders + Korean skincare picks — expires no date — free to join 🔔 [[Gift ideas]]
+- H&M — Flash Sale: 25% off until midnight ET + further markdowns up to 60% off — expires 1/1/27 — online & in stores
+- Life Time — New Year welcome-back membership invite — expires no date — Bellevue club, no specific discount
+- Costco — New Year online savings; warehouses closed 1/1 — expires 1/1/27 — $50 Digital Shop Card with eligible new phone activation, Costco.com
+- NerdWallet — Cheapest car insurance comparison tool — expires no date — free tool
+- Macy's — New year home refresh: bedding, bath, kitchen, dining, luggage top deals — expires no date — no code
+- Famous Footwear — Extra 25% off clearance — expires no date — code EXTRA25, online & in-store, free shipping for members
+- Fandango — $5 off 2+ movie tickets — expires 12/31/26 — code 6946-68X2F2-33CC
+- HomeGoods — New Year home refresh, savings on new arrivals — expires no date — in store
+- Macy's — Up to 50% off winter layers + shoes: 40-60% off sweaters, 20-50% off shoes, coats from $119.99 — expires no date — online
+- Sephora — New birthday gifts (KAYALI & more) + free shipping — expires no date — Beauty Insider
+- Bath & Body Works — Select candles from $7.99 — expires no date — no code 🔔 [[Gift ideas]]
+- Kohl's — New Year's Refresh Sale + Kohl's Cash — expires no date — no code
+- Kohl's — New Year's Refresh Sale + Kohl's Cash (duplicate email) — expires no date — no code
+- Michaels — Mega Clearance Event: NEW markdowns on ornaments, candles & more — expires no date — online & in stores
+- IndiGo BluChip — Up to 18% off fares for Blu3 members — expires 1/2/27 (24-hr sale) — code IBCDAY
+- Macy's — After Christmas Sale: up to 60% off (dresses 33% off, men's suits 50-75% off, coats 50-60% off) — expires 12/31/26 — online & in stores
+- Macy's — Mattress refresh: Sealy, Serta, Beautyrest & more — expires no date — no offer
+- Nordstrom Rack — Review request for textured plaid baseball cap — expires no date — feedback survey
+- The Roll Pod — 10 Days 10 Deals final day: 20% off — expires 12/31/26 — Bellevue location
+- Michaels — Up to 60% off crafting, decor, tech, jewelry & more — expires no date — online & in stores
+- HomeGoods — Savings on new arrivals — expires no date — in store
+- Nordstrom Rack — Reformation Private Sale early access for Nordy Club (Shop It First) — expires 1/1/27 5:59am PT — select Reformation items
+- Fairfield Residential — Apartment tour feedback survey — expires no date — no offer
+- The Escape Game — 4 tickets for $100 — expires 12/31/26 — gift cards, 60+ locations
+- Macy's — After Christmas Sale ends tonight: up to 60% off winter essentials & home — expires 12/31/26 — online & in stores
+- Kohl's — New Year's Refresh Sale + Kohl's Cash; up to 70% off new clearance markdowns — expires no date — no code
+- Michaels — 2027 vision board supplies — expires no date — no specific discount
+- Macy's — 5 chic holiday looks (style edit) — expires no date — no offer
+- Michaels — NYE party supplies: balloons & partyware savings — expires 12/31/26 — last-minute deals
+- Macy's — Eileen Fisher sets style edit — expires no date — no offer
+- Nordstrom Rack — Just Landed Birkenstock + last chance extra 25% off select jewelry & watches — expires no date — online & in stores
+- Michaels — Mega Clearance Event: up to 60% off Christmas & more — expires no date — online & in stores
+- Macy's — Up to 65% off mattresses (Sealy, Serta, Beautyrest, Paramount) — expires no date — online & in stores
+- Kohl's — Up to 70% off end-of-year clearance + new markdowns; home refresh — expires no date — no code
+
 ## 2027-01-01
 - Weee! — pantry deals on sale — expires no date — no code
 - point.me — Year-end sale: 30% off Standard ($90.30), 40% off Premium ($156) — expires Dec 31 — no code
