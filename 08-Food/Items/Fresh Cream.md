@@ -5,5 +5,5 @@ category:
 preferred: "heavy cream"
 shelf_life_days: 30
 heads_up_days: 7
-expires: 2026-12-27
+expires: 2027-01-31
 ---

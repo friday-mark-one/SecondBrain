@@ -1,64 +1,81 @@
-# Grocery List — 2026-12-09
+# Grocery List — 2027-01-01
 
 ## Costco
-- [x] [[Tomato]] — *roma tomatoes* — Rasam (1, boiled & smashed), Palak Paneer (1)
-- [x] [[Toor Dal]] — *toor dal (split pigeon peas)* — Rasam (~100 ml dal water), Palak Kootu (½ cup, cooked)
-- [x] [[Ghee]] — *ghee* — Rasam (for tadka), Palak Paneer (for cooking)
-- [x] [[Coconut oil]] — *coconut oil* — Palak Kootu (for tadka)
-- [x] [[Spinach]] — *baby spinach* — Palak Kootu (cut, 1 bunch), Palak Paneer (½ box baby spinach)
-- [x] [[Nurri]] — *Vanilla Nurri* — One-off
-- [x] [[Milk]] — *A2 milk organic* — Regulars
-- [x] [[Roasted edamame]] — *roasted edamame* — Regulars
+- [x] [[Toor Dal]] — Morkuzhambu (2 tsp, soaked), Paruppu Usili (1 cup, soaked)
+- [x] [[Coconut oil]] — Morkuzhambu (for tadka)
+- [x] [[Tomato]] — Vegetable Pulao (½, diced), Methi Mushroom Masala (2 medium, pureed or finely chopped)
+- [ ] [[Capsicum]] — Vegetable Pulao (½)
+- [x] [[Ghee]] — Vegetable Pulao (2 spoons), Methi Mushroom Masala (2 tbsp total (or oil))
+- [x] [[Cashews]] — Vegetable Pulao (few), Methi Mushroom Masala (¼ cup, soaked in hot water 30 min)
+- [x] [[Ginger garlic paste]] — Methi Mushroom Masala (1 tbsp (fresh crushed [[Ginger]] + [[Garlic]] is better))
+- [ ] [[Pumpkin seeds]] — One-off
+- [ ] [[Walnuts]] — One-off
+- [ ] [[Tofu]] — Regulars
+- [ ] [[Roasted edamame]] — Regulars
 
 ## Fred Meyer
-- [x] [[Tomato]] — *roma tomatoes* — Rasam (1, boiled & smashed), Palak Paneer (1)
-- [x] [[Cilantro]] — *cilantro* — Rasam (to garnish)
-- [x] [[Spinach]] — *baby spinach* — Palak Kootu (cut, 1 bunch), Palak Paneer (½ box baby spinach)
-- [x] [[Onion]] — *Red onions* — Palak Paneer (1 medium)
-- [x] [[Ginger]] — *fresh ginger* — Palak Paneer (1 inch)
-- [x] [[Fresh Cream]] — *heavy cream* — Palak Paneer (to finish)
-- [x] [[Sesame oil]] — *toasted sesame oil* — Puliyodharai (150 ml)
-- [x] [[Lemon]] — *Green lime* — Channa sundal (½, juiced)
-- [x] [[Cereal]] — *Ghost protein cereal peanut butter* — Regulars
-- [x] [[Greek Yogurt]] — *Flavored chobani Greek yogurt* — Regulars
-### 🏠 Household
-- [x] [[Air Fryer Liner]] — *air fryer parchment paper liners* — One-off
+- [x] [[Ginger]] — Morkuzhambu (small piece), Vegetable Pulao (1 inch)
+- [ ] [[Cilantro]] — Morkuzhambu (few), Paruppu Usili (few), Vegetable Pulao (½ cup), Cucumber Raita (1 tbsp, finely chopped)
+- [x] [[Okra]] — Morkuzhambu (cut, 1 cup)
+- [x] [[Beans]] — Paruppu Usili (250g), Vegetable Pulao (few), Beans poriyal (cut, of choice)
+- [x] [[Tempeh]] — Tempeh Vada (1 pack (8 oz))
+- [x] [[Chilli flakes]] — Tempeh Vada (0.25 tsp)
+- [x] [[Garlic powder]] — Tempeh Vada (0.25 tsp)
+- [x] [[Onion]] — Vegetable Pulao (½, sliced), Methi Mushroom Masala (2 medium, finely chopped)
+- [ ] [[Tomato]] — Vegetable Pulao (½, diced), Methi Mushroom Masala (2 medium, pureed or finely chopped)
+- [ ] [[Potato]] — Vegetable Pulao (½)
+- [x] [[Peas]] — Vegetable Pulao (¼ cup), One-off
+- [ ] [[Carrot]] — Vegetable Pulao (½)
+- [ ] [[Cucumber]] — Cucumber Raita (1 medium, grated and squeezed dry)
+- [ ] [[Baby bella mushrooms]] — Methi Mushroom Masala (1 lb (450 g) white button or cremini, sliced)
+- [x] [[Sesame oil]] — Vathakuzhambu (for tadka)
+- [ ] [[Cabbage]] — Cabbage poriyal (cut, of choice), Cabbage poriyal (1)
+- [ ] [[Lemon]] — Lemon Sevai (1)
+- [ ] [[Hemp seeds]] — One-off
+- [ ] [[Nutella]] — One-off
+- [ ] [[Cereal]] — Regulars
+- [ ] [[Greek Yogurt]] — Regulars
 
 ## Indian Store
-- [x] [[Tamarind paste]] — *tamarind paste* — Rasam (~75 ml tamarind water), Puliyodharai (100 g, soaked 30 min)
-- [x] [[Sambar powder]] — *sambar powder* — Rasam (2 tsp)
-- [x] [[Asafotida]] — *asafoetida (hing)* — Rasam (a pinch), Palak Kootu (a pinch), Puliyodharai (gooseberry size, solid), Channa sundal (a pinch)
-- [x] [[Pepper jeera powder]] — *pepper cumin powder* — Rasam (to taste)
-- [x] [[Mustard]] — *mustard seeds* — Rasam (for tadka), Palak Kootu (for tadka), Puliyodharai (1 tbsp), Channa sundal (½ tsp)
-- [x] [[Cumin seeds]] — *cumin seeds* — Rasam (for tadka), Palak Kootu (1 tsp), Palak Paneer (1 tsp)
-- [x] [[Coconut]] — *Frozen coconut* — Palak Kootu (1 small lid)
-- [x] [[Green chilli]] — *Thai green chillies* — Palak Kootu (2-3), Palak Paneer (5 small), Channa sundal (1–2, slit)
-- [x] [[Peppercorns]] — *black peppercorns* — Palak Kootu (2-3 corns)
-- [x] [[Roasted gram]] — *roasted chana dal* — Palak Kootu (2-3 tsp)
-- [x] [[Dry red chilli]] — *dried red chillies* — Palak Kootu (1-2), Puliyodharai (150 g)
-- [x] [[Paneer]] — *Low fat paneer* — Palak Paneer (cut, soaked), Regulars
-- [x] [[Garlic]] — *Frozen peeled garlic* — Palak Paneer (4 cloves)
-- [x] [[Cinnamon]] — *cinnamon sticks* — Palak Paneer (1 piece)
-- [x] [[Elaichi full]] — *green cardamom pods* — Palak Paneer (3-4 pods)
-- [x] [[Bay leaf]] — *bay leaves* — Palak Paneer (1)
-- [x] [[Kasuri methi]] — *kasuri methi (dried fenugreek leaves)* — Palak Paneer (1 tsp + extra)
-- [x] [[Garam masala]] — *garam masala* — Palak Paneer (½ tsp)
-- [x] [[Coriander seeds]] — *coriander seeds* — Puliyodharai (4 tbsp)
-- [x] [[Channa dal]] — *chana dal* — Puliyodharai (3 tbsp), Channa sundal (1 tsp)
-- [x] [[Blanched peanuts]] — *blanched peanuts* — Puliyodharai (100 g, peeled)
-- [x] [[Curry leaves]] — *fresh curry leaves* — Puliyodharai (4 strips), Channa sundal (1 sprig)
-- [x] [[Turmeric]] — *turmeric powder* — Puliyodharai (1 tsp), Channa sundal (¼ tsp)
-- [x] [[Fenugreek seeds]] — *fenugreek seeds (methi)* — Puliyodharai (1½ tsp)
-- [x] [[Kallu uppu]] — *rock salt (kallu uppu)* — Puliyodharai (2 tbsp (rock salt))
-- [x] [[Jaggery]] — *jaggery* — Puliyodharai (½ tsp)
-- [x] [[Crystal sona masoori rice]] — *Crystal sona masoori rice* — Puliyodharai (cooked, to serve)
-- [x] [[Channa]] — *chickpeas (kala chana)* — Channa sundal (1 cup, soaked overnight)
-- [x] [[Groundnut oil]] — *peanut oil* — Channa sundal (2 tsp)
-- [x] [[Shredded coconut]] — *shredded coconut* — Channa sundal (2 tbsp (optional))
-- [x] [[Himalayan pink salt]] — *Himalayan pink salt* — Channa sundal (to taste)
+- [x] [[Coriander seeds]] — Morkuzhambu (2 tsp, soaked)
+- [x] [[Cumin seeds]] — Morkuzhambu (2 tsp), Vegetable Pulao (for tempering), Methi Mushroom Masala (1 tsp)
+- [x] [[Green chilli]] — Morkuzhambu (6), Paruppu Usili (2), Vegetable Pulao (2), Cabbage poriyal (or dry red chili, as per requirement), Lemon Sevai (2), Beans poriyal (or dry red chili, as per requirement)
+- [x] [[Coconut]] — Morkuzhambu (4 tsp)
+- [x] [[Mustard]] — Morkuzhambu (for tadka), Paruppu Usili (for tadka), Kovakkai poriyal (½ tsp), Vathakuzhambu (for tadka), Cabbage poriyal (½ tsp), Lemon Sevai (for tempering), Beans poriyal (½ tsp)
+- [x] [[Turmeric]] — Morkuzhambu (½ tsp), Paruppu Usili (pinch), Kovakkai poriyal (¼ tsp), Methi Mushroom Masala (½ tsp)
+- [x] [[Asafotida]] — Morkuzhambu (pinch), Paruppu Usili (pinch), Kovakkai poriyal (a pinch), Vathakuzhambu (a pinch), Cabbage poriyal (a pinch), Lemon Sevai (pinch), Beans poriyal (a pinch)
+- [x] [[Curry leaves]] — Morkuzhambu (few), Paruppu Usili (few), Lemon Sevai (few)
+- [x] [[Okra]] — Morkuzhambu (cut, 1 cup)
+- [ ] [[Curd]] — Morkuzhambu (100 ml), Cucumber Raita (~1 cup, beaten smooth), Regulars
+- [x] [[Channa dal]] — Paruppu Usili (¼ cup, soaked), Kovakkai poriyal (1 tsp), Vathakuzhambu (for tadka), Cabbage poriyal (1 tsp), Lemon Sevai (for tempering), Beans poriyal (1 tsp)
+- [x] [[Dry red chilli]] — Paruppu Usili (6)
+- [ ] [[Groundnut oil]] — Paruppu Usili (for tadka), Kovakkai poriyal (2 tsp), Cabbage poriyal (2 tsp), Lemon Sevai (for tempering), Beans poriyal (2 tsp)
+- [x] [[Black urad dal]] — Paruppu Usili (for tadka)
+- [x] [[Kovakkai]] — Kovakkai poriyal (250 g, sliced into thin rounds)
+- [x] [[Curry powder]] — Kovakkai poriyal (as required), Cabbage poriyal (as required), Beans poriyal (as required)
+- [ ] [[Mint leaves]] — Vegetable Pulao (¼ cup)
+- [ ] [[Garlic]] — Vegetable Pulao (2 cloves)
+- [x] [[Elaichi full]] — Vegetable Pulao (2)
+- [x] [[Cinnamon]] — Vegetable Pulao (1 inch)
+- [x] [[Cloves]] — Vegetable Pulao (3-5)
+- [x] [[Fennel seeds]] — Vegetable Pulao (1 spoon)
+- [x] [[Bay leaf]] — Vegetable Pulao (1)
+- [x] [[Peppercorns]] — Vegetable Pulao (½ spoon)
+- [x] [[Basmati rice]] — Vegetable Pulao (cooked)
+- [x] [[Cumin powder]] — Cucumber Raita (¼ tsp, roasted)
+- [x] [[Himalayan pink salt]] — Cucumber Raita (to taste)
+- [ ] [[Coconut milk]] — Methi Mushroom Masala (½ cup, thick full-fat canned)
+- [x] [[Methi leaves]] — Methi Mushroom Masala (2 cups, tightly packed, roughly chopped)
+- [x] [[Kashmiri chilli powder]] — Methi Mushroom Masala (1½-2 tsp)
+- [x] [[Coriander powder]] — Methi Mushroom Masala (1 tbsp)
+- [x] [[Garam masala]] — Methi Mushroom Masala (1 tsp)
+- [x] [[Fenugreek seeds]] — Vathakuzhambu (½ tsp (fenugreek powder))
+- [x] [[Pearl onions]] — Vathakuzhambu (or [[Onion]] / veg of choice)
+- [x] [[Tamarind paste]] — Vathakuzhambu (1 tbsp)
+- [x] [[Sambar powder]] — Vathakuzhambu (to taste)
+- [x] [[Manathakkali]] — Vathakuzhambu (if needed)
+- [x] [[Rice sevai]] — Lemon Sevai (soaked)
+- [x] [[Roti]] — Regulars
 
 ## Whole foods
-- [x] [[Seitan]] — *Uptons natural seitan chorizo* — Regulars
-
-## ⚠️ Needs a store assigned
-- [x] [[Harvest snaps]] — *Flavored - tomato basil, black pepper, white cheddar* — One-off
+- [ ] [[Seitan]] — Regulars

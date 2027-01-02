@@ -5,5 +5,5 @@ category:
 preferred: A2 milk organic
 shelf_life_days: 14
 heads_up_days: 2
-expires: 2026-12-11
+expires: 2027-01-15
 ---

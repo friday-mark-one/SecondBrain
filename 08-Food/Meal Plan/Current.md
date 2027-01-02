@@ -1,29 +1,56 @@
-# Meal Plan — week of 2026-12-10
+# Meal Plan — week of 2027-01-02
 
-## Fri 12-11
+## Sat 01-02
 ### Lunch
-- [[Rasam]]
-- [[Palak Kootu]]
+- [[Morkuzhambu]]
+- [[Paruppu Usili]]
+- [[Tempeh Vada]]
 ### Dinner
-- [[Palak Paneer]]
+- [[Kovakkai poriyal]]
+- [[Morkuzhambu]]
 
-## Sat 12-12
-### Lunch
-- [[Rasam]]
-- [[Palak Kootu]]
-### Dinner
-- [[Palak Paneer]]
 
-## Sun 12-13
+## Sun 01-03
 ### Lunch
-- [[Puliyodharai]]
-- [[Channa sundal]]
+- [[Morkuzhambu]]
+- [[Paruppu Usili]]
+- [[Tempeh Vada]]
 ### Dinner
-* Chipotle
+- [[Kovakkai poriyal]]
+- [[Morkuzhambu]]
 
-## Mon 12-14
+
+## Mon 01-04
 ### Lunch
-- [[Puliyodharai]]
-- [[Channa sundal]]
+- [[Vegetable Pulao]]
+- [[Cucumber Raita]]
 ### Dinner
-* Chipotle
+- [[Methi Mushroom Masala]]
+
+## Tue 01-05
+### Lunch
+- [[Vegetable Pulao]]
+- [[Cucumber Raita]]
+### Dinner
+- [[Methi Mushroom Masala]]
+
+## Wed 01-06
+### Lunch
+- [[Vathakuzhambu]]
+- [[Cabbage poriyal]]
+### Dinner
+- [[Lemon Sevai]]
+
+## Thu 01-07
+### Lunch
+- [[Vathakuzhambu]]
+- [[Cabbage poriyal]]
+### Dinner
+- [[Lemon Sevai]]
+
+## Fri 01-08
+### Lunch
+- [[Vathakuzhambu]]
+- [[Beans poriyal]]
+### Dinner
+Date
