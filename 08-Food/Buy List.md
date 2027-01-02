@@ -12,6 +12,7 @@ checked items automatically; unchecked ones stay for next time.
 - [ ] [[Hemp seeds]]
 - [ ] [[Pumpkin seeds]]
 - [ ] [[Walnuts]]
+- [ ] [[Asafotida]]
 
 
 ## Regulars
